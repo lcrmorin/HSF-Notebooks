@@ -94,6 +94,22 @@
       "order": 6,
       "use_case": "notebooks/hsf/00b_numerical_methods.ipynb",
       "implementation": "notebooks/hsf/implementations/00b_numerical_methods.ipynb"
+    },
+    {
+      "id": "probability",
+      "title": "Probability and simulation",
+      "stem": "15a_copula_functions_and_diagrams",
+      "prerequisites": [
+        "foundations"
+      ],
+      "outcomes": [
+        "Use probability transforms and check tails.",
+        "Interpret stationary distributions and absorbing states.",
+        "Compare exact event-count calculations with simulation."
+      ],
+      "order": 7,
+      "use_case": "notebooks/hsf/15a_copula_functions_and_diagrams.ipynb",
+      "implementation": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb"
     }
   ],
   "main_course": "INDEX.md#main-hsf-course",

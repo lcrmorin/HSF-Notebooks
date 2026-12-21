@@ -39,7 +39,8 @@ def test_reading_order_and_prerequisites():
 
 def test_local_course_links_resolve():
     documents = [ROOT / name for name in (
-        "PRECOURSE.md", "INDEX.md", "README.md", "LESSONS.md", "CHAPTERS.md"
+        "PRECOURSE.md", "INDEX.md", "README.md", "LESSONS.md", "CHAPTERS.md",
+        "COURSE_MIGRATION.md"
     )]
     documents += sorted((ROOT / "notebooks/hsf").rglob("*.ipynb"))
     for path in documents:
@@ -48,14 +49,12 @@ def test_local_course_links_resolve():
             if c.cell_type == "markdown"
         )
         for link in re.findall(r'\[[^\]]*\]\(([^\s)]+)(?:\s+"[^"]*")?\)', text):
-            if "://" in link or link.startswith(("mailto:", "#", "data:")):
+            if "://" in link or link.startswith(("mailto:", "data:")):
                 continue
             target, _, anchor = unquote(link).partition("#")
-            if not target:
-                continue
-            destination = path.parent / target
+            destination = path.parent / target if target else path
             assert destination.exists(), f"{path.relative_to(ROOT)}: {link}"
-            if anchor.startswith("part-") and destination.suffix == ".ipynb":
+            if anchor.startswith(("part-", "model-", "technique-", "exercise-solution", "probability-transforms", "quadratic-identities", "norm-geometry")) and destination.suffix == ".ipynb":
                 notebook = nbformat.read(destination, as_version=4)
                 assert any(f'id="{anchor}"' in c.source for c in notebook.cells), link
 
@@ -66,3 +65,19 @@ def test_main_course_has_prerequisite_navigation():
         if path.stem not in stems:
             notebook = nbformat.read(path, as_version=4)
             assert sum(bool(c.metadata.get("hsf_precourse_prerequisites")) for c in notebook.cells) == 1
+
+
+def test_implementations_exist_only_for_precourse_topics():
+    expected = {ROOT / m["implementation"] for m in COURSE["modules"]}
+    actual = set((ROOT / "notebooks/hsf/implementations").glob("*.ipynb"))
+    assert actual == expected
+
+
+def test_no_notebook_loads_another_notebooks_code():
+    for path in (ROOT / "notebooks/hsf").rglob("*.ipynb"):
+        notebook = nbformat.read(path, as_version=4)
+        for cell in notebook.cells:
+            if cell.cell_type == "code":
+                assert "load_implementation" not in cell.source, path
+                assert "_lesson_support" not in cell.source, path
+                assert "%run" not in cell.source, path

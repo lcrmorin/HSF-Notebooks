@@ -1,7 +1,7 @@
 # Technical pre-course
 
 Start here to learn the methods used throughout the sustainable-finance course.
-The six topics assume basic algebra and an ability to run a Jupyter notebook;
+The seven topics assume basic algebra and an ability to run a Jupyter notebook;
 the first topic introduces Python arrays and plotting. Each topic has a separate
 implementation notebook and use-case notebook. Both run independently from top
 to bottom using the [shared setup](README.md#setup).
@@ -9,7 +9,7 @@ to bottom using the [shared setup](README.md#setup).
 Read an implementation to understand the calculation and its numerical checks.
 Read the paired use case to practice choosing inputs, calling a library and
 interpreting results. Try each exercise before revealing or running its solution.
-The [pairing guide](LESSONS.md) explains how shared teaching definitions work.
+The [reading guide](LESSONS.md) explains how the pre-course supports the applied lessons.
 
 ## Reading order
 
@@ -21,10 +21,11 @@ The [pairing guide](LESSONS.md) explains how shared teaching definitions work.
 | 4 | Logistic regression and SVM | [Methods and checks](notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb) | [Examples and interpretation](notebooks/hsf/15d_svm_margins_and_duality.ipynb) |
 | 5 | Constrained optimization: LP and QP | [Methods and checks](notebooks/hsf/implementations/15c_linear_programming_duality.ipynb) | [Examples and interpretation](notebooks/hsf/15c_linear_programming_duality.ipynb) |
 | 6 | Roots, interpolation, integration and ODEs | [Methods and checks](notebooks/hsf/implementations/00b_numerical_methods.ipynb) | [Examples and interpretation](notebooks/hsf/00b_numerical_methods.ipynb) |
+| 7 | Probability and simulation | [Methods and checks](notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb) | [Examples and interpretation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb) |
 
 The sequence is a suggested route, not a requirement to run all earlier notebooks.
 Linear models require the array foundations; regularization and classification
-build on linear models. Optimization and numerical methods can be read after
+build on linear models. Optimization, numerical methods, and probability and simulation can be read after
 foundations. If you already know a topic, use its checks and exercise to assess
 whether you need the full lesson.
 
@@ -78,6 +79,17 @@ Compare a teaching bisection and Euler method with library solvers, inspect inte
 - Separate interpolation assumptions from integration accuracy.
 - Check ODE solver status, convergence and physical bounds.
 
+### 7. Probability and simulation
+
+Study probability transforms, tail quantiles, stationary distributions and
+absorbing states. Compare dynamic programming, Fourier inversion and enumeration
+for independent event counts, then compare an exact distribution with Monte Carlo.
+The existing copula use case supplies dependence diagrams and NORTA simulation.
+
+- Check probability normalization, moments and limiting cases.
+- Distinguish marginal distributions from dependence assumptions.
+- Separate numerical error from sampling variation.
+
 ## Continue into the HSF course
 
 The main course applies these methods to financial and environmental questions:
@@ -95,22 +107,27 @@ The main course applies these methods to financial and environmental questions:
 and [scenarios and social cost of carbon](notebooks/hsf/08j_dice_scenario_runs_and_scc.ipynb).
 The pre-course teaches the underlying numerical techniques; DICE supplies the
 economic and climate interpretation. Carbon-budget integration likewise remains
-an applied HSF lesson. Its implementation companion holds detailed method checks.
+an applied HSF lesson. Its own model notes retain the pathway-specific checks; the numerical-method lesson explains integration.
 
 Continue with the [main HSF course](INDEX.md#main-hsf-course).
 
 ## Sources and maintenance
 
-Four existing lesson pairs form the basis of this route: the tutorial, Lasso,
-linear-programming and SVM lessons. Their canonical filenames are retained so
-existing links still work. Two new pairs cover linear models and numerical methods.
-The population regression example moved from the tutorial implementation into
-the linear-model use case. Existing Chapter 15 references point to the same
-pre-course lessons, not duplicate notebooks.
+The pre-course reuses the tutorial, linear-model, regularization, classification,
+optimization, numerical-method and copula notebooks. Shared checks now live here:
+data handling in foundations; fitting in linear models; quadratic identities and
+norm geometry in optimization; roots, interpolation, quadrature and ODE accuracy
+in numerical methods; probability transforms, Markov chains and event-count
+algorithms in probability and simulation.
 
-The full collection has **74 lesson pairs (148 notebooks)**: six pre-course topics
-and 68 main-course topics. The machine-readable reading order and prerequisites
-are in [courses/technical.json](courses/technical.json). All examples distinguish
-synthetic teaching inputs, supplied historical series and imported results.
-See the [execution audit](reports/technical-precourse-2026-12-21/summary.md) for
-what was rerun and the exact package source used.
+The full collection has **74 lessons in 81 notebooks**: seven pre-course topics
+with two notebooks each, and 67 main-course use cases with one notebook each.
+The main course has no implementation companions and no notebook-to-notebook code
+loader. Application-specific functions, equations and checks stay in the applied
+lesson where they are needed. See [the reading guide](LESSONS.md).
+
+The machine-readable reading order and prerequisites are in
+[courses/technical.json](courses/technical.json). The [migration catalogue](COURSE_MIGRATION.md)
+locates material from the retired companions. Earlier versions remain in Git and
+in a verified recovery copy. The [consolidation audit](reports/course-consolidation-2026-12-21/summary.md)
+records execution, source preservation and link checks.

@@ -11,20 +11,20 @@ redistribution is permitted; each lesson identifies its data sources and omissio
 
 ## Navigation
 
-The collection contains **74 lessons in 148 notebooks**: one implementation and one
-use case per lesson. Start with the six-topic [technical pre-course](PRECOURSE.md)
-for numerical foundations, linear models, regularization, classification,
-optimization and numerical methods. Then use the [notebook index](INDEX.md),
-which lists each lesson and the original section codes combined within merged lessons.
-Merged lessons retain local exercise numbers and part links. See [how the pairs work](LESSONS.md)
-for the distinction between method comparisons and applied scenarios.
+The collection contains **74 lessons in 81 notebooks**: seven technical pre-course
+topics have separate implementation and use-case notebooks; each of the 67 main
+HSF lessons has one applied notebook. Start with the [technical pre-course](PRECOURSE.md)
+or the [main-course catalogue](INDEX.md#main-hsf-course). Original applied filenames,
+exercise numbers and part links are retained. The [reading guide](LESSONS.md)
+explains the structure, and the [migration catalogue](COURSE_MIGRATION.md) locates
+material from the retired companions.
 
 ## Structure
 
 ```
 notebooks/
   hsf/          use cases grouped by HSF chapter; see PRECOURSE.md for the technical route.
-    implementations/  paired methods, derivations and numerical checks.
+    implementations/  seven shared technical lessons; no main-course companions.
                 Letters identify topics; combined letters identify merged
                 lessons (for example, 13ef combines baseline and stressed transitions).
 data/           small sample datasets a notebook reads directly (xlsx/csv);
@@ -43,9 +43,9 @@ documented data omissions and imported results. This does not mean every empiric
 result has been independently reproduced. See [`CHAPTERS.md`](CHAPTERS.md) for the
 chapter tracker and [current follow-up plan](CHAPTERS.md#follow-up-plan-2026-12-20).
 
-Shared calculations use `quanttoolbox`. Model-specific helpers and teaching
-algorithms live in the implementation companions. For example, lesson 16d compares
-independent Poisson-binomial algorithms there; its use case interprets the event-count distribution.
+Shared calculations use `quanttoolbox` and standard libraries. Model-specific
+functions and checks stay in their applied lesson. Common teaching algorithms
+live in the pre-course. No notebook executes another notebook's code.
 
 ## Setup
 
@@ -80,6 +80,15 @@ jupyter lab
 ```
 
 ## Execution audit
+
+The [consolidation audit](reports/course-consolidation-2026-12-21/summary.md) passes
+**81/81 notebooks**, with **1,104 code cells and 460 PNG figures**.
+All **19 runner/navigation/structure tests** pass. There are no notebook errors or
+stderr outputs. All 166 data files, original applied code and explicit section
+anchors are preserved. No notebook depends on executing another notebook.
+Earlier reports below retain their original counts and tested source versions.
+
+### Previous technical pre-course audit: 148 notebooks
 
 The [technical pre-course audit](reports/technical-precourse-2026-12-21/summary.md)
 passes **148/148 notebooks: 74 implementation companions and 74 use cases**,
@@ -245,8 +254,8 @@ to retain. Failed runs leave the original notebook intact and save a dated
 partial copy in `reports/failed/`. Edits made to a notebook while it runs
 are also preserved. Report writes are atomic; before replacing an existing
 report, the runner saves it as a dated `*.pre-run-*.json` file alongside it.
-Use `--pattern '04c*'` to rerun both notebooks for a lesson,
-`--kind implementation` or `--kind use-case` to choose one side, `--jobs 1` to reduce memory use,
+Use `--pattern '04c*'` to rerun a main-course lesson,
+`--kind implementation` or `--kind use-case` to choose technical implementations or applied lessons, `--jobs 1` to reduce memory use,
 `--timeout 1200` to allow longer individual cells, or `--report` to keep a
 subset audit separate from the full report.
 

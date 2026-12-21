@@ -1,0 +1,35 @@
+{
+  "lessons": 74,
+  "precourse_topics": 7,
+  "main_course_lessons": 67,
+  "notebooks_passed": 81,
+  "code_cells": 1104,
+  "figures": 460,
+  "stderr_outputs": 0,
+  "notebook_tests_passed": 19,
+  "original_applied_code_cells_preserved": 905,
+  "original_explicit_anchors_preserved": 148,
+  "data_files_unchanged": 166,
+  "recovery_files_verified": 160,
+  "retired_companions": 67,
+  "definitions_restored_at_original_positions": 262,
+  "former_definition_blocks": 291,
+  "former_definitions_present_in_active_notebooks": 290,
+  "retired_unused_definition": [
+    [
+      "16d_chap5_risk_and_health_economics",
+      "S_exp"
+    ]
+  ],
+  "check_destinations": {
+    "consolidated shared technique": 21,
+    "covered by existing lesson": 10,
+    "retained domain identity": 24,
+    "deduplicated domain identity": 12,
+    "retired status-only print": 1
+  },
+  "source_hashes_match_saved_notebooks": true,
+  "package_source_sha256": [
+    "1ecc4ea43f3975ffaa5d6ec1e0727be0fabf11fc9e59e2eaad9d88e4521725ef"
+  ]
+}

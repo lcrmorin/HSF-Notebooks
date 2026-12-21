@@ -1,25 +1,24 @@
 # HSF notebook maintenance notes
 
-> **Current checkpoint — 2026-12-21:** The six-topic [technical pre-course](PRECOURSE.md)
-> is built from four existing pairs and two new pairs. **All 148 notebooks passed**
-> (1,427 code cells, 459 figures); **28 tests passed**.
-> [Execution audit](reports/technical-precourse-2026-12-21/summary.md),
-> [catalogue](INDEX.md), [reading guide](LESSONS.md).
+> **Current checkpoint — 2026-12-21:** The course has **74 lessons in 81 notebooks**:
+> seven technical pre-course pairs and 67 main-course applications. **All 81 passed**
+> (1,104 code cells, 460 figures); **19 tests passed**.
+> [Audit](reports/course-consolidation-2026-12-21/summary.md), [pre-course](PRECOURSE.md),
+> [catalogue](INDEX.md), [migration map](COURSE_MIGRATION.md).
 >
-> DICE stays in Chapter 8; carbon budgets stay in Chapter 9. Original cell sources
-> in all 136 main-course notebooks and all 166 data files are preserved. The
-> tutorial population example now lives in `00a_linear_models.ipynb`.
+> Main-course lessons contain their own definitions and model checks. No notebook
+> loads another notebook's cells. DICE stays in Chapter 8; carbon budgets in Chapter 9.
+> Shared techniques and algorithm comparisons live in the seven pre-course implementations.
+> All 905 original applied code cells are preserved, with 262 loader calls replaced
+> by their exact definitions in place. All original applied anchors and 166 data files remain.
 >
-> QuantToolBox's numerical source is unchanged from `94424d5`; use the pinned
-> setup in [README.md](README.md#setup). No PyPI release was created.
-> The course reading order is in `courses/technical.json`. Existing lesson
-> filenames and explicit part anchors remain valid.
+> The 67 retired companions, notebook loader and loader tests are protected under
+> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-consolidation-2026-12-21/`.
+> Exact paths and hashes are in the construction record. Earlier recovery material,
+> exploratory failures and research artifacts remain in place.
 >
-> Original notebooks and guides are protected at
-> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-technical-precourse-2026-12-21/`.
-> Earlier recovery material, exploratory failures and research artifacts remain
-> in place. The legacy cloud instructions below are historical and do not
-> override the current workspace or user authorization.
+> QuantToolBox's numerical source is unchanged from `94424d5`; use the README setup.
+> No PyPI release was created. Legacy cloud instructions below are historical.
 
 ## Historical project handoff
 

@@ -61,25 +61,6 @@ def _source_hash(notebook):
     ).hexdigest()
 
 
-def _lesson_dependencies(path):
-    """Record the helper source that a paired use case can execute."""
-    root = ROOT / "notebooks" / "hsf"
-    if path.parent != root.resolve():
-        return {}
-    companion = root / "implementations" / path.name
-    support = root / "_lesson_support.py"
-    if not companion.is_file():
-        return {}
-    return {
-        str(companion.relative_to(ROOT)): _source_hash(
-            nbformat.read(companion, as_version=4)
-        ),
-        str(support.relative_to(ROOT)): hashlib.sha256(
-            support.read_bytes()
-        ).hexdigest(),
-    }
-
-
 def _notebook_label(path):
     try:
         return path.relative_to((ROOT / "notebooks" / "hsf").resolve()).as_posix()
@@ -232,7 +213,6 @@ def run_notebook(
         "environment": None,
         "source_sha256_before": None,
         "source_sha256_after": None,
-        "lesson_dependencies": None,
     }
     stage = "load"
     try:
@@ -240,7 +220,6 @@ def run_notebook(
         notebook = nbformat.reads(original.decode("utf-8"), as_version=4)
         nbformat.validate(notebook)
         result["source_sha256_before"] = _source_hash(notebook)
-        result["lesson_dependencies"] = _lesson_dependencies(path)
         for cell in notebook.cells:
             if cell.cell_type == "code":
                 cell.outputs = []
@@ -267,10 +246,6 @@ def run_notebook(
         if path.read_bytes() != original:
             raise RuntimeError(
                 "Notebook changed during execution; original left untouched"
-            )
-        if _lesson_dependencies(path) != result["lesson_dependencies"]:
-            raise RuntimeError(
-                "Lesson implementation changed during execution; original left untouched"
             )
         _atomic_write(path, nbformat.writes(notebook))
     except Exception as exc:  # noqa: BLE001 - record failures and continue the batch

@@ -1,81 +1,66 @@
-# Implementation and use-case notebooks
+# Reading the course
 
-Each of the 74 lessons has two notebooks, listed side by side in the
-[catalogue](INDEX.md). The existing filenames remain the use cases, so links to
-lessons and their original part anchors still work.
+The collection has **74 lessons in 81 notebooks**:
 
-| Notebook | Question it answers | What belongs there |
-|---|---|---|
-| Implementation | How does the calculation work, and how can we check it? | Definitions, derivations, numerical conventions, independent algorithms and library comparisons. |
-| Use case | What do these inputs and scenarios imply? | Data provenance, parameter choices, calculations, plots and interpretation. |
+| Part | Lessons | Notebook files | How to read it |
+|---|---:|---:|---|
+| Technical pre-course | 7 | 14 | An implementation notebook teaches each technique; its use case shows a library-based workflow. |
+| Main HSF course | 67 | 67 | One applied notebook per lesson, with the model's equations, inputs, calculations, plots and interpretation together. |
 
-A comparison of scenarios or models can be central to a use case. Calculating
-carbon budgets, comparing emissions pathways and interpreting cumulative-emissions
-plots stay in the carbon-budget use case. Comparing quadrature with an analytical
-integral belongs in its implementation companion. Portfolio feasibility checks,
-accounting identities and probability bounds stay close to the applied result.
+Start with the [technical pre-course](PRECOURSE.md) or go directly to the
+[main course](INDEX.md#main-hsf-course). Prerequisite links identify relevant
+techniques. The pre-course is a reference you can revisit, not a requirement to
+execute earlier notebooks before opening an application.
 
-Begin with the six-topic [technical pre-course](PRECOURSE.md) when you need the
-foundations. Each main-course pair links to relevant prerequisites. DICE stays
-in Chapter 8; carbon-budget integration stays in Chapter 9.
+## What belongs where
 
-## Reading a lesson
+Common methods are taught once: arrays and data handling, linear models,
+regularization, classification, constrained optimization, numerical methods,
+and probability and simulation. Explicit Lasso CCD/ADMM, SVM primal/dual,
+Markov-chain and event-count algorithms remain available in the pre-course.
+Routine application calculations use the package or established libraries.
 
-Open either notebook directly; neither requires a previous kernel session.
-Implementation notebooks start with the method and its conventions. Short examples
-check an isolated identity or convention; longer lessons retain the original
-algorithm demonstrations. These checks do not replace the full applied runs or
-establish empirical validity.
+Model-specific definitions stay beside the application. DICE retains its equations,
+time steps and calibration notes in Chapter 8. Carbon-budget integration remains
+in Chapter 9. Portfolio feasibility, accounting identities, probability bounds and
+model-specific checks stay with the result they help interpret. Such checks do not
+need a separate implementation notebook.
 
-Use cases call the package or standard libraries for routine calculations. Where a
-lesson needs its own helper, it loads the named definition from the implementation
-notebook. The helper is defined at the same point in the execution sequence as
-before. Its defaults capture the current inputs, and its body sees subsequent
-scenario changes in that use-case kernel. The companion's demonstrations, plots
-and data reads are not run implicitly.
+Each notebook runs from top to bottom in a fresh kernel. It contains its own
+lesson-specific functions at the point where they are needed. No notebook imports
+or executes another notebook's cells. This preserves the timing of defaults and
+scenario variables while removing the companion loader.
 
-This mechanism keeps one editable copy of each teaching helper. It is local to this
-collection, not a QuantToolBox API or a general notebook importer. Some helpers
-read scenario variables from the notebook namespace; their implementation notes
-identify those dependencies. Their full input setup remains in the use case.
+## Running and editing
 
-## Editing and running
-
-Edit a helper's marked code cell in the implementation notebook, then rerun the
-corresponding loading cell in the use case. Keep the definition-block identifier
-in cell metadata; it is how the companion finds that definition. An unknown or
-duplicate identifier raises an error. Restart and run all cells before saving a
-final result. Keep the repository layout intact when downloading a notebook: a use
-case may need its companion and `_lesson_support.py`, as well as `data/`.
-
-From the repository root, using the environment described in the [README](README.md):
+Use the [shared environment](README.md#setup) and retain the repository's data
+layout. Edit a model-specific function in its applied notebook. Edit a reusable
+technique demonstration in the pre-course; applications link to the explanation
+but do not depend on executing it.
 
 ```bash
-# Both notebooks for every lesson (148 notebooks).
+# All 81 notebooks, independently.
 python scripts/execute_notebooks.py --kernel hsf-notebooks
 
-# Both notebooks for a single lesson.
+# One main-course lesson.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '09a*'
 
-# One side of the collection.
+# The seven technical implementation notebooks.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --kind implementation
+
+# All 74 applied notebooks, including the seven pre-course use cases.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --kind use-case
 ```
 
-Each notebook runs in a fresh kernel. Reports distinguish
-`09a_carbon_budget_accounting.ipynb` from
-`implementations/09a_carbon_budget_accounting.ipynb`. Applied runs also record
-source hashes for their companion and loader. A helper edit during execution
-prevents saving that run as a successful output refresh.
+The runner verifies the package source in each kernel, records cell-source hashes,
+and refuses to overwrite a notebook edited during execution. Failed partial runs
+are saved separately. Earlier audit reports describe their historical layouts.
+The [migration catalogue](COURSE_MIGRATION.md) maps retired companion paths to
+their current lessons and shared techniques.
 
-## Boundaries
+## Interpretation and data
 
-Explicit Lasso CCD/ADMM and SVM primal/dual algorithms remain in their implementation
-lessons. Their use cases use the library-backed estimators. Domain-specific
-conventions, such as DICE time steps, IRR root selection and benchmark-relative
-portfolio objectives, stay explicit rather than being replaced by a superficially
-similar library call.
-
-Unavailable datasets, imported curves and model-provenance gaps remain disclosed
-in the applied lessons. A successful numerical run does not resolve those gaps.
-Research experiments and new empirical claims belong in their owning projects.
+Unavailable datasets, imported curves and model-provenance gaps remain disclosed.
+Successful execution checks the calculations and assertions; it does not validate
+empirical claims or reproduce unavailable inputs. Research experiments remain
+separate from the course and package.
