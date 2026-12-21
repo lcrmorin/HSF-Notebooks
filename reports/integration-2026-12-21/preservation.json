@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-21T05:50:20.774357+00:00",
+  "execution_report": "all-notebooks.json",
+  "notebooks": 72,
+  "data_files": 166,
+  "data_files_unchanged": true,
+  "original_snapshots_match_before_hashes": true,
+  "all_cell_sources_unchanged": true,
+  "all_notebooks_valid": true,
+  "all_report_source_hashes_match_saved_notebooks": true,
+  "passed_notebooks": 72,
+  "code_cells": 949,
+  "executed_cells": 949,
+  "png_figures": 435,
+  "error_outputs": 0,
+  "stderr_outputs": 0,
+  "verified_kernels": 72,
+  "package_source_sha256": "c43dc213b3765837c511295efaf1eb98f58bf20ce335c67f1246373cf8dcd7ce",
+  "current_package_matches_kernel_hash": true,
+  "representative_output_review": {
+    "15b": "All three Lasso fits reach the same objective, 3.576708; displayed KKT residuals and coefficient gaps are small. Convergence plots render correctly.",
+    "11abc": "QP/SLSQP comparisons, quadratic identities and authoritative LP feasibility checks pass in displayed outputs.",
+    "11hi": "Feasibility ceilings remain 50.9728% for equity and 49.3450% for duration-neutral bonds; infeasible target NaNs remain explicit. Feasibility plot renders correctly.",
+    "16f": "All 12 Question 2, 10 Question 3 and 9 Question 4 checks pass; the reordered QP difference displays zero at shown precision.",
+    "03a": "Mean-variance frontier and target annotations render correctly; displayed target solutions are finite."
+  },
+  "limits": [
+    "Execution and representative review do not independently validate every economic model or dataset.",
+    "Existing warning filters remain; zero captured stderr does not prove that no warnings were suppressed."
+  ]
+}

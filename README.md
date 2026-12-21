@@ -44,12 +44,22 @@ Poisson-binomial implementations, so each calculation stays separate.
 
 ## Setup
 
-These notebooks use the current `main` branch of
-[QuantToolBox](https://github.com/lcrmorin/QuantToolBox), including additions that
-are not assumed to be available in the published PyPI release. Updating this
-repository alone is insufficient: update the sibling package checkout as well,
-and install its `sklearn` extra as shown below. The saved audit records the
-exact package source hash used for validation.
+The latest audit used QuantToolBox
+[`eb3b3ac`](https://github.com/lcrmorin/QuantToolBox/commit/eb3b3ace98ebebb5516059e1bc851794d62a655b),
+including additions not yet available in the published PyPI release. The saved
+audit records the exact package source hash and notebook cell sources. Use this
+pinned package for the saved lessons:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@eb3b3ace98ebebb5516059e1bc851794d62a655b"
+python -m ipykernel install --sys-prefix --name hsf-notebooks
+jupyter lab
+```
+
+### Developing the package and notebooks together
 
 Keep this repository and the `QuantToolBox` checkout in the same parent
 folder. Install that checkout into the notebook environment so interactive
@@ -66,11 +76,23 @@ jupyter lab
 
 ## Execution audit
 
-The later [wording review](reports/language-cleanup-2026-12-21.md) changes explanations
-and a table label. It preserves the numerical calculations and saved figures; the
+The latest [integration audit](reports/integration-2026-12-21/summary.md) passes
+**72/72 notebooks, 949 code cells and 435 PNG figures** against the updated package.
+Every kernel verified the same tested package source. No errors or notebook stderr
+were captured; notebook cell sources and all 166 data files were preserved.
+The notebook runner's 13 tests also pass. Dedicated teaching lessons remain below.
+
+Existing warning filters remain; zero captured stderr does not establish that no
+warning was suppressed. Execution does not establish full empirical reproduction
+where source data or imported-result provenance is unavailable.
+
+### Previous replacement audit: 72 notebooks
+
+The [wording review](reports/language-cleanup-2026-12-21.md) changed explanations
+and a table label. The later integration run above includes those changes. The
 execution reports below remain records of their original source versions.
 
-The current [full replacement audit](reports/replacements-2026-12-20/all-notebooks.json)
+The previous [full replacement audit](reports/replacements-2026-12-20/all-notebooks.json)
 passes **72/72 notebooks, 949 code cells and 435 PNG figures**, with no error
 outputs or captured notebook stderr. Every kernel verified the local package,
 and the report records the notebook cell sources used for that run. Existing warning filters remain;
