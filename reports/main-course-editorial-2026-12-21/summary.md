@@ -2,7 +2,8 @@
 
 The collection has seven technical lessons and 52 main-course notebooks.
 All **59 notebooks** executed from start to finish in fresh kernels: **1029 code cells and 455 PNG figures**, with no errors or notebook stderr.
-The [execution record](all-notebooks.json) verifies the imported package source and current notebook cell hashes.
+The [execution record](validated-notebooks.json) verifies the imported package source and current notebook cell hashes.
+The full run was followed by six targeted reruns after final prose cross-reference corrections; both source records are retained.
 All 21 runner, navigation and grouping tests passed.
 
 ## Lesson changes
