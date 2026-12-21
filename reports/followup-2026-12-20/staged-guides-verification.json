@@ -1,0 +1,22 @@
+{
+  "files": [
+    "README.md",
+    "INDEX.md",
+    "CHAPTERS.md",
+    "SESSION_HANDOFF.md"
+  ],
+  "primary_lessons": 71,
+  "actual_notebooks": 71,
+  "checked_local_links": 170,
+  "deployment_fallback_links": 30,
+  "link_failures": [],
+  "anchor_check": "Python-Markdown toc/tables rendering, plus explicit notebook part IDs",
+  "historical_handoff_body_unchanged": true,
+  "individual_historical_study_rows_preserved": true,
+  "guide_hashes": {
+    "README.md": "d5d75f576e5c21086a39a81f026b39cba910928a2559adca37a7738e52fcb946",
+    "INDEX.md": "e3bbe91236cefa437265c1c2bee3c63d1d245503586712dd1794b81a69bb0f60",
+    "CHAPTERS.md": "7117ccc7536cf05ac56f7e6e5901fe383436e7b600f5e39cb367f5cfb6370805",
+    "SESSION_HANDOFF.md": "9ca66b01a512b50e7ecd7bcf53dca60470b74904eb298197f008bb762e59b678"
+  }
+}

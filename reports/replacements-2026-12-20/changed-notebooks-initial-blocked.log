@@ -1,0 +1,9 @@
+Running 8 notebooks; local toolbox: /Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py
+1/8 failed 05e_biodiversity_pollution.ipynb (0.11s, 0 stderr outputs)
+2/8 failed 00_tutorial.ipynb (0.11s, 0 stderr outputs)
+3/8 failed 09e_emission_trend_forecasting.ipynb (0.01s, 0 stderr outputs)
+4/8 failed 11abc_tracking_error_objectives_and_optimization.ipynb (0.01s, 0 stderr outputs)
+5/8 failed 11l_net_zero_barahhou_te_decomposition.ipynb (0.01s, 0 stderr outputs)
+6/8 failed 11hi_net_zero_optimization_and_results.ipynb (0.01s, 0 stderr outputs)
+7/8 failed 15d_svm_margins_and_duality.ipynb (0.01s, 0 stderr outputs)
+8/8 failed 15b_lasso_regularization_path.ipynb (0.01s, 0 stderr outputs)

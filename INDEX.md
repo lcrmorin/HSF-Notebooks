@@ -1,6 +1,6 @@
 # Notebook index
 
-83 lessons covering the Handbook of Sustainable Finance. Run each notebook from
+72 lessons covering the Handbook of Sustainable Finance. Run each notebook from
 top to bottom. Combined letter codes identify merged lessons; their original
 codes remain as part labels and retain their local exercise numbering.
 
@@ -65,10 +65,8 @@ codes remain as part labels and retain their local exercise numbering.
 - [Chapter 8 (Economic Modeling) — NGFS Transition Scenarios](notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb)
 - [Chapter 8 (Economic Modeling) — COP Emissions Tracking](notebooks/hsf/08o_cop_emissions_tracking.ipynb)
 - [Input-output fundamentals and carbon tiers](notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb) — parts [08p](notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb#part-08p), [08q](notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb#part-08q)
-- [Chapter 8 (Economic Modeling) — EEIO Multi-Region Toy Accounting](notebooks/hsf/08r_eeio_multiregion_toy_accounting.ipynb)
-- [Chapter 8 (Economic Modeling) — EEIO Carbon Tax Pass-Through](notebooks/hsf/08s_eeio_carbon_tax_pass_through.ipynb)
-- [Chapter 8 (Economic Modeling) — EEIO Carbon Tax by Country (WIOD & EXIOBASE)](notebooks/hsf/08t_eeio_carbon_tax_by_country.ipynb)
-- [Chapter 8 (Economic Modeling) — OECD / Non-OECD Trade Carbon Balance](notebooks/hsf/08u_eeio_oecd_trade_carbon_balance.ipynb)
+- [Multi-region EEIO and trade carbon accounting](notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb) — parts [08r](notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb#part-08r), [08u](notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb#part-08u)
+- [Carbon-tax pass-through and country applications](notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb) — parts [08s](notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb#part-08s), [08t](notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb#part-08t)
 
 ## Chapter 9
 
@@ -76,28 +74,22 @@ codes remain as part labels and retain their local exercise numbering.
 - [GHG accounting and portfolio intensity](notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb) — parts [09b](notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb#part-09b), [09c](notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb#part-09c)
 - [09d — Global Warming Potential and radiative forcing](notebooks/hsf/09d_gwp_radiative_forcing.ipynb)
 - [09e — Emission trend forecasting](notebooks/hsf/09e_emission_trend_forecasting.ipynb)
-- [09f — Transition pathways, PAC/CAT-style scoring, and carbon-accounting addenda](notebooks/hsf/09f_transition_pathways_pac_scoring.ipynb)
-- [09g — CDP-style net-zero commitment tracking](notebooks/hsf/09g_cdp_netzero_tracking.ipynb)
+- [Transition pathways and commitment tracking](notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb) — parts [09f](notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb#part-09f), [09g](notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb#part-09g)
 
 ## Chapter 10
 
-- [10a — Cost-benefit analysis](notebooks/hsf/10a_cost_benefit_analysis.ipynb)
-- [10b — Decarbonization investment pathways](notebooks/hsf/10b_decarbonization_investment_pathways.ipynb)
+- [Project appraisal and transition investment](notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb) — parts [10a](notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb#part-10a), [10b](notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb#part-10b)
 - [Externalities and environmental policy](notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb) — parts [10c](notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb#part-10c), [10d](notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb#part-10d), [10e](notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb#part-10e)
 - [10f — The real-world carbon-pricing landscape](notebooks/hsf/10f_carbon_pricing_landscape.ipynb)
 - [10g — Stranded fossil-fuel assets](notebooks/hsf/10g_stranded_fossil_assets.ipynb)
 
 ## Chapter 11
 
-- [11a — Tracking-error optimization basics](notebooks/hsf/11a_tracking_error_optimization_basics.ipynb)
-- [11b — L1/L2 norm illustration and the L1 mixed-norm reformulation](notebooks/hsf/11b_l1_l2_norm_reformulation.ipynb)
-- [11c — Quadratic-form verification](notebooks/hsf/11c_quadratic_form_verification.ipynb)
-- [11d — Decarbonization toy examples](notebooks/hsf/11d_decarbonization_toy_examples.ipynb)
-- [11e — Decarbonization results: risk-vs-reduction frontiers](notebooks/hsf/11e_decarbonization_results.ipynb)
+- [Tracking-error objectives and optimization](notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb) — parts [11a](notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb#part-11a), [11c](notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb#part-11c), [11b](notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb#part-11b)
+- [Decarbonization mechanisms and frontier results](notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb) — parts [11d](notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb#part-11d), [11e](notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb#part-11e)
 - [Net-zero pathways and carbon budgets](notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb) — parts [11f](notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb#part-11f), [11g](notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb#part-11g)
 - [Net-zero portfolio optimization and results](notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb) — parts [11h](notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb#part-11h), [11i](notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb#part-11i)
-- [11j — Taxonomy and thematic instruments](notebooks/hsf/11j_net_zero_taxonomy_and_thematic.ipynb)
-- [11k — Net-zero core-satellite allocation](notebooks/hsf/11k_net_zero_core_satellite.ipynb)
+- [Thematic instruments and core-satellite allocation](notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb) — parts [11j](notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb#part-11j), [11k](notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb#part-11k)
 - [11l — Barahhou tracking-error decomposition](notebooks/hsf/11l_net_zero_barahhou_te_decomposition.ipynb)
 
 ## Chapter 12
@@ -105,27 +97,24 @@ codes remain as part labels and retain their local exercise numbering.
 - [12a — Crop and Climate Indices](notebooks/hsf/12a_crop_climate_indices.ipynb)
 - [12b — Geodesy, Wind Direction, and Map Projections](notebooks/hsf/12b_geodesy_wind_and_map_projections.ipynb)
 - [Climate-model grid resolution](notebooks/hsf/12cd_climate_model_grid_resolution.ipynb) — parts [12c](notebooks/hsf/12cd_climate_model_grid_resolution.ipynb#part-12c), [12d](notebooks/hsf/12cd_climate_model_grid_resolution.ipynb#part-12d)
-- [12e — ND-GAIN Country Vulnerability Index](notebooks/hsf/12e_ndgain_country_vulnerability.ipynb)
-- [12f — Climate Risk Index and IPCC Hazard-Impact Tables](notebooks/hsf/12f_cri_and_ipcc_hazard_impact.ipynb)
+- [Country vulnerability and hazard indicators](notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb) — parts [12e](notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb#part-12e), [12f](notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb#part-12f)
 - [Physical-risk losses and exposures](notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb) — parts [12g](notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb#part-12g), [12h](notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb#part-12h)
-- [12i — Extreme-Value Distributions for Hazard Modeling](notebooks/hsf/12i_extreme_value_distributions.ipynb)
-- [12j — Physical Vulnerability (Damage) Curves](notebooks/hsf/12j_vulnerability_curves.ipynb)
+- [Physical hazards and damage curves](notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb) — parts [12i](notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb#part-12i), [12j](notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb#part-12j)
 
 ## Chapter 13
 
 - [Structural credit risk under climate shocks](notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb) — parts [13a](notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb#part-13a), [13b](notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb#part-13b), [13c](notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb#part-13c)
 - [13d — Jump-Diffusion Climate Risk and Piecewise-Exponential Hazard Curves](notebooks/hsf/13d_jump_diffusion_and_hazard_curves.ipynb)
 - [Rating transitions and climate stress](notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb) — parts [13e](notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb#part-13e), [13f](notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb#part-13f)
-- [13g — Single-Factor Conditional Default under a Climate Factor](notebooks/hsf/13g_single_factor_conditional_default.ipynb)
-- [13h — Structural Stochastic LGD under a Climate Factor](notebooks/hsf/13h_stochastic_lgd_climate.ipynb)
-- [13i — Vasicek Implied LGD and Climate-Correlation Calibration](notebooks/hsf/13i_vasicek_implied_lgd_and_calibration.ipynb)
-- [13j — Portfolio Default-Rate Distribution: Three Methods](notebooks/hsf/13j_default_rate_distribution_methods.ipynb)
+- [Conditional default and portfolio distributions](notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb) — parts [13g](notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb#part-13g), [13j](notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb#part-13j)
+- [LGD models and calibration](notebooks/hsf/13hi_lgd_models_and_calibration.ipynb) — parts [13h](notebooks/hsf/13hi_lgd_models_and_calibration.ipynb#part-13h), [13i](notebooks/hsf/13hi_lgd_models_and_calibration.ipynb#part-13i)
 
 ## Chapter 15
 
-- [15a — Copula Functions and Diagrams](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb)
-- [15b — Lasso Regularization Path](notebooks/hsf/15b_lasso_regularization_path.ipynb)
+- [15a — Copula Functions, Diagrams and NORTA](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb)
+- [15b — Lasso paths, CCD and ADMM convergence](notebooks/hsf/15b_lasso_regularization_path.ipynb)
 - [15c — Linear Programming and Duality](notebooks/hsf/15c_linear_programming_duality.ipynb)
+- [15d — SVM margins and duality](notebooks/hsf/15d_svm_margins_and_duality.ipynb) — explicit primal/dual teaching models compared with the general library adapter
 
 ## Chapter 16
 

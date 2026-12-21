@@ -1,15 +1,28 @@
 # Session handoff — HSF MATLAB → Python translation project
 
-> Execution audit (2026-10-11): all 83 notebooks passed in fresh kernels
-> against the local toolbox; outputs refreshed, 940 code cells executed,
-> and no emitted notebook warnings on final runs. See
-> [README.md](README.md#execution-audit) and
-> [the execution report](reports/notebook-execution.json).
+> **Current publication checkpoint — 2026-12-21:**
+> [72/72 notebooks passed](reports/replacements-2026-12-20/all-notebooks.json),
+> with 949 code cells and 435 figures. Dedicated Lasso (15b) and
+> [SVM (15d)](notebooks/hsf/15d_svm_margins_and_duality.ipynb) lessons retain explicit
+> algorithms and compare them with general-use library APIs.
+> [The replacement report](reports/replacements-2026-12-20/notebook-changes.md)
+> records the source hashes, numerical changes and checks.
 >
-> Current layout: the collection contains 83 notebooks after ten merges.
-> Read [INDEX.md](INDEX.md) and [CHAPTERS.md](CHAPTERS.md) for current filenames
-> and scope. The progress snapshot and outstanding-commit list below are historical.
+> Use the current package `main` checkout and its `sklearn` extra, following
+> [README setup](README.md#setup). Repository publication does not imply that
+> the published PyPI release contains these additions. Current work is tracked in
+> [CHAPTERS.md](CHAPTERS.md#follow-up-plan-2026-12-20) and
+> [the package work plan](https://github.com/lcrmorin/QuantToolBox/blob/main/docs/migration_map.md#current-package-work-plan-2026-12-20).
+> Research protocols and pilot outputs remain separately owned local material,
+> outside the package/teaching publication.
+>
+> The 83→77→73→71 merges and the added SVM lesson lead to the current 72 lessons.
+> Read [INDEX.md](INDEX.md) for active filenames. Earlier execution snapshots remain
+> in [the audit history](README.md#execution-audit). The legacy cloud paths,
+> workflow instructions and outstanding-commit list below are historical;
+> they do not describe the current workspace or override current user instructions.
 
+## Historical translation handoff
 
 Read this first in any new session before doing anything else. It's the
 continuity note for a long-running project translating Thierry Roncalli's

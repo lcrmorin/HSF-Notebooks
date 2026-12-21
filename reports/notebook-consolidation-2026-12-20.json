@@ -1,0 +1,503 @@
+{
+  "applied_at": "2026-12-20T06:18:52.622986+00:00",
+  "canonical_workspace": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks",
+  "recovery_root": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20",
+  "original_manifest": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/manifest.json",
+  "moves": [
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09f_transition_pathways_pac_scoring.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/09f_transition_pathways_pac_scoring.ipynb",
+      "bytes": 517722,
+      "sha256": "0ee80fbaebbdc55a56de23f32fb37da8af41354dee845df5ee0e748f1ac0b8a2"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09g_cdp_netzero_tracking.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/09g_cdp_netzero_tracking.ipynb",
+      "bytes": 203834,
+      "sha256": "efdf8cc4259064aa075a15775baaf719b7c943d07a362342ba77bfa3ade409c4"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11a_tracking_error_optimization_basics.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/11a_tracking_error_optimization_basics.ipynb",
+      "bytes": 131967,
+      "sha256": "87983081900aed7edb5981d682cccf3f29e38cfc74330ec7778a5c8029111da9"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11b_l1_l2_norm_reformulation.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/11b_l1_l2_norm_reformulation.ipynb",
+      "bytes": 177395,
+      "sha256": "a21fe19dc76324625f7bc86614c815af69a6a7ae03ebe582820a7dfe414bcdba"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11c_quadratic_form_verification.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/11c_quadratic_form_verification.ipynb",
+      "bytes": 36152,
+      "sha256": "9ef28518d524de8414615dab69081dbd1bfe1034e42b08115ff18ce9004b8e7a"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12e_ndgain_country_vulnerability.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/12e_ndgain_country_vulnerability.ipynb",
+      "bytes": 193225,
+      "sha256": "0b0bb4dbd829d7bc24724d691a20ae94af09eb6a31dba0f79517e17207f266fa"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12f_cri_and_ipcc_hazard_impact.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-package-fixes-2026-12-20/retired-notebooks/12f_cri_and_ipcc_hazard_impact.ipynb",
+      "bytes": 129195,
+      "sha256": "89d777f916c8361908c1b14ad9409c945005fd5688bd7fc5e21286161e16faa8"
+    }
+  ],
+  "updated_files": [
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
+      "bytes": 652053,
+      "sha256": "5cb584122a10250ff9e32b6f9cdbdd0f5283fa9fa0eb43ce2ea616b1b1527830"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08g_palaeoclimate_consensus.ipynb",
+      "bytes": 1023206,
+      "sha256": "f62f0b67611b109c730ae42fb33c14a2d30a9ba017722686dc05071d47d453b5"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "bytes": 730889,
+      "sha256": "8a73914f8f91bf93ae4f7f8aa0d1ea7aac966533f505cc45ebeabcee4dcd4314"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb",
+      "bytes": 764242,
+      "sha256": "ee83d5ab8f36ba6a4d3a03b651236b3c4da945e7a694dc1cfd0044fb75a26dcb"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "bytes": 187887,
+      "sha256": "09ae5eeb33be789e3d77ac92977c888f56dfae3e75836e1b1f91e6b4f808afda"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12cd_climate_model_grid_resolution.ipynb",
+      "bytes": 114092,
+      "sha256": "43bd4e744d50d21135c1013944bd01d6eb9cb455a4a9238729b29f9974f644fd"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+      "bytes": 866136,
+      "sha256": "36e9134b413418183782efdc9c1ae54d850229fc19d8fac39a104f491eb83a17"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
+      "bytes": 1176957,
+      "sha256": "3109d4d91c3d0ff9033b8ce1b7823bc63b2e311f27b21a516b9fea5a04e16c6a"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13d_jump_diffusion_and_hazard_curves.ipynb",
+      "bytes": 148990,
+      "sha256": "4044d7a2073a96c25ad4b24d1e32bff20f63ee5e6befe57fd2e100ace60e7791"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08k_iam_rcp_pathways.ipynb",
+      "bytes": 530859,
+      "sha256": "4d2a579d8ab356ccfd131472c18befd8f42b1522f9b05443cf89b3bffa57d3d8"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08e_anthropogenic_temperature_carbon_budget.ipynb",
+      "bytes": 766955,
+      "sha256": "8f8a029fe9fd200bf1c973c2fa662a921c3ae35dcdfe9f815fe93169c890c888"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09d_gwp_radiative_forcing.ipynb",
+      "bytes": 207820,
+      "sha256": "33a120483ab67d9c75106d70a9917311717db6f57a6cfac1e943f1ab2990abb0"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/05a_impact_market_instruments.ipynb",
+      "bytes": 493885,
+      "sha256": "86ad067b3288bcce38a895563d2c34562b378356487244772c176297f4f966cc"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/02a_ratings_and_transitions.ipynb",
+      "bytes": 407439,
+      "sha256": "8078e538b8c5ab7a97f52b3472128efee6632c2d7bc8413634e38c4018ffdbd9"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08o_cop_emissions_tracking.ipynb",
+      "bytes": 332468,
+      "sha256": "ec98ffda4e4dc600e76bb1f0e4482e98908930cc3147304e8739aff208ac42d0"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/07_accounting.ipynb",
+      "bytes": 99014,
+      "sha256": "b8f66029084252fd4b951ca53ef6db4dfaff371f70b13b9f40d62d9e375c830f"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "bytes": 792742,
+      "sha256": "793a908712ec2af0c0d9bb43da3ab6ed40b4bbca4410599f406cef60b85eefdc"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08c_physics_ice_albedo.ipynb",
+      "bytes": 437479,
+      "sha256": "4c11a268faa61350afc48402b8613d4d53efc94aeca25217b3517d7a22a136a0"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08b_physics_feedbacks_sensitivity.ipynb",
+      "bytes": 634788,
+      "sha256": "cba712c924cf826f3fd70c6d7cc7346d676d338ce934f2943c74f3d7b0bce7a4"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "bytes": 302363,
+      "sha256": "df8dbd90348847c7dd6fd333172e57cc58e0510efd4e29e92d32b0efa6e57678"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/03c_performance_measurement.ipynb",
+      "bytes": 1324139,
+      "sha256": "3c81e6b41e23c50f3cf9013ea4d54ea55b47653fd1fdfdd14da4eed167976109"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/10b_decarbonization_investment_pathways.ipynb",
+      "bytes": 295376,
+      "sha256": "6eea56dbd2e9235f6c1bcc9a326225a37f51a71ee253956c013c9d38cf90ed3d"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
+      "bytes": 1436711,
+      "sha256": "d137c8f232a3a2db95e59e4fa6ed5fb40d10132f7d523186e89bc22f3778ccd1"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08i_dice_carbon_climate_module.ipynb",
+      "bytes": 289600,
+      "sha256": "7ca6c7efc50e1bd3db45e786bfe1299500b4751dc9bb1dd22b99cc979bc310cb"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+      "bytes": 90071,
+      "sha256": "04e8938043bbc3bc7748745f59212c810f568d6c7bf4747b0249019ff97bdacd"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
+      "bytes": 170629,
+      "sha256": "a0fae4365b1d50d52969e31023a71275a05f9b0e2a2979d6d064ebdeed38b963"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11j_net_zero_taxonomy_and_thematic.ipynb",
+      "bytes": 317662,
+      "sha256": "5bbfacd11458e365b52437cd256bc8806e0343acec8fc0c5c5cd209996372ce3"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "bytes": 727856,
+      "sha256": "36a2cd61ebf36c89f8935b8a7eca95ebb432e61fb96fe51acebcc58ccf60e900"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11l_net_zero_barahhou_te_decomposition.ipynb",
+      "bytes": 1094180,
+      "sha256": "7b7a6647d90fbd57d8e5e57aebfcbd4af2f97a4ec23c793e107967e20833f901"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/02b_scoring_methodology.ipynb",
+      "bytes": 1652484,
+      "sha256": "f0cdf8538ec279634fe055db1050dd57790e8bada9bdc2887ef2d64c7a951e1b"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08f_anthropogenic_shares_intensity_multigas.ipynb",
+      "bytes": 497733,
+      "sha256": "82f514415f3cf692b8cd6025e34eecbaaf4bf217d925480e5b374968787283ee"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb",
+      "bytes": 781214,
+      "sha256": "37533fae639c5ed44445d20720ffa9649840db944437ffbc1aa25e92cb812003"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "bytes": 269294,
+      "sha256": "c6a0eecc9dc25bf14387d170eff11c2cc9e5be7400b980f207b1c21fb12ce37e"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/03b_pastor_pedersen_te.ipynb",
+      "bytes": 715762,
+      "sha256": "b065abb146f2491731bbb426d9b7e5684d1f9fd18bef75ebf3d02c7443aa63f6"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08h_dice_calibration_building_blocks.ipynb",
+      "bytes": 787628,
+      "sha256": "e21af4332be6936f356d04bac00182d224bcdbea3f40b28e6901146b398439fe"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+      "bytes": 145859,
+      "sha256": "268436d5786a65648f93d153462aae88c50a98609e24914e66c74109bdf48eca"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/15b_lasso_regularization_path.ipynb",
+      "bytes": 63537,
+      "sha256": "835333ac6902624625272d75069dc3729a671686532af737e5a25446a518fc2e"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12a_crop_climate_indices.ipynb",
+      "bytes": 55637,
+      "sha256": "605a48c0a973c2eed94c241f4a997b5b2369c9732843ce32ff66f2f417e6ed45"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08l_iam_scenario_databases.ipynb",
+      "bytes": 1931941,
+      "sha256": "caac60fba69273b21415b874fbd9e1907407ab9825664d04697f5a1c40ca9093"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
+      "bytes": 983279,
+      "sha256": "0182efafe19c146f70104af5f14aeb704e27a453745de3cdcaff9bd01f238d3a"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/04d_real_assets_impact.ipynb",
+      "bytes": 71135,
+      "sha256": "54076b150adcfb811e196deeec2b90a67b65676a1721b747281a85f66e85fa24"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11k_net_zero_core_satellite.ipynb",
+      "bytes": 25665,
+      "sha256": "d996b5856e2624ca776598135dc38f8f66bbc2268c6f44dbc1f20dc66d7822cb"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08a_physics_energy_balance.ipynb",
+      "bytes": 292072,
+      "sha256": "4980c4785fdd359a714674d6726b9da9e65cc02b1db899560e68f723f743614e"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb",
+      "bytes": 387236,
+      "sha256": "ba49a4c24c2e8cf68b25a99df27b679cd43541d3e1c11853850ee322ebfdf4d8"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08d_physics_bifurcations_chaos.ipynb",
+      "bytes": 854072,
+      "sha256": "d9357c3bc2980781d0c255e79c31108caf832eba1321373aa0b2babe2ea94466"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb",
+      "bytes": 313054,
+      "sha256": "231e2cb92e3de3be6c450aef9f28846474ab75d103cf7d22c1cb717183b7e12a"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08j_dice_scenario_runs_and_scc.ipynb",
+      "bytes": 558579,
+      "sha256": "2ea8475b5e5cfad51e611057e04aedddc4297f175ab62e8510952d3d0be33191"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb",
+      "bytes": 409887,
+      "sha256": "234b1d00af626199161a540e6045f2c0db79b922001ea9847ed3c155b53d4574"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/10a_cost_benefit_analysis.ipynb",
+      "bytes": 11091,
+      "sha256": "54d3d162ca0464d92be12b717f6b69c0f5864a6bb43fa008accc82778015b0ad"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "bytes": 354381,
+      "sha256": "a01fab9d81505384ea316905feb1e45e04a382352697899cf4cb86be2dd12aa1"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "bytes": 351644,
+      "sha256": "c936d6bec555caf3f0d79e561307693f73fb6ec987cf67a2b3c395f4a413ae41"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/00_tutorial.ipynb",
+      "bytes": 358927,
+      "sha256": "90ea11c0c40b199e3428c7225ebfb19171f48eb6794391edb0d28d5b28da89f6"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb",
+      "bytes": 331279,
+      "sha256": "8fb2096cccf9694f841d0dee74a07c8561cab1148f054d86c8191a11bdf0560d"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb",
+      "bytes": 242950,
+      "sha256": "b49fe4e74f854077a7b22628cbab9e0afb649991867d200f7af301f15aeb08c9"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09a_carbon_budget_accounting.ipynb",
+      "bytes": 343068,
+      "sha256": "5da350aabf8bdbf42442430725eb39b6ac93180ae8e3108bacbd8e2185be7632"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/03a_esg_risk_and_factors.ipynb",
+      "bytes": 301832,
+      "sha256": "4ea6fa41ee7da975eae7783a3e8a6a2608e189910cd23e6996dd180d49ae6058"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12b_geodesy_wind_and_map_projections.ipynb",
+      "bytes": 551582,
+      "sha256": "b858201867eca256d36214d544c3acf74b363c46a7a8231e6292065c5259f7fc"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/01_introduction.ipynb",
+      "bytes": 211827,
+      "sha256": "d612de6a2f82d6b02c39f491cff66e72eb53c9c3e0c6c481791059ebfdd25c32"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/06_engagement.ipynb",
+      "bytes": 725827,
+      "sha256": "31eff15c2069621085d4937d0b2ec99e7007e82b3bf5012c7744f3cb1f5d01c7"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/05e_biodiversity_pollution.ipynb",
+      "bytes": 544975,
+      "sha256": "d4f5fcde7796fc44fee6db0fd9b870a287c4cef8e774baa6ab202b693d8514ee"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb",
+      "bytes": 586729,
+      "sha256": "f2db9b5927e676a863c2632e94874a53e6190d45c857649e686d7814364943b2"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "bytes": 667226,
+      "sha256": "479c0c9372d896f41f3c2f58719acc0d90d4869f98c8732890c617a1aea6e58e"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
+      "bytes": 206731,
+      "sha256": "d2d65145967d9c96ce082fd0b6eaa18553de1a5abbb886d4ebe81994c369bc2f"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
+      "bytes": 538116,
+      "sha256": "878780f3262d1ace37489380a8f696c0585d0c1d22e1385f5756e49102e1b836"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb",
+      "bytes": 217155,
+      "sha256": "846f59ff964069d2829aa03d4002271ad831f6e03dbf0e8ec52c60c3d045d1e9"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+      "bytes": 125366,
+      "sha256": "63435874477508b540958a433361c77ba8cd1d3b3e221353029b44f87400d7fc"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08m_iam_ssp_pathways.ipynb",
+      "bytes": 854287,
+      "sha256": "fc5e88d00699dad30590056b11fa85922c0ca6a2ab55cdfaa424b8a1e8e7039e"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13hi_lgd_models_and_calibration.ipynb",
+      "bytes": 297558,
+      "sha256": "75f2eac466304da2cb7d96a13e53002151b24925ab02606e9e1e80bf4583a86a"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09e_emission_trend_forecasting.ipynb",
+      "bytes": 347496,
+      "sha256": "526ef08bd38d230acad7b867af146c3f327a83cf0cd3c877a1c901a0b8fc64f4"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+      "bytes": 162325,
+      "sha256": "17a59dbfc6fa07b49cb604bf2cba38492577e69d1dc9a19ce71b19d64c1a381b"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/04c_the_greenium.ipynb",
+      "bytes": 329535,
+      "sha256": "e8d651868cab922e550a02dc96ce5727f711fb634c472397d928a58a89426cf6"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/15a_copula_functions_and_diagrams.ipynb",
+      "bytes": 1496179,
+      "sha256": "935cda948f10f18cd4f902d168d2225c1de142b84171cb01524fc45897390324"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/15c_linear_programming_duality.ipynb",
+      "bytes": 17221,
+      "sha256": "faabff337d9aaea8c7cf7bf05ccf30292d634c6f5308eba1117b41a366a085c7"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/README.md",
+      "bytes": 7844,
+      "sha256": "572ef4fee3fefb1edb629d8f2cd37d9a5ae87a0dad07c0a13ee4afa073e5fe36"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/INDEX.md",
+      "bytes": 11913,
+      "sha256": "3a3d83494150235237674e20ef70c89bcbc35aa860dc1df3a74426155494024d"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/CHAPTERS.md",
+      "bytes": 14564,
+      "sha256": "31a0795ae69b8cf31a945ad40559fbfb862fb66e9223f5e226978823683685e6"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/SESSION_HANDOFF.md",
+      "bytes": 11649,
+      "sha256": "89aaf3216e88888265d579619accc50367b2420a0709023f5bd2c944c7fb793e"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/reports/notebook-execution.json",
+      "bytes": 121693,
+      "sha256": "d4c1182e01523630cb33c966c47a1639a83e42dd6009ea334c01547b5d55290d"
+    },
+    {
+      "path": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/reports/notebook-note-updates-2026-12-20.json",
+      "bytes": 9506,
+      "sha256": "243fd30432e7461cfd72513104ab4c93f01e53b63ed7583e515a44c7f92705f3"
+    }
+  ],
+  "merges": {
+    "09f_transition_pathways_pac_scoring.ipynb": {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "anchor": "part-09f"
+    },
+    "09g_cdp_netzero_tracking.ipynb": {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "anchor": "part-09g"
+    },
+    "11a_tracking_error_optimization_basics.ipynb": {
+      "notebook": "11abc_tracking_error_objectives_and_optimization.ipynb",
+      "anchor": "part-11a"
+    },
+    "11b_l1_l2_norm_reformulation.ipynb": {
+      "notebook": "11abc_tracking_error_objectives_and_optimization.ipynb",
+      "anchor": "part-11b"
+    },
+    "11c_quadratic_form_verification.ipynb": {
+      "notebook": "11abc_tracking_error_objectives_and_optimization.ipynb",
+      "anchor": "part-11c"
+    },
+    "12e_ndgain_country_vulnerability.ipynb": {
+      "notebook": "12ef_country_vulnerability_and_hazard_indicators.ipynb",
+      "anchor": "part-12e"
+    },
+    "12f_cri_and_ipcc_hazard_impact.ipynb": {
+      "notebook": "12ef_country_vulnerability_and_hazard_indicators.ipynb",
+      "anchor": "part-12f"
+    }
+  },
+  "validation": {
+    "notebooks": 73,
+    "identical_retained_sources": 66,
+    "updated_explanations": [
+      "02a_ratings_and_transitions.ipynb",
+      "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "13abc_structural_credit_and_climate_shocks.ipynb",
+      "13ef_rating_transitions_and_climate_stress.ipynb",
+      "13gj_conditional_default_and_portfolio_distributions.ipynb"
+    ],
+    "new_merged_lessons": [
+      "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "11abc_tracking_error_objectives_and_optimization.ipynb",
+      "12ef_country_vulnerability_and_hazard_indicators.ipynb"
+    ],
+    "code_cells": 939,
+    "png_figures": 425,
+    "merged_figures": {
+      "09fg_transition_pathways_and_commitment_tracking.ipynb": 7,
+      "11abc_tracking_error_objectives_and_optimization.ipynb": 2,
+      "12ef_country_vulnerability_and_hazard_indicators.ipynb": 3
+    },
+    "with_stderr": [],
+    "package_source_sha256": "e3913f7fe0ff924388d35928488c7c45c3fd36c3d97c1b60016ad03bfdc88f8d"
+  },
+  "execution_report": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/reports/notebook-execution.json"
+}

@@ -14,7 +14,7 @@ run.
 
 ## Navigation
 
-The collection contains **83 notebooks**. Start with the [notebook index](INDEX.md),
+The collection contains **72 notebooks**. Start with the [notebook index](INDEX.md),
 which lists each lesson and the original section codes combined within merged lessons.
 Merged notebooks have a contents list and retain local exercise numbers within each part.
 
@@ -36,8 +36,10 @@ aren't duplicated here.
 
 ## Status
 
-All 16 chapters are complete — see [`CHAPTERS.md`](CHAPTERS.md) for the
-chapter-by-chapter tracker.
+Teaching coverage for all 16 chapters is implemented, subject to the explicitly
+documented data omissions and imported results. This does not mean every empirical
+result has been independently reproduced. See [`CHAPTERS.md`](CHAPTERS.md) for the
+chapter tracker and [current follow-up plan](CHAPTERS.md#follow-up-plan-2026-12-20).
 
 Notebook helpers that turned out to be generic enough have since been
 promoted into `quanttoolbox` directly, and the notebooks delegate to
@@ -49,42 +51,157 @@ single shared implementation would defeat.
 
 ## Setup
 
+These notebooks use the current `main` branch of
+[QuantToolBox](https://github.com/lcrmorin/QuantToolBox), including additions that
+are not assumed to be available in the published PyPI release. Updating this
+repository alone is insufficient: update the sibling package checkout as well,
+and install its `sklearn` extra as shown below. The saved audit records the
+exact package source hash used for validation.
+
+Keep this repository and the `QuantToolBox` checkout in the same parent
+folder. Install that checkout into the notebook environment so interactive
+sessions use the same package checkout as the execution audit:
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python -m pip install -e "../QuantToolBox[sklearn]"
+python -m ipykernel install --sys-prefix --name hsf-notebooks
 jupyter lab
 ```
 
 ## Execution audit
 
-On 2026-10-11, all **83 notebooks** ran successfully from fresh kernels
-against the sibling `QuantToolBox/src` checkout: **940 code cells** and
-**424 PNG figures**, with no error outputs or emitted notebook warnings
-on the final runs. Outputs were refreshed and notebook formats validated.
-Representative figures were visually checked; this is an execution audit,
-not an independent verification of every model or dataset.
+The current [full replacement audit](reports/replacements-2026-12-20/all-notebooks.json)
+passes **72/72 notebooks, 949 code cells and 435 PNG figures**, with no error
+outputs or captured notebook stderr. Every kernel verified the local package,
+and notebook cell sources match the saved audit. Existing warning filters remain;
+zero captured stderr does not establish that no warning was suppressed.
 
-The audit added the missing `xlrd` dependency for the palaeoclimate `.xls`
-file and improved crowded date labels in the greenium charts. Existing
-notebook warning filters remain in place. See the
-[execution report](reports/notebook-execution.json) for individual timings,
-dependency versions, source hashes, and rechecks.
+The collection now has **72 notebooks**. Dedicated algorithm lessons remain
+separate from general-use estimators: [15b](notebooks/hsf/15b_lasso_regularization_path.ipynb)
+shows CCD/ADMM convergence and checks against the library Lasso adapter;
+[15d](notebooks/hsf/15d_svm_margins_and_duality.ipynb) compares explicit SVM primal/dual
+formulations with the library classifier, using margin, slack and dual-weight plots.
+
+The [replacement follow-up](reports/replacements-2026-12-20/notebook-changes.md)
+records the small helper delegations, corrected spline convention and targeted
+execution of all eight changed/new lessons, followed by the full 72-notebook run. The earlier full-collection audits
+below remain separate source snapshots. The local package and its `sklearn`
+extra are required for these new comparisons; a published package release is
+not assumed to include the new APIs.
+
+### Previous follow-up audit: 71 notebooks
+
+The previous collection had **71 notebooks**, following two teaching consolidations:
+
+- **10ab:** project appraisal followed by decarbonization investment pathways;
+- **11jk:** thematic instruments followed by core-satellite allocation.
+
+Both retain the original part links and exercise numbering. The copula lesson
+(`15a`) now follows the NORTA transformation from correlated normal draws through
+uniforms to lognormal marginals, with plots and an analytical correlation check.
+The [previous follow-up report](reports/notebook-followup-2026-12-20.json) records
+fresh-kernel execution against the final local package changes: **71/71 notebooks
+passed, 944 code cells executed, 431 PNG figures**, with no error outputs or
+captured notebook stderr. Existing warning filters elsewhere remain in place;
+zero captured stderr is not proof that no warning was suppressed. The controller's
+local-kernel transport notice remains in the run log. The
+[merge manifest](reports/notebook-followup-consolidation-2026-12-20.json) records
+all four original-to-archive moves, retained source cells and preservation checks.
+The earlier 73-notebook audit below is a separate snapshot.
+
+### Previous audit: 73 notebooks
+
+Before this follow-up, on 2026-12-20, all **73 notebooks** ran successfully from fresh kernels
+against the corrected local package: **939 code cells** and
+**425 PNG figures**, with no error outputs or notebook stderr.
+The full run was followed by fresh-kernel reruns of five lessons after final
+explanation updates. Existing warning filters elsewhere remain in place.
+
+Three further consolidations follow the earlier six pair merges:
+
+- **09fg:** transition pathways and scoring, then issuer commitment tracking;
+- **11abc:** constrained portfolios, quadratic identities, then L1 alternatives;
+- **12ef:** country vulnerability/readiness, observed impacts and projected hazards.
+
+Shared setup, original part anchors and local exercise numbering are retained.
+The 66 retained lessons outside the merges and explanation updates keep their
+cell sources unchanged. The IPCC precipitation loader now masks missing-value
+sentinels before unit conversion; all current input values remain unchanged.
+Credit-model notes describe almost-sure hitting times, zero-horizon default
+and finite threshold caps. The Merton plot checks finite probabilities rather
+than replacing missing results with zero. Issuer-chart notes distinguish
+supplied red points from the re-anchored schematic trend line.
+
+The emissions-trend lesson (`09e`) now reports convergence without its former
+covariance warning after the Whittle derivative corrections. Its noise
+calibration still uses the full historical sample: the filtered curves are
+retrospective illustrations, not out-of-sample forecast evidence. Convergence
+alone does not establish reliable uncertainty estimates from 14 observations.
+
+The [historical execution report](reports/notebook-execution.json) records each actual
+kernel executable, imported package path, dependencies and source hashes.
+The [follow-up report](reports/notebook-note-updates-2026-12-20.json) records
+the five final reruns. Notebook formats, links, part anchors and source hashes
+were checked; representative plots from each new lesson, the corrected
+emissions-trend fit and Merton calibration were visually reviewed.
+Execution and targeted regression checks do not prove every model or dataset
+in the collection correct.
+
+The audit used a local validation copy of the current notebooks and all
+166 data files. Canonical inputs were checked against captured hashes before
+applying the results. The [merge and recovery manifest](reports/notebook-consolidation-2026-12-20.json)
+records all three consolidations and exact recovery paths.
+
+The previous 77 notebooks, outputs, guides and report are preserved under
+`../_to_delete/hsf-package-fixes-2026-12-20/hsf-notebooks/`; the seven retired
+active files are moved under that archive's `retired-notebooks/` directory.
+This is protected recovery material despite the parent directory name.
+Earlier originals and audits remain in the preceding review backups,
+including `../_to_delete/hsf-notebook-merges-2026-12-20/`.
+
+### Repeating the audit
 
 To repeat the audit from this directory after the setup above:
 
 ```bash
-python -m ipykernel install --sys-prefix --name hsf-notebooks
-PYTHONPATH="../QuantToolBox/src" python scripts/execute_notebooks.py --kernel hsf-notebooks
+python scripts/execute_notebooks.py --kernel hsf-notebooks
 ```
 
-The runner starts a fresh kernel for each lesson and refreshes successful
-notebook outputs, so back up any outputs you want to retain. Failed runs
-leave the original notebook intact and save a partial copy in
-`reports/failed/`. Use `--pattern '04c*'` to rerun a lesson, `--jobs 1` to
-reduce memory use, or `--timeout 1200` to allow longer individual cells on
-slower machines. A subset run replaces the report unless `--report` names
-a separate file.
+The runner resolves the sibling `QuantToolBox/src` to an absolute path and
+checks that each fresh kernel imports that checkout. It works independently
+of the launching directory and any inherited `PYTHONPATH`. For another
+checkout location, pass `--toolbox-source /absolute/path/QuantToolBox/src`.
+A missing or mismatched local package fails the run instead of falling back
+to an installed release.
+
+Each result records the kernel's Python executable, dependency versions,
+imported toolbox path and Python source-tree hash, plus notebook source
+hashes before and after execution. Controller metadata is recorded separately.
+The report's legacy top-level environment fields summarize the kernels only
+when their values agree. The temporary environment check is removed before
+saving the lesson and does not change its execution numbering.
+
+Successful runs refresh notebook outputs, so back up any outputs you want
+to retain. Failed runs leave the original notebook intact and save a dated
+partial copy in `reports/failed/`. Edits made to a notebook while it runs
+are also preserved. Report writes are atomic; before replacing an existing
+report, the runner saves it as a dated `*.pre-run-*.json` file alongside it.
+Use `--pattern '04c*'` to rerun a lesson, `--jobs 1` to reduce memory use,
+`--timeout 1200` to allow longer individual cells, or `--report` to keep a
+subset audit separate from the full report.
+
+## Scope
+
+This repository publishes teaching notebooks and their numerical checks.
+Research protocols, pilot outputs and empirical validation studies are maintained
+separately and are not included in this publication. New research work needs its
+own data, ownership and validation plan.
+
+Package reliability fixes and library comparisons are tracked in the
+[package work plan](https://github.com/lcrmorin/QuantToolBox/blob/main/docs/migration_map.md#current-package-work-plan-2026-12-20).
 
 ## Data provenance
 
@@ -95,3 +212,11 @@ it isn't, the notebook documents where to obtain it and reads it from a
 path you provide. Where a notebook is missing a section because the
 underlying data isn't available, that's noted in the notebook itself
 rather than silently skipped.
+
+## Runner checks
+
+The runner has focused tests for local-package selection, actual kernel
+provenance, failure preservation, and concurrent edits. In the environment
+used above, install `pytest` and run `python -m pytest tests/test_execute_notebooks.py`.
+For headless output refreshes, keep the notebook inline plotting backend;
+forcing `MPLBACKEND=Agg` prevents embedded figures.
