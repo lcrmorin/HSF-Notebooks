@@ -1,16 +1,13 @@
 # hsf-notebooks
 
-A Jupyter notebook series covering the material in Thierry Roncalli's
-*Handbook of Sustainable Finance*, built on top of
-[`quanttoolbox`](https://github.com/lcrmorin/QuantToolBox) for the
-underlying quantitative-finance and risk-modeling functions (portfolio
-optimization, credit risk, copulas, carbon-budget/ESG measures, and so
-on).
+Jupyter lessons for Thierry Roncalli's *Handbook of Sustainable Finance*.
+The notebooks cover sustainable-finance concepts, data analysis and quantitative
+models, with plots and worked exercises. They use
+[`quanttoolbox`](https://github.com/lcrmorin/QuantToolBox) for portfolio optimization,
+credit risk, copulas and other shared calculations.
 
-The notebooks follow the book's own chapter structure (1. Introduction,
-2. ESG Scoring, ... 16. Exercise Solutions). This repo holds the
-notebooks themselves, plus whatever small sample data each one needs to
-run.
+The lessons follow the book's chapters. Small sample datasets are included where
+redistribution is permitted; each lesson identifies its data sources and omissions.
 
 ## Navigation
 
@@ -41,13 +38,9 @@ documented data omissions and imported results. This does not mean every empiric
 result has been independently reproduced. See [`CHAPTERS.md`](CHAPTERS.md) for the
 chapter tracker and [current follow-up plan](CHAPTERS.md#follow-up-plan-2026-12-20).
 
-Notebook helpers that turned out to be generic enough have since been
-promoted into `quanttoolbox` directly, and the notebooks delegate to
-them. A handful stay notebook-local on purpose — either tied to one
-chapter's specific model, or (as with `16d`'s Poisson-binomial PMF
-functions) because the notebook's own point is cross-checking
-independent implementations against each other, which delegating to a
-single shared implementation would defeat.
+Shared calculations use `quanttoolbox`. Model-specific helpers and teaching
+algorithms remain in the notebooks. For example, lesson 16d compares independent
+Poisson-binomial implementations, so each calculation stays separate.
 
 ## Setup
 
@@ -73,10 +66,14 @@ jupyter lab
 
 ## Execution audit
 
+The later [wording review](reports/language-cleanup-2026-12-21.md) changes explanations
+and a table label. It preserves the numerical calculations and saved figures; the
+execution reports below remain records of their original source versions.
+
 The current [full replacement audit](reports/replacements-2026-12-20/all-notebooks.json)
 passes **72/72 notebooks, 949 code cells and 435 PNG figures**, with no error
 outputs or captured notebook stderr. Every kernel verified the local package,
-and notebook cell sources match the saved audit. Existing warning filters remain;
+and the report records the notebook cell sources used for that run. Existing warning filters remain;
 zero captured stderr does not establish that no warning was suppressed.
 
 The collection now has **72 notebooks**. Dedicated algorithm lessons remain

@@ -1,4 +1,4 @@
-# Session handoff — HSF MATLAB → Python translation project
+# HSF notebook maintenance notes
 
 > **Current publication checkpoint — 2026-12-21:**
 > [72/72 notebooks passed](reports/replacements-2026-12-20/all-notebooks.json),
@@ -16,13 +16,13 @@
 > Research protocols and pilot outputs remain separately owned local material,
 > outside the package/teaching publication.
 >
-> The 83→77→73→71 merges and the added SVM lesson lead to the current 72 lessons.
+> Successive consolidations reduced 83 lessons to 71; the added SVM lesson brings the total to 72.
 > Read [INDEX.md](INDEX.md) for active filenames. Earlier execution snapshots remain
 > in [the audit history](README.md#execution-audit). The legacy cloud paths,
 > workflow instructions and outstanding-commit list below are historical;
 > they do not describe the current workspace or override current user instructions.
 
-## Historical translation handoff
+## Historical project handoff
 
 Read this first in any new session before doing anything else. It's the
 continuity note for a long-running project translating Thierry Roncalli's

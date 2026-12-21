@@ -1,8 +1,11 @@
 # Notebook index
 
-72 lessons covering the Handbook of Sustainable Finance. Run each notebook from
-top to bottom. Combined letter codes identify merged lessons; their original
-codes remain as part labels and retain their local exercise numbering.
+72 lessons covering the *Handbook of Sustainable Finance*. Run each notebook
+from top to bottom. Combined letter codes identify related topics taught in one
+lesson; part labels keep the book's topic codes and exercise numbers.
+
+The [package source catalogue](https://github.com/lcrmorin/QuantToolBox/blob/main/docs/migration_map.md)
+lists MATLAB source files and their Python package or example destinations.
 
 
 ## Chapter 0
