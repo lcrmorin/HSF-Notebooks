@@ -1,20 +1,21 @@
 # HSF notebook maintenance notes
 
-Current checkpoint, 2026-12-21: seven combined technical lessons and 54 main-course
-notebooks. All 61 current notebooks executed successfully in fresh kernels;
-21 runner/navigation/structure tests passed. See
-[maintenance](MAINTENANCE.md) and [execution evidence](reports/course-reading-2026-12-21/summary.md).
+Current checkpoint, 2026-12-21: seven technical lessons and 52 main-course notebooks.
+Main-course prose uses descriptive titles and removes update/audit reports.
+Two Chapter 8 pairs are combined: observed emissions with COP comparisons, and
+scenario families with NGFS transition scenarios. Worked examples stay in the
+teaching sequence; review exercises and suggested answers appear at the end.
+The six applied-exercise notebooks collect their worked problems after setup.
 
-Student pages focus on the learning route, with no update/audit discussion in
-PRECOURSE.md. The paired pre-course files have been merged, repeated generic check
-appendices removed, and long pass/fail tables reduced to useful result invariants.
+All 59 notebooks ran successfully in fresh kernels; 21 runner/navigation/structure tests passed.
+
+See [maintenance](MAINTENANCE.md) and
+[execution evidence](reports/main-course-editorial-2026-12-21/summary.md) for final run status.
 Package numerical code is unchanged from `94424d5`.
 
-Seven retired implementation files and the pre-edit snapshot are protected at
-`/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/`.
-All 166 data files and earlier recovery/evidence files remain unchanged.
-The construction manifest lists exact paths and hashes. Do not delete recovery files.
-
+Recovery snapshot and the four former active notebook files are protected at
+`/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-main-course-editorial-2026-12-21/`.
+Earlier recovery copies, data, evidence and research files remain in place.
 No PyPI release was made. Legacy cloud instructions below are historical.
 
 ## Historical project handoff

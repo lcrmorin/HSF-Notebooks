@@ -1,0 +1,50 @@
+{
+  "notebooks": 59,
+  "main_lessons": 52,
+  "technical_lessons": 7,
+  "executed_cells": 1029,
+  "figures": 455,
+  "errors": 0,
+  "stderr_outputs": 0,
+  "original_code_cells_accounted_for": 1027,
+  "edited_diagnostic_code_cells": 7,
+  "data_files_unchanged": 166,
+  "backup_files_verified": 126,
+  "retired_files": [
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-main-course-editorial-2026-12-21/retired/08ef_observed_warming_and_emissions.ipynb",
+      "bytes": 1267450,
+      "sha256": "f3cbd020e352f86a06e2821e01d0b54e5bdaaf2de61e15096a7b240c1808d761",
+      "current_lesson": "08efo_observed_warming_emissions_and_tracking.ipynb",
+      "part": null
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08o_cop_emissions_tracking.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-main-course-editorial-2026-12-21/retired/08o_cop_emissions_tracking.ipynb",
+      "bytes": 326486,
+      "sha256": "f24227f643814c11648899320788eae5c145650ec47d4197592ea99ad5218edc",
+      "current_lesson": "08efo_observed_warming_emissions_and_tracking.ipynb",
+      "part": "part-08o"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-main-course-editorial-2026-12-21/retired/08klm_climate_scenario_families.ipynb",
+      "bytes": 3296712,
+      "sha256": "72b0dbfe489d8bdaf8fc4fcd8e9a81f532ead26dce6a5a41ad448e7a2b7be1df",
+      "current_lesson": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "part": null
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-main-course-editorial-2026-12-21/retired/08n_iam_ngfs_transition_scenarios.ipynb",
+      "bytes": 645407,
+      "sha256": "f7516a2abfa2526cc024b69904ad62bb1a221959e153e8eb67a6befa24871067",
+      "current_lesson": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "part": "part-08n"
+    }
+  ],
+  "main_lessons_with_end_review": 46,
+  "applied_exercise_lessons": 6,
+  "package_source_sha256": "1ecc4ea43f3975ffaa5d6ec1e0727be0fabf11fc9e59e2eaad9d88e4521725ef"
+}

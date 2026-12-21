@@ -64,7 +64,7 @@
           "parts": []
         },
         {
-          "title": "Real assets & impact investing vehicles",
+          "title": "Real assets and impact investing vehicles",
           "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
           "parts": []
         }
@@ -75,32 +75,32 @@
       "title": "Biodiversity and natural capital",
       "lessons": [
         {
-          "title": "Impact investing market & instruments",
+          "title": "Impact investing market and instruments",
           "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
           "parts": []
         },
         {
-          "title": "Biodiversity as an asset class I: extinction & diversity theory",
+          "title": "Biodiversity as an asset class I: extinction and diversity theory",
           "notebook": "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
           "parts": []
         },
         {
-          "title": "Biodiversity as an asset class II: species-abundance & community-ecology models",
+          "title": "Biodiversity as an asset class II: species-abundance and community-ecology models",
           "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
           "parts": []
         },
         {
-          "title": "Biodiversity, land use & food systems",
+          "title": "Biodiversity, land use and food systems",
           "notebook": "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
           "parts": []
         },
         {
-          "title": "Biodiversity, pollution & environmental health",
+          "title": "Biodiversity, pollution and environmental health",
           "notebook": "notebooks/hsf/05e_biodiversity_pollution.ipynb",
           "parts": []
         },
         {
-          "title": "Biodiversity, bioeconomic models & natural capital valuation",
+          "title": "Biodiversity, bioeconomic models and natural capital valuation",
           "notebook": "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
           "parts": []
         }
@@ -122,7 +122,7 @@
       "title": "Accounting",
       "lessons": [
         {
-          "title": "Accounting",
+          "title": "Environmental-economic accounting",
           "notebook": "notebooks/hsf/07_accounting.ipynb",
           "parts": []
         }
@@ -165,8 +165,8 @@
           ]
         },
         {
-          "title": "Observed warming and emissions",
-          "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+          "title": "Observed warming, emissions and country comparisons",
+          "notebook": "notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb",
           "parts": [
             {
               "anchor": "part-08e",
@@ -177,6 +177,11 @@
               "anchor": "part-08f",
               "source": "08f_anthropogenic_shares_intensity_multigas.ipynb",
               "title": "Emission shares, intensity and multiple gases"
+            },
+            {
+              "anchor": "part-08o",
+              "source": "08o_cop_emissions_tracking.ipynb",
+              "title": "Country emissions and COP comparisons"
             }
           ]
         },
@@ -207,8 +212,8 @@
           ]
         },
         {
-          "title": "Climate scenario families and databases",
-          "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+          "title": "Climate scenarios and transition risk",
+          "notebook": "notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb",
           "parts": [
             {
               "anchor": "part-08k",
@@ -224,18 +229,13 @@
               "anchor": "part-08m",
               "source": "08m_iam_ssp_pathways.ipynb",
               "title": "SSP pathways"
+            },
+            {
+              "anchor": "part-08n",
+              "source": "08n_iam_ngfs_transition_scenarios.ipynb",
+              "title": "NGFS macroeconomic transition scenarios"
             }
           ]
-        },
-        {
-          "title": "(Economic Modeling) \u2014 NGFS Transition Scenarios",
-          "notebook": "notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
-          "parts": []
-        },
-        {
-          "title": "(Economic Modeling) \u2014 COP Emissions Tracking",
-          "notebook": "notebooks/hsf/08o_cop_emissions_tracking.ipynb",
-          "parts": []
         },
         {
           "title": "Input-output fundamentals and carbon tiers",
@@ -449,32 +449,32 @@
       "title": "Applied exercises",
       "lessons": [
         {
-          "title": "Chapter 2 Exercise: ESG Scoring",
+          "title": "ESG scoring and aggregation",
           "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
           "parts": []
         },
         {
-          "title": "(Exercise Solution) \u2014 Chapter 3 Exercise: CAPM and ESG-Tilted Portfolio Theory",
+          "title": "CAPM and ESG-constrained portfolios",
           "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
           "parts": []
         },
         {
-          "title": "Chapter 5 Exercise: Species-Richness Birth-Death Dynamics",
+          "title": "Species-richness dynamics",
           "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
           "parts": []
         },
         {
-          "title": "Chapter 5 Exercises: Food Security, Aggregate Risk, and Health Economics",
+          "title": "Food security, aggregate risk and health valuation",
           "notebook": "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
           "parts": []
         },
         {
-          "title": "Chapter 10 Exercise: Cobb-Douglas Consumer Welfare",
+          "title": "Consumer welfare after a price change",
           "notebook": "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
           "parts": []
         },
         {
-          "title": "(Exercise Solution) \u2014 Chapter 11 Capstone: Carbon-Constrained Bond Portfolio Optimization",
+          "title": "Carbon-constrained bond portfolios",
           "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
           "parts": []
         }

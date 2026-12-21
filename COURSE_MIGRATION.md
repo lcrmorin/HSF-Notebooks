@@ -1,5 +1,16 @@
 # Course source and location catalogue
 
+## Main-course grouping, 21 December 2026
+
+| Former notebook | Current lesson |
+|---|---|
+| `08ef_observed_warming_and_emissions.ipynb` | [Observed warming, emissions and country comparisons](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#part-08e) |
+| `08o_cop_emissions_tracking.ipynb` | [Country emissions and COP comparisons](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#part-08o) |
+| `08klm_climate_scenario_families.ipynb` | [Climate scenarios and transition risk](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#part-08k) |
+| `08n_iam_ngfs_transition_scenarios.ipynb` | [NGFS macroeconomic transition scenarios](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#part-08n) |
+
+Source codes remain in compatibility anchors and this catalogue; student-facing headings use topic names.
+
 This catalogue records former paths and their current destinations. Historical
 notebooks and run reports remain available in Git and verified recovery copies.
 The student-facing reading order is in [PRECOURSE.md](PRECOURSE.md).
@@ -33,14 +44,14 @@ contains exact source-cell hashes and verified local recovery paths.
 | `08b_physics_feedbacks_sensitivity.ipynb` | [Energy balance and climate sensitivity: 08b](notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb#part-08b) |
 | `08c_physics_ice_albedo.ipynb` | [Nonlinear climate dynamics: 08c](notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb#part-08c) |
 | `08d_physics_bifurcations_chaos.ipynb` | [Nonlinear climate dynamics: 08d](notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb#part-08d) |
-| `08e_anthropogenic_temperature_carbon_budget.ipynb` | [Observed warming and emissions: 08e](notebooks/hsf/08ef_observed_warming_and_emissions.ipynb#part-08e) |
-| `08f_anthropogenic_shares_intensity_multigas.ipynb` | [Observed warming and emissions: 08f](notebooks/hsf/08ef_observed_warming_and_emissions.ipynb#part-08f) |
+| `08e_anthropogenic_temperature_carbon_budget.ipynb` | [Observed warming and emissions: 08e](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#part-08e) |
+| `08f_anthropogenic_shares_intensity_multigas.ipynb` | [Observed warming and emissions: 08f](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#part-08f) |
 | `08h_dice_calibration_building_blocks.ipynb` | [DICE: calibration, dynamics and scenarios: 08h](notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb#part-08h) |
 | `08i_dice_carbon_climate_module.ipynb` | [DICE: calibration, dynamics and scenarios: 08i](notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb#part-08i) |
 | `08j_dice_scenario_runs_and_scc.ipynb` | [DICE: calibration, dynamics and scenarios: 08j](notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb#part-08j) |
-| `08k_iam_rcp_pathways.ipynb` | [Climate scenario families and databases: 08k](notebooks/hsf/08klm_climate_scenario_families.ipynb#part-08k) |
-| `08l_iam_scenario_databases.ipynb` | [Climate scenario families and databases: 08l](notebooks/hsf/08klm_climate_scenario_families.ipynb#part-08l) |
-| `08m_iam_ssp_pathways.ipynb` | [Climate scenario families and databases: 08m](notebooks/hsf/08klm_climate_scenario_families.ipynb#part-08m) |
+| `08k_iam_rcp_pathways.ipynb` | [Climate scenario families and databases: 08k](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#part-08k) |
+| `08l_iam_scenario_databases.ipynb` | [Climate scenario families and databases: 08l](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#part-08l) |
+| `08m_iam_ssp_pathways.ipynb` | [Climate scenario families and databases: 08m](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#part-08m) |
 | `09e_emission_trend_forecasting.ipynb` | [Emissions forecasts and carbon budgets: 09e](notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb#part-09e) |
 | `09a_carbon_budget_accounting.ipynb` | [Emissions forecasts and carbon budgets: 09a](notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb#part-09a) |
 | `11fg_net_zero_pathways_and_carbon_budgets.ipynb` | [Net-zero pathways, portfolios and risk: 11fg](notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb#part-11fg) |
@@ -64,7 +75,7 @@ available at [their preceding revision](https://github.com/lcrmorin/HSF-Notebook
 
 | Former companion | Applied material | Shared technique or model check |
 |---|---|---|
-| `implementations/08n_iam_ngfs_transition_scenarios.ipynb` | [Applied lesson](notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb#model-notes) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
+| `implementations/08n_iam_ngfs_transition_scenarios.ipynb` | [Applied lesson](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#model-notes-08n) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
 | `implementations/08g_palaeoclimate_consensus.ipynb` | [Applied lesson](notebooks/hsf/08g_palaeoclimate_consensus.ipynb#model-notes) | [Related explanation](notebooks/hsf/00b_numerical_methods.ipynb#methods) |
 | `implementations/09fg_transition_pathways_and_commitment_tracking.ipynb` | [Applied lesson](notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb#model-notes) | [Related explanation](notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb#model-check) |
 | `implementations/13ef_rating_transitions_and_climate_stress.ipynb` | [Applied lesson](notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb#model-notes) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-13ef) |
@@ -74,12 +85,12 @@ available at [their preceding revision](https://github.com/lcrmorin/HSF-Notebook
 | `implementations/11jk_thematic_instruments_and_core_satellite.ipynb` | [Applied lesson](notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb#model-notes) | [Related explanation](notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb#model-check) |
 | `implementations/05d_biodiversity_land_use_food_systems.ipynb` | [Applied lesson](notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb#model-notes) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-05d) |
 | `implementations/13d_jump_diffusion_and_hazard_curves.ipynb` | [Applied lesson](notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb#model-notes-13d) | [Related explanation](notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb#model-check-13d) |
-| `implementations/08k_iam_rcp_pathways.ipynb` | [Applied lesson](notebooks/hsf/08klm_climate_scenario_families.ipynb#model-notes-08k) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
-| `implementations/08e_anthropogenic_temperature_carbon_budget.ipynb` | [Applied lesson](notebooks/hsf/08ef_observed_warming_and_emissions.ipynb#model-notes-08e) | [Related explanation](notebooks/hsf/00a_linear_models.ipynb#methods) |
+| `implementations/08k_iam_rcp_pathways.ipynb` | [Applied lesson](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#model-notes-08k) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
+| `implementations/08e_anthropogenic_temperature_carbon_budget.ipynb` | [Applied lesson](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#model-notes-08e) | [Related explanation](notebooks/hsf/00a_linear_models.ipynb#methods) |
 | `implementations/09d_gwp_radiative_forcing.ipynb` | [Applied lesson](notebooks/hsf/09d_gwp_radiative_forcing.ipynb#model-notes) | [Related explanation](notebooks/hsf/00b_numerical_methods.ipynb#methods) |
 | `implementations/05a_impact_market_instruments.ipynb` | [Applied lesson](notebooks/hsf/05a_impact_market_instruments.ipynb#model-notes) | [Related explanation](notebooks/hsf/05a_impact_market_instruments.ipynb#model-check) |
 | `implementations/02a_ratings_and_transitions.ipynb` | [Applied lesson](notebooks/hsf/02a_ratings_and_transitions.ipynb#model-notes) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-02a) |
-| `implementations/08o_cop_emissions_tracking.ipynb` | [Applied lesson](notebooks/hsf/08o_cop_emissions_tracking.ipynb#model-notes) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-08o) |
+| `implementations/08o_cop_emissions_tracking.ipynb` | [Applied lesson](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#model-notes-08o) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-08o) |
 | `implementations/07_accounting.ipynb` | [Applied lesson](notebooks/hsf/07_accounting.ipynb#model-notes) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-07) |
 | `implementations/11de_decarbonization_mechanisms_and_results.ipynb` | [Applied lesson](notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb#model-notes) | [Related explanation](notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb#model-check) |
 | `implementations/08c_physics_ice_albedo.ipynb` | [Applied lesson](notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb#model-notes-08c) | [Related explanation](notebooks/hsf/00b_numerical_methods.ipynb#methods) |
@@ -93,14 +104,14 @@ available at [their preceding revision](https://github.com/lcrmorin/HSF-Notebook
 | `implementations/16a_chap2_esg_scoring.ipynb` | [Applied lesson](notebooks/hsf/16a_chap2_esg_scoring.ipynb#model-notes) | [Related explanation](notebooks/hsf/16a_chap2_esg_scoring.ipynb#model-check) |
 | `implementations/11l_net_zero_barahhou_te_decomposition.ipynb` | [Applied lesson](notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb#model-notes-11l) | [Related explanation](notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb#model-check) |
 | `implementations/02b_scoring_methodology.ipynb` | [Applied lesson](notebooks/hsf/02b_scoring_methodology.ipynb#model-notes) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-02b) |
-| `implementations/08f_anthropogenic_shares_intensity_multigas.ipynb` | [Applied lesson](notebooks/hsf/08ef_observed_warming_and_emissions.ipynb#model-notes-08f) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-05d) |
+| `implementations/08f_anthropogenic_shares_intensity_multigas.ipynb` | [Applied lesson](notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb#model-notes-08f) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-05d) |
 | `implementations/10cde_externalities_and_environmental_policy.ipynb` | [Applied lesson](notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb#model-notes) | [Related explanation](notebooks/hsf/00b_numerical_methods.ipynb#methods) |
 | `implementations/16b_chap3_esg_investing.ipynb` | [Applied lesson](notebooks/hsf/16b_chap3_esg_investing.ipynb#model-notes) | [Related explanation](notebooks/hsf/16b_chap3_esg_investing.ipynb#model-check) |
 | `implementations/03b_pastor_pedersen_te.ipynb` | [Applied lesson](notebooks/hsf/03b_pastor_pedersen_te.ipynb#model-notes) | [Related explanation](notebooks/hsf/16b_chap3_esg_investing.ipynb#model-check) |
 | `implementations/08h_dice_calibration_building_blocks.ipynb` | [Applied lesson](notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb#model-notes-08h) | [Related explanation](notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb#model-check-08h) |
 | `implementations/09bc_ghg_accounting_and_portfolio_intensity.ipynb` | [Applied lesson](notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb#model-notes) | [Related explanation](notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb#model-check) |
 | `implementations/12a_crop_climate_indices.ipynb` | [Applied lesson](notebooks/hsf/12a_crop_climate_indices.ipynb#model-notes) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-12a) |
-| `implementations/08l_iam_scenario_databases.ipynb` | [Applied lesson](notebooks/hsf/08klm_climate_scenario_families.ipynb#model-notes-08l) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
+| `implementations/08l_iam_scenario_databases.ipynb` | [Applied lesson](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#model-notes-08l) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
 | `implementations/05b_biodiversity_extinction_theory.ipynb` | [Applied lesson](notebooks/hsf/05b_biodiversity_extinction_theory.ipynb#model-notes) | [Related explanation](notebooks/hsf/00b_numerical_methods.ipynb#methods) |
 | `implementations/04d_real_assets_impact.ipynb` | [Applied lesson](notebooks/hsf/04d_real_assets_impact.ipynb#model-notes) | [Related explanation](notebooks/hsf/04d_real_assets_impact.ipynb#model-check) |
 | `implementations/08a_physics_energy_balance.ipynb` | [Applied lesson](notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb#model-notes-08a) | [Related explanation](notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb#model-check-08a) |
@@ -126,7 +137,7 @@ available at [their preceding revision](https://github.com/lcrmorin/HSF-Notebook
 | `implementations/04ab_esg_markets_and_labelled_bonds.ipynb` | [Applied lesson](notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb#model-notes) | [Related explanation](notebooks/hsf/04d_real_assets_impact.ipynb#model-check) |
 | `implementations/08st_eeio_carbon_tax_and_country_applications.ipynb` | [Applied lesson](notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb#model-notes) | [Related explanation](notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb#model-check) |
 | `implementations/08pq_eeio_fundamentals_and_carbon_tiers.ipynb` | [Applied lesson](notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb#model-notes) | [Related explanation](notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb#model-check) |
-| `implementations/08m_iam_ssp_pathways.ipynb` | [Applied lesson](notebooks/hsf/08klm_climate_scenario_families.ipynb#model-notes-08m) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
+| `implementations/08m_iam_ssp_pathways.ipynb` | [Applied lesson](notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb#model-notes-08m) | [Related explanation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb#technique-08k) |
 | `implementations/13hi_lgd_models_and_calibration.ipynb` | [Applied lesson](notebooks/hsf/13hi_lgd_models_and_calibration.ipynb#model-notes) | [Related explanation](notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb#model-check) |
 | `implementations/09e_emission_trend_forecasting.ipynb` | [Applied lesson](notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb#model-notes-09e) | [Related explanation](notebooks/hsf/00_tutorial.ipynb#technique-09e) |
 | `implementations/10g_stranded_fossil_assets.ipynb` | [Applied lesson](notebooks/hsf/10g_stranded_fossil_assets.ipynb#model-notes) | [Related explanation](notebooks/hsf/10g_stranded_fossil_assets.ipynb#model-check) |

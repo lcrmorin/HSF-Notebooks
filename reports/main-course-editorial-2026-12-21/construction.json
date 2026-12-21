@@ -1,0 +1,32 @@
+{
+  "backup": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-main-course-editorial-2026-12-21",
+  "merges": {
+    "08ef_observed_warming_and_emissions.ipynb": [
+      "08efo_observed_warming_emissions_and_tracking.ipynb",
+      null,
+      {}
+    ],
+    "08o_cop_emissions_tracking.ipynb": [
+      "08efo_observed_warming_emissions_and_tracking.ipynb",
+      "part-08o",
+      {
+        "model-notes": "model-notes-08o",
+        "sanity-checks": "sanity-checks-08o"
+      }
+    ],
+    "08klm_climate_scenario_families.ipynb": [
+      "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      null,
+      {}
+    ],
+    "08n_iam_ngfs_transition_scenarios.ipynb": [
+      "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "part-08n",
+      {
+        "model-notes": "model-notes-08n",
+        "sanity-checks": "sanity-checks-08n"
+      }
+    ]
+  },
+  "main_notebooks": 52
+}

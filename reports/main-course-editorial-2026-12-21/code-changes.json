@@ -1,0 +1,44 @@
+[
+  {
+    "notebook": "13abcd_structural_and_jump_credit_risk.ipynb",
+    "cell_id": "13b-d157fca7",
+    "before": "2d326641f589707781d2d2b0c134f0d3f94aa51d35179e8d756e6f9bafbff5c8",
+    "after": "902442d5a8b6a0fb2fcee3c905d9bed12f30c0e0ab66549a318137a041ab483d"
+  },
+  {
+    "notebook": "13abcd_structural_and_jump_credit_risk.ipynb",
+    "cell_id": "13b-7161c3ea",
+    "before": "c9fc37c45e4a6ccf0c0ce38b6d94346c27c553dd1312827453bdc5a837c861c0",
+    "after": "3eb1d06087290b618540016192925b49e99199935d07a5784af63e6c627e169d"
+  },
+  {
+    "notebook": "13abcd_structural_and_jump_credit_risk.ipynb",
+    "cell_id": "13b-ae808223",
+    "before": "9ca6e5402a95bcefd127c5bc8a9324adcdc49e7e0192d1a7a12ea09605ef21a5",
+    "after": "b421afd80db9cbe3b1a94ea085db98f564dda09582420eaba8d0db0b14e1821d"
+  },
+  {
+    "notebook": "13abcd_structural_and_jump_credit_risk.ipynb",
+    "cell_id": "13b-d94f7456",
+    "before": "41886027a9fdcdf59a1a055e894610ea5f3c6cc99c4aa6f4c7e7ee815f5a0752",
+    "after": "6ccb19ce82fdb0a97e547915c7169493acf13925c38b36b7820ece6456cd2087"
+  },
+  {
+    "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+    "cell_id": "08aac524",
+    "before": "d33277c30c1916860c1044aaa7464635bf3a5e2e2deed06589f450890c32941d",
+    "after": "a6190dd0fc5566958cbeb52b2b33eea8e84866c06520c81531330702055f7527"
+  },
+  {
+    "notebook": "13gj_conditional_default_and_portfolio_distributions.ipynb",
+    "cell_id": "8022e7053a57",
+    "before": "b00e84c0031619b6794eb9f5eff97ec2421d865fe30b1a641c1e8d5ac34bd01c",
+    "after": "2595436019adf465ca3bd1e06c96e80217b2ebe2d1d48c1930afc1026deb079e"
+  },
+  {
+    "notebook": "13hi_lgd_models_and_calibration.ipynb",
+    "cell_id": "13i-original-13",
+    "before": "2781311582f887f4c2f75b7eea228ee8bae80c8caca06962216d5d7eec1f8342",
+    "after": "82f87d267c14167f1b5324c41a1cecca36320a448e82118cab10d0e01ecc486c"
+  }
+]

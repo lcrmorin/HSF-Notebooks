@@ -1,6 +1,6 @@
 # Repository maintenance
 
-The active collection contains seven technical lessons and 54 main-course
+The active collection contains seven technical lessons and 52 main-course
 notebooks. The technical route is in [courses/technical.json](courses/technical.json);
 chapter membership and part links are in [courses/main.json](courses/main.json).
 
@@ -15,7 +15,7 @@ python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '00*.ipynb'
 
 The runner records the actual kernel and package source, preserves failed runs
 separately, and refuses to overwrite a notebook edited during execution.
-The [current execution record](reports/course-reading-2026-12-21/summary.md)
+The [current execution record](reports/main-course-editorial-2026-12-21/summary.md)
 contains results and a manifest of retired or simplified material.
 The [migration catalogue](COURSE_MIGRATION.md) maps former file locations;
 [chapter maintenance](CHAPTERS.md) tracks remaining data and provenance work.
