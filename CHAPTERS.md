@@ -1,13 +1,13 @@
-<!-- Current collection: 61 reading units / 68 notebooks. -->
+<!-- Current collection: 61 lessons / 61 notebooks. -->
 # Chapter tracker
 
 Teaching coverage for all 16 chapters is implemented, subject to the documented
 data omissions and imported results. This is not a claim that every empirical
-result has been independently reproduced. The collection contains **61 reading units (68 notebooks)**;
+result has been independently reproduced. The collection contains **61 lessons (61 notebooks)**;
 see [INDEX.md](INDEX.md) for filenames and merged-part navigation, and the
 [follow-up plan](#follow-up-plan-2026-12-20) for current actions and blockers.
 
-The [technical pre-course](PRECOURSE.md) contains seven paired topics. The other
+The [technical pre-course](PRECOURSE.md) contains seven combined lessons. The other
 54 notebooks form the main course, grouping related topics under Markdown part
 headings. All 74 previous topic units remain represented. DICE remains in
 Chapter 8. Shared methods and comparisons live in the pre-course; model-specific
@@ -46,7 +46,7 @@ remain visible as part labels inside the merged notebooks.
 | 12 | Physical Risk | 50 | ✅ | 6 notebooks: crop/climate tables (`12a`), geodesy/maps (`12b`), grid-resolution formulas and assessment-report comparisons ([12cd](notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb#part-12cd)), country vulnerability and hazard indicators ([12ef](notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb#part-12ef)), loss metrics and sector/country exposure ([12gh](notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb#part-12gh)), hazard distributions and vulnerability curves (`12ij_physical_hazards_and_damage_curves.ipynb`). Original data-provenance notes are retained within each merged part. |
 | 13 | Stress Testing | 36 | ✅ | 5 applied lessons: structural credit models and climate shocks ([13abc](notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb#part-13abc)), jump-diffusion/hazards (`13d`), baseline and stressed rating transitions (`13ef_rating_transitions_and_climate_stress.ipynb`), conditional default and portfolio distributions (`13gj_conditional_default_and_portfolio_distributions.ipynb`), and LGD models and calibration (`13hi_lgd_models_and_calibration.ipynb`). General numerical-method checks live in the pre-course; applied probability and feasibility checks stay with the scenarios. |
 | 14 | Conclusion | 0 | ✅ | The book’s concluding chapter has no computational lesson. |
-| 15 | Technical Appendix | 9 | ✅ | Four canonical lesson references: copulas, regularization, LP/QP optimization and logistic/SVM classification form pre-course topics. `15a_copula_functions_and_diagrams` (all major copula families, including a Frank-copula level-curve derivation and a plotted NORTA lesson with an analytical lognormal-correlation check), `15b_lasso_regularization_path` (explicit CCD/ADMM convergence, coefficient-path and library-adapter comparisons), `15c_linear_programming_duality` (LP duality, complementary shadow prices, verified to numerical precision), and `15d_svm_margins_and_duality` (new synthetic teaching companion: primal/dual QPs, library classifier, slack, dual weights and margin plots). |
+| 15 | Technical Appendix | 9 | ✅ | Four canonical lesson references: copulas, regularization, LP/QP optimization and logistic/SVM classification form pre-course topics. `15a_copula_functions_and_diagrams` (all major copula families, including a Frank-copula level-curve derivation and a plotted NORTA lesson with an analytical lognormal-correlation check), `15b_lasso_regularization_path` (explicit CCD/ADMM convergence, coefficient-path and library-adapter comparisons), `15c_linear_programming_duality` (LP duality, complementary shadow prices, verified to numerical precision), and `15d_svm_margins_and_duality` (synthetic classification lesson: primal/dual QPs, library classifier, slack, dual weights and margin plots). |
 | 16 | Exercise Solution | 10 | ✅ | Worked solutions to exercises from earlier chapters, across 6 applied lessons (`16a`-`16f`): `16a` (ESG-score distributions and diversification thresholds, transition/turnover matrices), `16b` (mean-variance/tracking-error portfolio optimization API, ESG-efficient-frontier construction), `16c` (species colonization/extinction hazard-rate model and equilibrium dynamics), `16d` (log-normal food-security model, Poisson-binomial distribution, Weibull value-of-statistical-life), `16e` (Cobb-Douglas consumer welfare under a price shock, CV/EV measures), `16f` (carbon-intensity/WACI portfolio arithmetic, CI-constrained tracking-error optimization, mixed-norm reformulation). |
 | 17 | Data | 0 | ⬜ | Source data directory; no separate lesson. |
 
@@ -69,7 +69,7 @@ a lesson's sequence. Related topics now share 54 main-course notebooks with name
 
 | Work | State | Next concrete action | Dependency |
 |---|---|---|---|
-| Course flow and grouping | Validated | Seven pre-course pairs and 54 main-course notebooks: 68 files. Ten groups preserve 23 original topics as named parts. See the [course-flow audit](reports/course-flow-2026-12-21/summary.md). | All 68 notebooks and 21 runner/navigation/structure tests pass. Rerun affected lessons after future edits. |
+| Course reading and checks | Validated | Seven combined technical lessons and 54 main-course notebooks. Maintenance commentary and repeated validation appendices are removed from the reading path. | All 61 notebooks executed successfully; 21 runner/navigation/structure tests passed. Preserve recovery evidence. |
 | Previous package integration | Validated at its recorded source | All 72 original lessons passed against the standard-statistics replacements; the [standard-statistics audit](reports/standard-statistics-2026-12-21/summary.md) retains kernel, source and output checks. | Rerun affected lessons when numerical code or inputs change. |
 | Reproducible setup | Documented | Use the pinned package setup in the README or the separate editable development instructions. | The pinned package commit and recorded notebook source hashes. |
 | Warning/assertion audit | Deferred | Review warning filters when changing the affected numerical lesson; keep independent assertions. | A concrete lesson change; no blanket warning suppression. |
@@ -78,8 +78,8 @@ a lesson's sequence. Related topics now share 54 main-course notebooks with name
 | DICE and country input-output results | Blocked by provenance | Obtain complete economic setup/matrices before full reproduction. | 08j and 08pq/ru/st source models and vintages. |
 | Carbon-pricing data format | Blocked by source format | Obtain a readable source export and schema before loader work. | Missing 10f inputs. |
 
-Explicit algorithm lessons remain in the implementation companions of 15b/15d;
-their use cases use the library-backed estimators. Routine modeling can use the
+The regularization and classification lessons combine explicit teaching algorithms
+with library-based fitting workflows. Routine modeling can use the
 [standard-library recipes](https://github.com/lcrmorin/QuantToolBox/blob/main/docs/library_interoperability.md).
 Existing datasets, plots and recovery copies are retained. Historical evidence is
 not a recurring P1 task and does not authorize deletion. Research studies and

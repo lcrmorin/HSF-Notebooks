@@ -20,27 +20,28 @@ def test_reading_order_and_prerequisites():
         assert module["id"] not in seen
         assert set(module["prerequisites"]) <= seen
         seen.add(module["id"])
-        for kind in ("implementation", "use_case"):
-            path = module[kind]
-            assert path not in paths
-            paths.add(path)
-            assert path in guide
-            notebook = nbformat.read(ROOT / path, as_version=4)
-            assert notebook.metadata.hsf_precourse == {
-                "id": module["id"], "order": order
-            }
-            assert notebook.metadata.hsf_lesson.kind == kind.replace("_", "-")
-            assert sum(bool(c.metadata.get("hsf_precourse_navigation")) for c in notebook.cells) == 1
-    assert COURSE["dice_course"] not in paths
-    assert COURSE["dice_course"] in guide
-    assert (ROOT / COURSE["dice_course"]).is_file()
+        path = module["notebook"]
+        assert path not in paths
+        paths.add(path)
+        assert path in guide
+        notebook = nbformat.read(ROOT / path, as_version=4)
+        assert notebook.metadata.hsf_precourse == {
+            "id": module["id"], "order": order
+        }
+        assert notebook.metadata.hsf_lesson.kind == "technical"
+        assert sum(bool(c.metadata.get("hsf_precourse_navigation")) for c in notebook.cells) == 1
+    main = json.loads((ROOT / "courses/main.json").read_text())
+    dice = [lesson["notebook"] for chapter in main["chapters"]
+            if chapter["chapter"] == 8 for lesson in chapter["lessons"]
+            if "dice" in lesson["notebook"]]
+    assert len(dice) == 1 and dice[0] not in paths
     assert 'id="main-hsf-course"' in (ROOT / "INDEX.md").read_text()
 
 
 def test_local_course_links_resolve():
     documents = [ROOT / name for name in (
         "PRECOURSE.md", "INDEX.md", "README.md", "LESSONS.md", "CHAPTERS.md",
-        "COURSE_MIGRATION.md"
+        "COURSE_MIGRATION.md", "MAINTENANCE.md"
     )]
     documents += sorted((ROOT / "notebooks/hsf").rglob("*.ipynb"))
     for path in documents:
@@ -54,7 +55,7 @@ def test_local_course_links_resolve():
             target, _, anchor = unquote(link).partition("#")
             destination = path.parent / target if target else path
             assert destination.exists(), f"{path.relative_to(ROOT)}: {link}"
-            if anchor.startswith(("part-", "model-", "technique-", "exercise-solution", "probability-transforms", "quadratic-identities", "norm-geometry")) and destination.suffix == ".ipynb":
+            if anchor.startswith(("part-", "model-", "technique-", "exercise-solution", "probability-transforms", "quadratic-identities", "norm-geometry", "methods", "application", "optional-reference")) and destination.suffix == ".ipynb":
                 notebook = nbformat.read(destination, as_version=4)
                 assert any(f'id="{anchor}"' in c.source for c in notebook.cells), link
 
@@ -67,10 +68,8 @@ def test_main_course_has_prerequisite_navigation():
             assert sum(bool(c.metadata.get("hsf_precourse_prerequisites")) for c in notebook.cells) == 1
 
 
-def test_implementations_exist_only_for_precourse_topics():
-    expected = {ROOT / m["implementation"] for m in COURSE["modules"]}
-    actual = set((ROOT / "notebooks/hsf/implementations").glob("*.ipynb"))
-    assert actual == expected
+def test_no_retired_implementation_notebooks_remain_active():
+    assert not list((ROOT / "notebooks/hsf/implementations").glob("*.ipynb"))
 
 
 def test_no_notebook_loads_another_notebooks_code():
@@ -85,7 +84,7 @@ def test_no_notebook_loads_another_notebooks_code():
 
 def test_main_course_route_covers_each_application_once():
     route = json.loads((ROOT / "courses/main.json").read_text())
-    technical = {ROOT / m["use_case"] for m in COURSE["modules"]}
+    technical = {ROOT / m["notebook"] for m in COURSE["modules"]}
     expected = set((ROOT / "notebooks/hsf").glob("*.ipynb")) - technical
     lessons = [lesson for chapter in route["chapters"] for lesson in chapter["lessons"]]
     paths = [ROOT / lesson["notebook"] for lesson in lessons]

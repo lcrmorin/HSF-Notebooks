@@ -1,0 +1,15 @@
+{
+  "notebooks": 61,
+  "precourse_lessons": 7,
+  "main_lessons": 54,
+  "executed_cells": 1027,
+  "figures": 455,
+  "errors": 0,
+  "stderr_outputs": 0,
+  "data_files_unchanged": 166,
+  "recovery_moves_verified": 7,
+  "generic_model_check_sections_removed": 67,
+  "generic_convention_check_sections_removed": 24,
+  "long_result_check_sections_simplified": 22,
+  "snapshot_files_verified": 89
+}

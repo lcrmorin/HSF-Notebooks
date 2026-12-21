@@ -1,28 +1,21 @@
 # HSF notebook maintenance notes
 
-> **Current checkpoint — 2026-12-21:** The collection has **68 notebook files**:
-> seven pre-course pairs (14 files) and 54 main-course notebooks. All 68 passed
-> in fresh kernels (1125 code cells, 456 figures, no stderr); 21 tests passed.
-> [Audit](reports/course-flow-2026-12-21/summary.md), [pre-course](PRECOURSE.md),
-> [catalogue](INDEX.md), [migration map](COURSE_MIGRATION.md).
->
-> Related main-course topics are actually merged under Markdown part headings.
-> Ten groups replace 23 files; all 74 previous topic units remain represented.
-> Parts reset the namespace and run their own setup. All main calculations remain,
-> except two exact repeated credit-distribution plot cells now linked to their first
-> figures. Original anchors are preserved or mapped; all 166 data files are unchanged.
->
-> The pre-course now places probability before fitting and optimization before
-> Lasso/SVM. Generic technical examples live there; DICE stays in Chapter 8 and
-> carbon budgets in Chapter 9. There are no main-course implementation companions.
->
-> Recovery copies and the 23 retired originals are protected under
-> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/`.
-> Earlier recovery copies and exploratory failures remain in place. The construction
-> record lists exact original/destination paths and hashes. Do not delete them.
->
-> Package numerical source is unchanged from `94424d5`; use the README setup.
-> No PyPI release was created. Legacy cloud instructions below are historical.
+Current checkpoint, 2026-12-21: seven combined technical lessons and 54 main-course
+notebooks. All 61 current notebooks executed successfully in fresh kernels;
+21 runner/navigation/structure tests passed. See
+[maintenance](MAINTENANCE.md) and [execution evidence](reports/course-reading-2026-12-21/summary.md).
+
+Student pages focus on the learning route, with no update/audit discussion in
+PRECOURSE.md. The paired pre-course files have been merged, repeated generic check
+appendices removed, and long pass/fail tables reduced to useful result invariants.
+Package numerical code is unchanged from `94424d5`.
+
+Seven retired implementation files and the pre-edit snapshot are protected at
+`/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/`.
+All 166 data files and earlier recovery/evidence files remain unchanged.
+The construction manifest lists exact paths and hashes. Do not delete recovery files.
+
+No PyPI release was made. Legacy cloud instructions below are historical.
 
 ## Historical project handoff
 

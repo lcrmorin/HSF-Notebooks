@@ -1,32 +1,25 @@
 # Notebook catalogue
 
-**68 notebook files:** seven pre-course topics use 14 notebooks; the main course
-uses 54 notebooks with related topics grouped into named Markdown parts. All 74
-previous topic units remain represented. Each notebook runs independently.
-See the [reading guide](LESSONS.md) and [old-to-new catalogue](COURSE_MIGRATION.md).
+Choose a lesson below. The [pre-course guide](PRECOURSE.md) explains the technical
+reading order, and the [reading guide](LESSONS.md) explains how to work through a lesson.
 
 ## Technical pre-course
 
-| Order | Topic | Implementation | Use case |
-|---|---|---|---|
-| 1 | Numerical foundations | [Methods and checks](notebooks/hsf/implementations/00_tutorial.ipynb) | [Examples and interpretation](notebooks/hsf/00_tutorial.ipynb) |
-| 2 | Probability and simulation | [Methods and checks](notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb) | [Examples and interpretation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb) |
-| 3 | Linear models | [Methods and checks](notebooks/hsf/implementations/00a_linear_models.ipynb) | [Examples and interpretation](notebooks/hsf/00a_linear_models.ipynb) |
-| 4 | Constrained optimization: LP and QP | [Methods and checks](notebooks/hsf/implementations/15c_linear_programming_duality.ipynb) | [Examples and interpretation](notebooks/hsf/15c_linear_programming_duality.ipynb) |
-| 5 | Ridge, Lasso and ElasticNet | [Methods and checks](notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb) | [Examples and interpretation](notebooks/hsf/15b_lasso_regularization_path.ipynb) |
-| 6 | Logistic regression and SVM | [Methods and checks](notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb) | [Examples and interpretation](notebooks/hsf/15d_svm_margins_and_duality.ipynb) |
-| 7 | Roots, interpolation, integration and ODEs | [Methods and checks](notebooks/hsf/implementations/00b_numerical_methods.ipynb) | [Examples and interpretation](notebooks/hsf/00b_numerical_methods.ipynb) |
-
-The [pre-course guide](PRECOURSE.md) explains prerequisites and the shorter route
-through numerical methods. Topic codes 00 and 15 remain in filenames for continuity.
+| Order | Lesson | Topics |
+|---|---|---|
+| 1 | [Numerical foundations](notebooks/hsf/00_tutorial.ipynb) | Arrays, tables, plots, units and linear systems. |
+| 2 | [Probability and simulation](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb) | Distributions, dependence, simulation and an optional introduction to Markov chains. |
+| 3 | [Linear models](notebooks/hsf/00a_linear_models.ipynb) | Least squares, precision weights, residuals and extrapolation. |
+| 4 | [Constrained optimization: LP and QP](notebooks/hsf/15c_linear_programming_duality.ipynb) | Feasibility, LP duality, quadratic objectives and resource allocation. |
+| 5 | [Ridge, Lasso and ElasticNet](notebooks/hsf/15b_lasso_regularization_path.ipynb) | Coefficient paths, L1/L2 penalties, algorithm convergence and model selection. |
+| 6 | [Logistic regression and SVM](notebooks/hsf/15d_svm_margins_and_duality.ipynb) | Logistic probabilities, SVM margins, training splits and decision thresholds. |
+| 7 | [Roots, interpolation, integration and ODEs](notebooks/hsf/00b_numerical_methods.ipynb) | Roots, interpolation, quadrature and differential equations. |
 
 <a id="main-hsf-course"></a>
 
 ## Main HSF course
 
-Grouped notebooks contain the actual calculations, figures and interpretation,
-with a contents list and Markdown titles separating their parts. The original
-topic codes remain visible. DICE stays in Chapter 8 and carbon budgets in Chapter 9.
+Related topics share a notebook with links to their individual parts.
 
 ## Chapter 1. Introduction
 

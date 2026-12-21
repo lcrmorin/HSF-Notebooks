@@ -12,8 +12,7 @@
         "Build and check a small data-analysis workflow."
       ],
       "order": 1,
-      "use_case": "notebooks/hsf/00_tutorial.ipynb",
-      "implementation": "notebooks/hsf/implementations/00_tutorial.ipynb"
+      "notebook": "notebooks/hsf/00_tutorial.ipynb"
     },
     {
       "id": "probability",
@@ -28,8 +27,7 @@
         "Compare exact event-count calculations with simulation."
       ],
       "order": 2,
-      "use_case": "notebooks/hsf/15a_copula_functions_and_diagrams.ipynb",
-      "implementation": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb"
+      "notebook": "notebooks/hsf/15a_copula_functions_and_diagrams.ipynb"
     },
     {
       "id": "linear-models",
@@ -45,8 +43,7 @@
         "Distinguish a fitted curve from reliable extrapolation."
       ],
       "order": 3,
-      "use_case": "notebooks/hsf/00a_linear_models.ipynb",
-      "implementation": "notebooks/hsf/implementations/00a_linear_models.ipynb"
+      "notebook": "notebooks/hsf/00a_linear_models.ipynb"
     },
     {
       "id": "optimization",
@@ -62,8 +59,7 @@
         "Interpret LP duality and solve repeated convex QPs."
       ],
       "order": 4,
-      "use_case": "notebooks/hsf/15c_linear_programming_duality.ipynb",
-      "implementation": "notebooks/hsf/implementations/15c_linear_programming_duality.ipynb"
+      "notebook": "notebooks/hsf/15c_linear_programming_duality.ipynb"
     },
     {
       "id": "regularization",
@@ -79,8 +75,7 @@
         "Tune a pipeline using training-only preprocessing."
       ],
       "order": 5,
-      "use_case": "notebooks/hsf/15b_lasso_regularization_path.ipynb",
-      "implementation": "notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb"
+      "notebook": "notebooks/hsf/15b_lasso_regularization_path.ipynb"
     },
     {
       "id": "classification",
@@ -97,8 +92,7 @@
         "Use a separate test split and explain threshold trade-offs."
       ],
       "order": 6,
-      "use_case": "notebooks/hsf/15d_svm_margins_and_duality.ipynb",
-      "implementation": "notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb"
+      "notebook": "notebooks/hsf/15d_svm_margins_and_duality.ipynb"
     },
     {
       "id": "numerical-methods",
@@ -113,10 +107,8 @@
         "Check ODE solver status, convergence and physical bounds."
       ],
       "order": 7,
-      "use_case": "notebooks/hsf/00b_numerical_methods.ipynb",
-      "implementation": "notebooks/hsf/implementations/00b_numerical_methods.ipynb"
+      "notebook": "notebooks/hsf/00b_numerical_methods.ipynb"
     }
   ],
-  "main_course": "INDEX.md#main-hsf-course",
-  "dice_course": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb"
+  "main_course": "INDEX.md#main-hsf-course"
 }

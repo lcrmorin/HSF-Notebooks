@@ -1,0 +1,2370 @@
+{
+  "baseline": "96f3a4091db3a2bb3c031123b62179e4abd0e58d",
+  "retired_implementation_files": [
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/00_tutorial.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/00_tutorial.ipynb",
+      "bytes": 319456,
+      "sha256": "09c58556846d2be42b83cba9cc8b831ef3649be8467bf618eb8bbdf20aeed3bf"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "bytes": 78431,
+      "sha256": "fb4aaee4c27b0607bd897235d60e1f5a8cfa165a42ecf2714e1ab7b1e50fc6e0"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/00a_linear_models.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/00a_linear_models.ipynb",
+      "bytes": 82817,
+      "sha256": "6e2170ee6daedaae946449fcdf6fc673324b8cbe86a43dc19a3d906de97fa961"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/15c_linear_programming_duality.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/15c_linear_programming_duality.ipynb",
+      "bytes": 198611,
+      "sha256": "225cc2f328d4af218b50b32e8005077f99d0c06f720b0db9c1efc7ade060b65f"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/15b_lasso_regularization_path.ipynb",
+      "bytes": 194858,
+      "sha256": "479cc5091e908cd380e9e69d844c83b3ebc2a52b68220d3cf68ce31b5a98469a"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/15d_svm_margins_and_duality.ipynb",
+      "bytes": 356931,
+      "sha256": "363094ea267d04bc3ba6b0f7d1cc30faf834845c30725f50723c7346c55780eb"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/implementations/00b_numerical_methods.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-reading-2026-12-21/retired/implementations/00b_numerical_methods.ipynb",
+      "bytes": 193985,
+      "sha256": "f6fb145f56fea25cec2c80137b0f37547fb63bf626a1c3d0a22dcd8bbc8c763e"
+    }
+  ],
+  "removed_cells": [
+    {
+      "notebook": "notebooks/hsf/01_introduction.ipynb",
+      "cell_id": "d73471c4",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/01_introduction.ipynb",
+      "cell_id": "d0478277",
+      "cell_type": "markdown",
+      "source_sha256": "5462e193adadbfdd99641b1fcc85bf5832276633276914220eb276bc94252d95",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/01_introduction.ipynb",
+      "cell_id": "e3dd5efe",
+      "cell_type": "markdown",
+      "source_sha256": "0882f72721cdc3e5384e2e3443bddc257161cd638df03405ec47f109cd7a2d07",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/02a_ratings_and_transitions.ipynb",
+      "cell_id": "ab07d336",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/02a_ratings_and_transitions.ipynb",
+      "cell_id": "54041654",
+      "cell_type": "markdown",
+      "source_sha256": "2bd1d96251fb961da971da1e76aaea625df31e77e9e9a7528fd55a434d056f19",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/02a_ratings_and_transitions.ipynb",
+      "cell_id": "c1de2f5b",
+      "cell_type": "markdown",
+      "source_sha256": "e893b8ada704f6046ad931bf6ae7cf8e59ab66fc24d38258858404608c38c9fa",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/02b_scoring_methodology.ipynb",
+      "cell_id": "3416c354",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/02b_scoring_methodology.ipynb",
+      "cell_id": "520210ab",
+      "cell_type": "markdown",
+      "source_sha256": "36f897aa185e3ceba49491bbfc534d8e20cd2d7dfce28ddfdc850a5835d5b8f4",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/02b_scoring_methodology.ipynb",
+      "cell_id": "3d9c719b",
+      "cell_type": "markdown",
+      "source_sha256": "8c40a5acfce08aab3a7187cc441bfa5aac52188c624814e6cbd3ac0ecc10346b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03a_esg_risk_and_factors.ipynb",
+      "cell_id": "764b1aaa",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03a_esg_risk_and_factors.ipynb",
+      "cell_id": "0c3798a8",
+      "cell_type": "markdown",
+      "source_sha256": "5c206f023a7a3f76d2ae81d021eca271f65c8aed7f3842cc8ba5439006151df1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03a_esg_risk_and_factors.ipynb",
+      "cell_id": "a16f9bd6",
+      "cell_type": "markdown",
+      "source_sha256": "94f6c9e80521711e7e674d38e61e8147a5490e2401ad8360099672e119330a04",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03b_pastor_pedersen_te.ipynb",
+      "cell_id": "0d0c1b2f",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03b_pastor_pedersen_te.ipynb",
+      "cell_id": "1770cd3b",
+      "cell_type": "markdown",
+      "source_sha256": "5c206f023a7a3f76d2ae81d021eca271f65c8aed7f3842cc8ba5439006151df1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03b_pastor_pedersen_te.ipynb",
+      "cell_id": "121b5d53",
+      "cell_type": "markdown",
+      "source_sha256": "94f6c9e80521711e7e674d38e61e8147a5490e2401ad8360099672e119330a04",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03c_performance_measurement.ipynb",
+      "cell_id": "cebd97cd",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03c_performance_measurement.ipynb",
+      "cell_id": "f63b9091",
+      "cell_type": "markdown",
+      "source_sha256": "5745eeea710264723a962809301db3034f932003e738aabe55207816a51f09f0",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/03c_performance_measurement.ipynb",
+      "cell_id": "65562671",
+      "cell_type": "markdown",
+      "source_sha256": "73d1e1d050b0917cf85db74b285659a8efcc11b471a91a609f56694b2fada4db",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
+      "cell_id": "55627fbb",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
+      "cell_id": "5142ead3",
+      "cell_type": "markdown",
+      "source_sha256": "3ab4ac153de2d39b9fa84d4a1c1c350bb3e335f8be9f43245fe63ed87055913b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
+      "cell_id": "cf364237",
+      "cell_type": "markdown",
+      "source_sha256": "762074733ffa2f4b30754f3aeacca7894d450efef8f2c1a4ffd0b43d9d3bfbcd",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
+      "cell_id": "d455abfa",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
+      "cell_id": "27498bb0",
+      "cell_type": "markdown",
+      "source_sha256": "58d1d35f7cb1470ccc6435b464f4013e680967f4d08da4e12e20e95281531ded",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
+      "cell_id": "84ed0eaf2333",
+      "cell_type": "code",
+      "source_sha256": "e96e2ae6257540c74813a6f290ad327dab030b99c70b2cc93c349050fefcafd8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
+      "cell_id": "649149d7",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
+      "cell_id": "b4e4bdd477e9",
+      "cell_type": "code",
+      "source_sha256": "04f8f13f2999f0928cc2a1377d782859580791d4fb4ac38d46c72f714c4c62ff",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
+      "cell_id": "cc63a1e5",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
+      "cell_id": "156c8ab1",
+      "cell_type": "markdown",
+      "source_sha256": "3ab4ac153de2d39b9fa84d4a1c1c350bb3e335f8be9f43245fe63ed87055913b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
+      "cell_id": "babc4aa2236e",
+      "cell_type": "code",
+      "source_sha256": "38f9b64ab6a244e65d962265c92b87eb346e3f149ef8cd94ba5fcabf102c8a9b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
+      "cell_id": "55d92135",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
+      "cell_id": "ad246d23cf98",
+      "cell_type": "code",
+      "source_sha256": "5019d7449b3c680de427b3487425be13ff9b69344ebf90e77220bae5b97ca943",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
+      "cell_id": "2c460e2b",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
+      "cell_id": "e386dc85",
+      "cell_type": "markdown",
+      "source_sha256": "2d3017022c278ccfa6abf5bb843e7bf7f82152362546b13896d48f9309eeaf25",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
+      "cell_id": "feac01271c6d",
+      "cell_type": "code",
+      "source_sha256": "41076140fea6076796496f30d9db2e8d8c47ddea24c693b3f01c7235fd446d93",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
+      "cell_id": "94959153",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
+      "cell_id": "6bcc3429c0f8",
+      "cell_type": "code",
+      "source_sha256": "a1661ad619ad4aeefe037889e6a5372ddd25c3b40e9d8c77b6bcacecfe722063",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
+      "cell_id": "be3586f8",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
+      "cell_id": "25bb94d9",
+      "cell_type": "markdown",
+      "source_sha256": "223868352ef1825339d9b5c737538af6b0d4c59a24d1c8c9194b1522d8b43d70",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
+      "cell_id": "b55b4568",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+      "cell_id": "f72b2628",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+      "cell_id": "ada1e7f3",
+      "cell_type": "markdown",
+      "source_sha256": "b40b20538a49d8d54614488c92c2316baa4f2204a52b34661b505ce1971f7633",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+      "cell_id": "c9cd850c9a4d",
+      "cell_type": "code",
+      "source_sha256": "eba0816bed91483b4dea4f9e61ae875a6e2835444174e8b52f7cc03f2bb9b44b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+      "cell_id": "a543c957",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+      "cell_id": "7afce5b7fc71",
+      "cell_type": "code",
+      "source_sha256": "e4473d577d45c7c784d07217d1a1d1a4ab4679f107347eae82d98b712692c712",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
+      "cell_id": "64aa52ae",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
+      "cell_id": "19622c67",
+      "cell_type": "markdown",
+      "source_sha256": "56181f3eaf3c2a98c917060a94ca5b969acb62b3e8890b79cb002300f2b972a8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
+      "cell_id": "18ff4e87",
+      "cell_type": "markdown",
+      "source_sha256": "c198de29a3935f3d4d53be73f0f36e996b432d3f9d41b0671b4f7bc8ba9d1d2b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05e_biodiversity_pollution.ipynb",
+      "cell_id": "17d0f785",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05e_biodiversity_pollution.ipynb",
+      "cell_id": "cab2b2af",
+      "cell_type": "markdown",
+      "source_sha256": "82ad5af36e625b9929fc7c93529826073d12782a409ee02ed4668221886574d8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05e_biodiversity_pollution.ipynb",
+      "cell_id": "ca7efda8",
+      "cell_type": "markdown",
+      "source_sha256": "8f95b304144449329de107267d32bef5b62cb4391434197398a2a0642a08af9a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
+      "cell_id": "d3636e15",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
+      "cell_id": "707a5828",
+      "cell_type": "markdown",
+      "source_sha256": "223868352ef1825339d9b5c737538af6b0d4c59a24d1c8c9194b1522d8b43d70",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
+      "cell_id": "af8caee3",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/06_engagement.ipynb",
+      "cell_id": "c0f78d7b",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/06_engagement.ipynb",
+      "cell_id": "e17730e5",
+      "cell_type": "markdown",
+      "source_sha256": "56181f3eaf3c2a98c917060a94ca5b969acb62b3e8890b79cb002300f2b972a8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/06_engagement.ipynb",
+      "cell_id": "079b06b4",
+      "cell_type": "markdown",
+      "source_sha256": "c198de29a3935f3d4d53be73f0f36e996b432d3f9d41b0671b4f7bc8ba9d1d2b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/07_accounting.ipynb",
+      "cell_id": "dcb75b89",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/07_accounting.ipynb",
+      "cell_id": "b455dae2",
+      "cell_type": "markdown",
+      "source_sha256": "c71a1739e5479e826e5829109b60c837043ecf946784ac3b9263b815b6e981ef",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/07_accounting.ipynb",
+      "cell_id": "c9646f24",
+      "cell_type": "markdown",
+      "source_sha256": "6f48983453d48b3ba730d69c64066df5251b2383e27f582220c47ed6a462d413",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "c3417646",
+      "cell_type": "markdown",
+      "source_sha256": "1d472e83f36a96705b8cb3d11a76d53aead8b734906a3c16a87165189997e98f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "da4e16f2",
+      "cell_type": "markdown",
+      "source_sha256": "a9866ae72487f6e4b36f5dfbf5aa52a4129f2c4658a7c4a316ff629b32b310b3",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "4323956d7e12",
+      "cell_type": "code",
+      "source_sha256": "b948e4372680b43426aff508136606a006f77aa59693d60375efeca1bcdd2414",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "cd13314e",
+      "cell_type": "markdown",
+      "source_sha256": "4e731e7e7f4d585698a44c477b539028b9c21203058517ab3fc9c536a32c3f01",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "c23f09f64a3c",
+      "cell_type": "code",
+      "source_sha256": "74fe4cc91daba7dbae8c75bd3e28d3b8a130aeb2ec41ddb99e76e6de0b424651",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "b0c7d091",
+      "cell_type": "markdown",
+      "source_sha256": "a2eda1e3705d494fe32d6c9b8736d2d84123ca8b72f29d2df5f8a9b872747ef6",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "b5555d3d",
+      "cell_type": "markdown",
+      "source_sha256": "4640fd17d979c5fe12ad5fdff7032ee2625cd91adcb9b5fcb564bcf1957e9cdf",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "cell_id": "7cbae760",
+      "cell_type": "markdown",
+      "source_sha256": "b9be7f6242d191a37dcd12027de37008f4c5aec2ebe30bd46b2743ea69158a7c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "20adb173",
+      "cell_type": "markdown",
+      "source_sha256": "43af6f0d601415892c818e0ea60fa069eb065c89f195e6337982441e6968d99f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "d8675196",
+      "cell_type": "markdown",
+      "source_sha256": "f1ebd447c6cb6371e1bb6cfaa715f31536a22e3a131bfca8a11b3338aafc167a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "c958c236",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "f441758e",
+      "cell_type": "markdown",
+      "source_sha256": "1b65fca8b2d5688d1cbf9c869c54d8fe8c647f909f7f7cba8f528f74b6f527ee",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "c1993b8f",
+      "cell_type": "markdown",
+      "source_sha256": "cb4e2302e7aece5b09c4c59ae4cd29cba420522f60c4ab019d7aa6039de70700",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "9279436aef4b",
+      "cell_type": "code",
+      "source_sha256": "e50df7b5bc4acee27f95b174c5957dfa6d5f66547faeed7ba0c8a20f52ffe696",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "b70f1f56",
+      "cell_type": "markdown",
+      "source_sha256": "0b134fecf7f2330ecd9c1bdc14b02aaca2d86991165005294e4797b4d2f9f303",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "cell_id": "f0470255e950",
+      "cell_type": "code",
+      "source_sha256": "07c908f247a07d3db9d44293c3e58cd3b67875c86b44870b42c58d745ab49097",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "cell_id": "b9e0441f",
+      "cell_type": "markdown",
+      "source_sha256": "21f32f69f41cb2198d1bae6670618f656192935ca50d93292cefa49699594a03",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "cell_id": "d4675526",
+      "cell_type": "markdown",
+      "source_sha256": "6a346c6da37890d8cef4dd0b95af576955dced8a88198d6187c0fec18db6b109",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "cell_id": "77779233",
+      "cell_type": "markdown",
+      "source_sha256": "73d1e1d050b0917cf85db74b285659a8efcc11b471a91a609f56694b2fada4db",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "cell_id": "4eb212f9",
+      "cell_type": "markdown",
+      "source_sha256": "852227e91a4180023398649c5e6fdcff913fa4e9dc421fd822c00ca9968f968c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "cell_id": "a9410782",
+      "cell_type": "markdown",
+      "source_sha256": "56181f3eaf3c2a98c917060a94ca5b969acb62b3e8890b79cb002300f2b972a8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "cell_id": "4a341ffc",
+      "cell_type": "markdown",
+      "source_sha256": "c198de29a3935f3d4d53be73f0f36e996b432d3f9d41b0671b4f7bc8ba9d1d2b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08g_palaeoclimate_consensus.ipynb",
+      "cell_id": "4d47cf00",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08g_palaeoclimate_consensus.ipynb",
+      "cell_id": "8b4ac26f",
+      "cell_type": "markdown",
+      "source_sha256": "62a493a12c7a05a37ffc081930d65039c9ab0fa695aac58d6f245177ddd40017",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08g_palaeoclimate_consensus.ipynb",
+      "cell_id": "e8a2e97e",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "a0d9e238",
+      "cell_type": "markdown",
+      "source_sha256": "feed9289dd96f0c55769724ebd648de7dd64473c65f9ed3cb20e5ee50d45711d",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "aeeb4e5d",
+      "cell_type": "markdown",
+      "source_sha256": "26fc103b8bb0c2b9d80fe8669259b39bac18dd9d067d5e74d672658f36d9054a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "ff0c258c39ee",
+      "cell_type": "code",
+      "source_sha256": "ca4cc1ddc33902fe539c7da5d6ed368942e2c786772b3ad7e770ce7b779b59f9",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "842a1cca",
+      "cell_type": "markdown",
+      "source_sha256": "203ddbcbf8e3df5e87f8903e5e6288ead91d3ea8034ba814bebda8fc7ce4a788",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "c2e265223353",
+      "cell_type": "code",
+      "source_sha256": "93eb85745263114f9edaeeef685e6d42bdca2662e905bdb9bcd2c96708b4ebe2",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "ac1b8ba9",
+      "cell_type": "markdown",
+      "source_sha256": "57b2f59ef238eecd71f918108727a47c413d6ec71581b2c9a00b401ec145b103",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "7c414b95",
+      "cell_type": "markdown",
+      "source_sha256": "fc347a45cd9e3b559e1a6a8055f59c09a51328ce48b00c78fb5ea11fadb8c5d6",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "5ec85486d0ff",
+      "cell_type": "code",
+      "source_sha256": "38f9b64ab6a244e65d962265c92b87eb346e3f149ef8cd94ba5fcabf102c8a9b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "7b103e93",
+      "cell_type": "markdown",
+      "source_sha256": "418e78a42b7ea0406ca9da19b5c1a45e401a5e4a8a387688c8c27e84cd44afc1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "b254687f1314",
+      "cell_type": "code",
+      "source_sha256": "c4a295c6ac66547482d39afdaf837604c63ddf68df3b7442a50dd21d5f8f6e4d",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "b9dbc754",
+      "cell_type": "markdown",
+      "source_sha256": "e14900cf8d03d5526f5fb1952b45feb25a9bae2d852f44334121f31adbfd74d1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "7483256c",
+      "cell_type": "markdown",
+      "source_sha256": "6fa48d7e0b84e4876ec7d9cb5a10ab9b282a3b64ed9a1b2b21ecf9c9534af694",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "a2ceff57c112",
+      "cell_type": "code",
+      "source_sha256": "0e8b7bba61ed37ddbbbeae2f1d87b51efe78d91f6a85cd7a222b004adb822565",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "436380a2",
+      "cell_type": "markdown",
+      "source_sha256": "ed15698b4687aea270f776733fb6fa7510db461fb647d4f05aa1cea521c34ff2",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "9e819b47d907",
+      "cell_type": "code",
+      "source_sha256": "dfe093511393f926e4d62a94d1eba9c915c881eeea3a82e39abfa59148d2f5f4",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "820a4f85",
+      "cell_type": "markdown",
+      "source_sha256": "4378f51c7907fdc20114dc0ec42070984ed0e3d9ef908e4b4c6d1454a9f1f57d",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "153c1604",
+      "cell_type": "markdown",
+      "source_sha256": "edee108102aae8be3d47724174596235edd76f15d79a94231bd935276d2756be",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "5bd4eafe",
+      "cell_type": "markdown",
+      "source_sha256": "36aa2f2a06a87548c5e07748ad3b503168a2f0075ee449decf1d299abea6b3c8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "fdc42356",
+      "cell_type": "markdown",
+      "source_sha256": "acce47d35c02d95efec0d59ace58aacd4bc6f65f30476a75693674eac24e9553",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "9d869ff4",
+      "cell_type": "markdown",
+      "source_sha256": "edee108102aae8be3d47724174596235edd76f15d79a94231bd935276d2756be",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "06c85697",
+      "cell_type": "markdown",
+      "source_sha256": "36aa2f2a06a87548c5e07748ad3b503168a2f0075ee449decf1d299abea6b3c8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "59660c7f",
+      "cell_type": "markdown",
+      "source_sha256": "71ca27d0b42b52cf4321ea1fa7eb5d1379269ca9572c8d91ddc199a74a1e9c1c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "bdbd4ae7",
+      "cell_type": "markdown",
+      "source_sha256": "edee108102aae8be3d47724174596235edd76f15d79a94231bd935276d2756be",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "cell_id": "2486b260",
+      "cell_type": "markdown",
+      "source_sha256": "36aa2f2a06a87548c5e07748ad3b503168a2f0075ee449decf1d299abea6b3c8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
+      "cell_id": "2fdf011f",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
+      "cell_id": "625d416b",
+      "cell_type": "markdown",
+      "source_sha256": "edee108102aae8be3d47724174596235edd76f15d79a94231bd935276d2756be",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
+      "cell_id": "11536d12",
+      "cell_type": "markdown",
+      "source_sha256": "36aa2f2a06a87548c5e07748ad3b503168a2f0075ee449decf1d299abea6b3c8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08o_cop_emissions_tracking.ipynb",
+      "cell_id": "a3f2c711",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08o_cop_emissions_tracking.ipynb",
+      "cell_id": "dbd7e134",
+      "cell_type": "markdown",
+      "source_sha256": "f7556623bad3990e8954f9784ae9eb5b0d6bc64d62ebf61e76079beee5632008",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08o_cop_emissions_tracking.ipynb",
+      "cell_id": "357637b5",
+      "cell_type": "markdown",
+      "source_sha256": "b9cede780744d2a9681f3c7d8305aa9bfd7f066ed84a9960e09ea6160fdfa894",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+      "cell_id": "9b025ca7",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+      "cell_id": "1d0f6675",
+      "cell_type": "markdown",
+      "source_sha256": "52452a6833e86a9a3a56009c04bf621811bd158c0dacd367cdc6f4f5d5a51df5",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+      "cell_id": "1aa4803a",
+      "cell_type": "markdown",
+      "source_sha256": "a07385a5b2a1e5f543a00a87aa8b91106f0efb00b3ffec91d3f56018f5636e34",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "93254944",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "90445537",
+      "cell_type": "markdown",
+      "source_sha256": "52452a6833e86a9a3a56009c04bf621811bd158c0dacd367cdc6f4f5d5a51df5",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "19ca7ac54ee9",
+      "cell_type": "code",
+      "source_sha256": "75686555f21c20575a6f5afbd1e9a45dd0c637e62cfeedd7456affea8eef1a2c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "e73ad3d9",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "0645ffe5c261",
+      "cell_type": "code",
+      "source_sha256": "d274ff8a1fbb00cf7cfc1235c0eb6ba9eb03f21f1d641a6c3f3636efac0b14f8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb",
+      "cell_id": "e7320a78",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb",
+      "cell_id": "d6467e2b",
+      "cell_type": "markdown",
+      "source_sha256": "52452a6833e86a9a3a56009c04bf621811bd158c0dacd367cdc6f4f5d5a51df5",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb",
+      "cell_id": "5caaecfe",
+      "cell_type": "markdown",
+      "source_sha256": "a07385a5b2a1e5f543a00a87aa8b91106f0efb00b3ffec91d3f56018f5636e34",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "7504ed0d",
+      "cell_type": "markdown",
+      "source_sha256": "8b1041168313eae920c15486814a37564cfc062966aaf88ad6091e93a622cc09",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "8c14315c",
+      "cell_type": "markdown",
+      "source_sha256": "b6f80084e72b35266d1e9d782454fa04465341b47fc7136d290e3793ff00d941",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "c6435167",
+      "cell_type": "markdown",
+      "source_sha256": "e9b2224f367a4a546a4a15a890f92dbb5832d8f3f8ce77f2f0210c356da898c6",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "342ee5a9",
+      "cell_type": "markdown",
+      "source_sha256": "fc1f11b2d7b6104d7ce7d9e4e8e59b5888bff116ef225f68d59d395d93700b41",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "12fbce06",
+      "cell_type": "markdown",
+      "source_sha256": "3727eca7ad01444fb3a590cb3b2d225367ea028c93cc8dc267407a27078d8bf5",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "2926d84a7906",
+      "cell_type": "code",
+      "source_sha256": "cd781340f8647a76d114faa30f220c042e2a03915296f2e478b39f426cec51ef",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "2b8065f8",
+      "cell_type": "code",
+      "source_sha256": "b2e0885631362998cbd23255cfedd5576fdbf9ef8e4deb165b45e27e6b949ae8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "4d204868",
+      "cell_type": "code",
+      "source_sha256": "33742355dc6601342a8f257a8a6d69b8a9a09a54791f86d2bffe97785a9868c8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "1788c4ac",
+      "cell_type": "markdown",
+      "source_sha256": "ceb5499153624444ef89408d117505eff526c8f4c3f8a0bbebd4c0635249c95a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "cell_id": "062fa22170ff",
+      "cell_type": "code",
+      "source_sha256": "d314e0924d0588b45efba9cf7a3e2e59a2b18a66d2b27a5af79871940d2445c8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+      "cell_id": "18f45724",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+      "cell_id": "966f1500",
+      "cell_type": "markdown",
+      "source_sha256": "e41e695e17d09f88526844c23296c57a82da93ee2f6e784fd40eff0c0d1d4f77",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+      "cell_id": "75c104e0ab3e",
+      "cell_type": "code",
+      "source_sha256": "38f9b64ab6a244e65d962265c92b87eb346e3f149ef8cd94ba5fcabf102c8a9b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+      "cell_id": "885cd2ed",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+      "cell_id": "6f66339df443",
+      "cell_type": "code",
+      "source_sha256": "55dc96aeb371be21f9e74335a7b08282529a1b92993999fc5c52c42b1800f65a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09d_gwp_radiative_forcing.ipynb",
+      "cell_id": "bd194eff",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09d_gwp_radiative_forcing.ipynb",
+      "cell_id": "20b11d7e",
+      "cell_type": "markdown",
+      "source_sha256": "05ad18ee3842d5b760a5f08770b539df83044f01a91f464e8a29461c0164548d",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09d_gwp_radiative_forcing.ipynb",
+      "cell_id": "5638ccc2",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "cell_id": "36ac5b02",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "cell_id": "2368d845",
+      "cell_type": "markdown",
+      "source_sha256": "4c307248053ba58d867e0afffacadea583c13cd24b1caf1372780b9d1970fac1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "cell_id": "26eb12a252b5",
+      "cell_type": "code",
+      "source_sha256": "c71e9710c77aac88c362eba513ae3abc7d258588efda59f6d20f9a89fd48462b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "cell_id": "67b50cb7",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "cell_id": "12c0b5ded50a",
+      "cell_type": "code",
+      "source_sha256": "8df3c08e5d64cfadd453b3a76f26df483e6f05b496c091c74004edecec18f5da",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+      "cell_id": "190b1238",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+      "cell_id": "00f146ef",
+      "cell_type": "markdown",
+      "source_sha256": "e51d1e540cd5536f63e242fb9399e3b59f9e2ea87ef95b447bb7ac63e011ea45",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+      "cell_id": "515e4a06a21c",
+      "cell_type": "code",
+      "source_sha256": "3ac0ba9054233a63ed668994697e16b7319a8dcf6da6678d319c56293240a301",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+      "cell_id": "44eae67d",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+      "cell_id": "2e98fcebed44",
+      "cell_type": "code",
+      "source_sha256": "e634633d44ec5733cca185c3e3a4c40f20b529da615e83c50f6e7004e9cf503b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb",
+      "cell_id": "3d48e4a2",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb",
+      "cell_id": "cf6a8cbe",
+      "cell_type": "markdown",
+      "source_sha256": "996953e0da7eda2b3da1f3c652b3b0600df05f4b98d48c09b66f5ff0724f50d9",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb",
+      "cell_id": "7531d6e3",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+      "cell_id": "e4f3467e",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+      "cell_id": "2d53d242",
+      "cell_type": "markdown",
+      "source_sha256": "417b74f9bcd89af538ef22e8b454c7e9abe6450caea4024f8e3ac231ad8ff854",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+      "cell_id": "2348909a34ae",
+      "cell_type": "code",
+      "source_sha256": "38f9b64ab6a244e65d962265c92b87eb346e3f149ef8cd94ba5fcabf102c8a9b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+      "cell_id": "9a81dd58",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+      "cell_id": "36df25672315",
+      "cell_type": "code",
+      "source_sha256": "eddd294716470c0c603e63747b641bd7a486e56bc1bdee0f2e571909c78c1ee6",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+      "cell_id": "a794e06f",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+      "cell_id": "152b3c98",
+      "cell_type": "markdown",
+      "source_sha256": "3a0ec5d26cd4380386c7a34b6754a74b04f9e62f40d7acb66b003213ba481c4f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+      "cell_id": "155f4b84d6fd",
+      "cell_type": "code",
+      "source_sha256": "38f9b64ab6a244e65d962265c92b87eb346e3f149ef8cd94ba5fcabf102c8a9b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+      "cell_id": "dfa9e67a",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+      "cell_id": "d537e53604f0",
+      "cell_type": "code",
+      "source_sha256": "4bce5e84086f1f857148b1c1369c8481968d9ca1d3ea13bdf332b7d8f06f3a33",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "fc41127a",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "91194c1f5876",
+      "cell_type": "code",
+      "source_sha256": "ba03f0b315bad1bbfe973db174180eea1bbd2d4d81ffb02f8ea25330779ab299",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "a4c09a7d",
+      "cell_type": "code",
+      "source_sha256": "eef88f70d74f9e7f2b8c7471b0e2c912dce28104038b255f93123be2c4d478c5",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "845ab175",
+      "cell_type": "code",
+      "source_sha256": "8e28bc8349a6e0222bf64b7fe4dd4165236957d11d7b26464ee2ca6bfea8a73f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "73417ad6",
+      "cell_type": "code",
+      "source_sha256": "2bb4a8ebbf606f6605a7f1df2b4cf1ea8585dc98c496b136a396ffb58d02d287",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "ebbed1b6",
+      "cell_type": "code",
+      "source_sha256": "488921ac58c50f81dd73a2f03df161aa4c907a8fe66bb1046432ad9e1f5f896f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "89897498",
+      "cell_type": "code",
+      "source_sha256": "917e2c7d6102c19a83ba37daa490365e6db23ec9a39855aedf5709cfc99e73e9",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "00f2f29a",
+      "cell_type": "code",
+      "source_sha256": "7d60043610fffa7a5f7e20fcddad619351699f0e6ed9bf25af06f64ab73411f9",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "0a10b137",
+      "cell_type": "code",
+      "source_sha256": "e3988210989e849fd29406bfe174f9ac210b44c1b7c0795b44eb409ec6eca6b4",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "b36e2c6e",
+      "cell_type": "code",
+      "source_sha256": "ae83d9ee74adb0fd4cc8fae833dd28d8fa5bfe60f787355c7fdafe77eb62c37a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "27f6aa73",
+      "cell_type": "code",
+      "source_sha256": "117a7a1c456168ede4deae0489c34f1cb7efff07d56b15a5e57c82f23c1ef8dc",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "beae5548",
+      "cell_type": "code",
+      "source_sha256": "5cdc547733749c38e998705f73e3ee151ca36860eee07f27c12ff8a726163b62",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "0ffe3e8f6f0a",
+      "cell_type": "markdown",
+      "source_sha256": "0cf178ead12a9588f8de8ae7c28333bf0b632092174bcd89dd9da46804f80112",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "7f5308a0042e",
+      "cell_type": "markdown",
+      "source_sha256": "4b450e98d1ea39ddb83f9dbd76a8f8563824b23d3f22471c1425f687034767f7",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "8c7f10fc469e",
+      "cell_type": "code",
+      "source_sha256": "60bf770652f61542f91e087473ad763641a53f005a36072f21f4cc67ee39d1a8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "226d693944df",
+      "cell_type": "markdown",
+      "source_sha256": "e5787af7383a8bac22983c26ffce2b576fe42a722213e00b3a1b47cdbbde60de",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "b90935249d0a",
+      "cell_type": "code",
+      "source_sha256": "6e6cc75392d83ddb7bffc363a8bfc9d2a269d96ffebbb2f669820366d6c147dd",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "ac81442a9186",
+      "cell_type": "markdown",
+      "source_sha256": "6745e3174d307242eae3a80900728b168cf704976b141514578ff82bb6a16119",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "088326717334",
+      "cell_type": "code",
+      "source_sha256": "1be6acb2567b875a031ad392ea646ec3027c38d1780d22bd99961ba799e5c794",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "43370955c877",
+      "cell_type": "markdown",
+      "source_sha256": "be2cba06351b7d75489bce21d57fd42510215b32e62ac3a1c0cf2b660a0889b4",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "90248cf1a785",
+      "cell_type": "code",
+      "source_sha256": "2ae7d8e23551a615ae58426f3c8f4c38bf4bc3d0f47910c0fefa7dc99a50d0fa",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "abd144b355e7",
+      "cell_type": "markdown",
+      "source_sha256": "ed2e6c90a251ec81ab2baf0fa6f8b5e7f5bcbcfa455d66f5d4eaf8725b2f8596",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "be31900a1550",
+      "cell_type": "code",
+      "source_sha256": "429071e2a04b3948cea9448717c9fcce342ea276828c4a30b2ac094cdc140d96",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "ffb17d2e9f8c",
+      "cell_type": "markdown",
+      "source_sha256": "0301367251eabeb4d5a4fc9378de1f65db73b684c7263d046adbf73f9b6218ef",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "414e2bf3c1ea",
+      "cell_type": "code",
+      "source_sha256": "f420eca655b876ebc2a4cb69a7475b03dbad03dd908aba0af8443759479268b7",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "92204d5464bf",
+      "cell_type": "markdown",
+      "source_sha256": "d9d14fb534561af56468b52e75d047ccc0e31206ed17f99c420fd0a54fd036d3",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "e749291bf194",
+      "cell_type": "code",
+      "source_sha256": "0d66b5f6b1bc0b31dea155039da938c1198b089b073df8ea812219454ff98328",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "1bb29c3ad4a0",
+      "cell_type": "markdown",
+      "source_sha256": "e5cce5defbec3c263bb31a003b6dde142c212caab92893c337bf3f6d1b4ab762",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell_id": "49a9ed84941c",
+      "cell_type": "code",
+      "source_sha256": "1989c7598dcc6a2454b658857ae0adbeeed83cb4596c02af3df7f7299466345f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "d5bedd09",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "9745f0f5",
+      "cell_type": "markdown",
+      "source_sha256": "2bdfa9caef00ba28a631c3d9d4a235bb06f621018305cafc53170f755abf3dfb",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "ffef9adcc251",
+      "cell_type": "code",
+      "source_sha256": "e32c7d2f2ea700f296c244f4f5ffa653360363b170614381ed8ca6a8afc59519",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "212454a4",
+      "cell_type": "code",
+      "source_sha256": "7566fcc750d2f7de48638be3eb53efb6a1582363a4618be7aee6f57a2703aba3",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "f927b79d",
+      "cell_type": "code",
+      "source_sha256": "c68b989f90c264d40d28bfad4dd3fa798999d6c51cdf3a8e524647d8c90970c0",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "d9302da9",
+      "cell_type": "code",
+      "source_sha256": "d6d4bb1a1c01af9f3d831bf0a3f9568121cff3eb2ea9dc20a984382421a210ec",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "4c02e6ed",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+      "cell_id": "8cf79ac81738",
+      "cell_type": "code",
+      "source_sha256": "0b2e4d751ed9b00e82fcb7652cc624d3a18e3ca7038eb0cf64767fe7efd48ded",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "364490b3",
+      "cell_type": "markdown",
+      "source_sha256": "b94f15fe34fc725c4c77a841c3b369119f71323d182a25e3052f470a0898a255",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "41ede6dc",
+      "cell_type": "markdown",
+      "source_sha256": "4c307248053ba58d867e0afffacadea583c13cd24b1caf1372780b9d1970fac1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "a394aeca",
+      "cell_type": "markdown",
+      "source_sha256": "a6483a6c25a2bc1616fc184622402b19da25d99dcbd7b985510774bb7ceecaa0",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "16739d17",
+      "cell_type": "markdown",
+      "source_sha256": "dfe00e580d68cb0bf5cdfaae2b6cf6cf4d04946913c04caa904faab7194f0d53",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "2f43b13f",
+      "cell_type": "markdown",
+      "source_sha256": "2bdfa9caef00ba28a631c3d9d4a235bb06f621018305cafc53170f755abf3dfb",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "33fa9967",
+      "cell_type": "markdown",
+      "source_sha256": "a01f012933dedfed4488dadb1e5c3bb3e49bacf5ef47136a2a5292ffab4825dd",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "10009739",
+      "cell_type": "markdown",
+      "source_sha256": "76c0ed6e5522674c7e0e83d2e294c1de3cbf7b5b9325a38b4b93dff00c0dfe6f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "9b083449",
+      "cell_type": "markdown",
+      "source_sha256": "2bdfa9caef00ba28a631c3d9d4a235bb06f621018305cafc53170f755abf3dfb",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "cell_id": "1f7634a3",
+      "cell_type": "markdown",
+      "source_sha256": "a01f012933dedfed4488dadb1e5c3bb3e49bacf5ef47136a2a5292ffab4825dd",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
+      "cell_id": "0ff84319",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
+      "cell_id": "4f402e67",
+      "cell_type": "markdown",
+      "source_sha256": "5ffa31d8134a90f10565d14d04281672c58eb64248a3c61f5a2700d13f0a4e36",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
+      "cell_id": "048a672fbd47",
+      "cell_type": "code",
+      "source_sha256": "73c79f497d0882489a50c662650eb2eb4d3c4103b882fea424fac31ead0e3694",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
+      "cell_id": "d8d0ed76",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
+      "cell_id": "faa51dd0335f",
+      "cell_type": "code",
+      "source_sha256": "8f4d4ec44540e28e074800bd4d269e78933762ca3857981b6310a290d88b8e2b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12a_crop_climate_indices.ipynb",
+      "cell_id": "1c52aa5e",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12a_crop_climate_indices.ipynb",
+      "cell_id": "c1fe7581",
+      "cell_type": "markdown",
+      "source_sha256": "1b1161baba4436049f23a7903df205049e0e0b6bef26fca87f9820114bb20128",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12a_crop_climate_indices.ipynb",
+      "cell_id": "0bc4074a",
+      "cell_type": "markdown",
+      "source_sha256": "92aee2899c27fd688c9f2d1f51361dc79a6d28e15bd51185bc08deb88e1ed7e3",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "b1686146",
+      "cell_type": "markdown",
+      "source_sha256": "25955a9605ff80debcbd2323172f1e9a1379935741ea8d501b64297ee02f4bf8",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "29d89cb5",
+      "cell_type": "markdown",
+      "source_sha256": "1aab3e81fc985fb1f8c2244e2c927eb930e77523b117e76116c5ef80ee1dbcb2",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "683ba6a2a69b",
+      "cell_type": "code",
+      "source_sha256": "93eadd4ea039401aa65cc1e02320d717a598abe3ab0fbd66765aab150ff52e85",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "d63a4b58",
+      "cell_type": "markdown",
+      "source_sha256": "5ca4b30aff062dcb725d94eebac7ab55f1c59e87fa3270892ba41b36cd6d36d1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "c8eedad8",
+      "cell_type": "markdown",
+      "source_sha256": "6bfd21f76882a241a0798c2890736d3f470625285ba562d2de52e1c07ef25822",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "253e25dd",
+      "cell_type": "markdown",
+      "source_sha256": "1aab3e81fc985fb1f8c2244e2c927eb930e77523b117e76116c5ef80ee1dbcb2",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "90e21df29a3a",
+      "cell_type": "code",
+      "source_sha256": "aa1b18409516580a861f5f0226de1b6ec63b75fd66aeebcd9e7322e128ee4f89",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "5cf1c2c7",
+      "cell_type": "markdown",
+      "source_sha256": "71618c4e1345b459cb4da7732e0e8543029d4631ea4783f613f97d4e65e90249",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "8d6defb55ab7",
+      "cell_type": "code",
+      "source_sha256": "c9c35c1ebde3f65a75f658d27746ec711a1141418a04701751d3e2e4f287b315",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "07efb7f1",
+      "cell_type": "markdown",
+      "source_sha256": "79b92db17da84eaef645410c53d2f621bdbed35bf3b7b95d21b6b32ef6031a66",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "69db3365",
+      "cell_type": "markdown",
+      "source_sha256": "8b6a383d9941b1ba17b8fcd5f6301fda74a74df0bd0d0fca728fbbfebcba6572",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "b9809518db6c",
+      "cell_type": "code",
+      "source_sha256": "d5a09da907e54b558f444a26e38a1c181ec891f1a3c12118bd6c3821568be84f",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "ddbc86bd",
+      "cell_type": "markdown",
+      "source_sha256": "a52d5c2c4230630fd5b3c8a7f2360f007003bc433fa76e16128ec97805808d8b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "1e42f88da202",
+      "cell_type": "code",
+      "source_sha256": "cf1496cd352eae5bfe935dfc2dc117e24ad4e10ac64c40c2b97f29def9ec3495",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "985562a5",
+      "cell_type": "markdown",
+      "source_sha256": "b0328076d8692fa502c813095ca397ed4cb9f36efb8149565268ab49ef51dc3a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "9a0d471a",
+      "cell_type": "markdown",
+      "source_sha256": "8b6a383d9941b1ba17b8fcd5f6301fda74a74df0bd0d0fca728fbbfebcba6572",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "cell_id": "3fc8e668",
+      "cell_type": "markdown",
+      "source_sha256": "c6217eaab11ef73c1a3676154b01243aeb7350c0d201530693cec0016e9fc095",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb",
+      "cell_id": "01b2c871",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb",
+      "cell_id": "22678dde",
+      "cell_type": "markdown",
+      "source_sha256": "7dd5285d4a9baeba8a4c6df7a443a99b3d1592147c456bf84a9dbfa8bae7ea5c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb",
+      "cell_id": "8bf4dca0",
+      "cell_type": "markdown",
+      "source_sha256": "c62b5a75b432f646d5e7b82b1d2c2655c8bff11dc9c13b62ac2a5899db793743",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "279ec563",
+      "cell_type": "markdown",
+      "source_sha256": "134de630166decded212225a65a15e165d3a1da443ffe1b159cf1e38ec1672b4",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "1be4a576",
+      "cell_type": "markdown",
+      "source_sha256": "eec33a29b5ef054a904639c13da8a811a705cc6d718de6bc96fcfc0423a58845",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "3ef2aa27341d",
+      "cell_type": "code",
+      "source_sha256": "efabbe0ee55d3531076906a8310876c2986fbdc758869ab4f08cc28b01b43f13",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "34fa0829",
+      "cell_type": "code",
+      "source_sha256": "a69391cd4cc3fe3a09d84f495de8cbe23eb9bb975aeb6276670fa3c2825176fb",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "27841ba9",
+      "cell_type": "code",
+      "source_sha256": "c1b561d65bab0747a87d033399bdda00d2958293dc88440ece279eb571396c17",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "8258822b",
+      "cell_type": "markdown",
+      "source_sha256": "2d2c4ad9ddb29f97b270f3a2a26bcd7acd3107ebec2985a61c29c87798d4e625",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "755b0b1979ad",
+      "cell_type": "markdown",
+      "source_sha256": "b8fad846e968352983f72848b2716b49cbbd0180c16758b350fe33d831fc22cf",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "cade4004b73c",
+      "cell_type": "code",
+      "source_sha256": "3e9c0257176d78533e727a774b7843b8f297f67eb8639eedb0e5d232a1896969",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "a3b9a2ba",
+      "cell_type": "markdown",
+      "source_sha256": "e321fa3fa2602305f56c20580808388d58b6789d1faba469d3d60d38f2a62407",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "014e6e77",
+      "cell_type": "markdown",
+      "source_sha256": "eec33a29b5ef054a904639c13da8a811a705cc6d718de6bc96fcfc0423a58845",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "61f040c2d54b",
+      "cell_type": "code",
+      "source_sha256": "63f8d80320338327d844e4480883d2864cf0e1f0a8ed552b170c2f7212251846",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "7e77d2e6",
+      "cell_type": "markdown",
+      "source_sha256": "94d50932fd1e5902410651cd71c78d034316c428213341b453b8624684c28541",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "cell_id": "ba7608718e0c",
+      "cell_type": "code",
+      "source_sha256": "5ad932ec92c26778242b253efaaed630f06b737c3cae3f97c0a1005d39ea84ce",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb",
+      "cell_id": "8ecf7bea",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb",
+      "cell_id": "f80c8212",
+      "cell_type": "markdown",
+      "source_sha256": "cfb6d0161fb6e8a74afe32f1e7df8269de397ebd2af5a78035306e636b91b90a",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb",
+      "cell_id": "1d7b8dbe",
+      "cell_type": "markdown",
+      "source_sha256": "fcdae1c7b8b8b2c2230383c683cc144ca31d976639c5b0faa8fed3913f3af955",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "cell_id": "953db4cf",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "cell_id": "7c9215f9",
+      "cell_type": "markdown",
+      "source_sha256": "ba3321e3e9ea717c376e4775a94bc53d8efdac0934131ef921befafb32971e37",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "cell_id": "99b514d9d90b",
+      "cell_type": "code",
+      "source_sha256": "05651d384a94a4e6f39b4f1163dae0f2dbe0a5845b1e119a15d923142cea1233",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "cell_id": "bb87bb37",
+      "cell_type": "code",
+      "source_sha256": "d71d4d195914d96c9597c3411a5a9487c27016a2206d4b7030dde24ea18b4b84",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "cell_id": "3fea1484",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "cell_id": "546a7f650cf3",
+      "cell_type": "code",
+      "source_sha256": "4c1002b8e5ecc6e3d6be5b0fa6a59b07ed936e823b58b5034b79efb68fdb836b",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13hi_lgd_models_and_calibration.ipynb",
+      "cell_id": "005d5c1b",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13hi_lgd_models_and_calibration.ipynb",
+      "cell_id": "9d38f791",
+      "cell_type": "markdown",
+      "source_sha256": "ba3321e3e9ea717c376e4775a94bc53d8efdac0934131ef921befafb32971e37",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/13hi_lgd_models_and_calibration.ipynb",
+      "cell_id": "37c40cf5",
+      "cell_type": "markdown",
+      "source_sha256": "0532ccced6d9bdc3df574c5ad0691df3f4dd16c6c52cb8eb452d7607dea330c3",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "fb2511bf",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "b5125c4d",
+      "cell_type": "markdown",
+      "source_sha256": "765021da69ecbec64f74875fe7a13d38354b70d134a83017085328e2f9860315",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "c9a742ea0650",
+      "cell_type": "code",
+      "source_sha256": "88bdd342cee4761db4aabecfdf3d22c47287589010245e3cc3e50fdb3dd88ae5",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "657f4a60",
+      "cell_type": "code",
+      "source_sha256": "7ae34dae833dd19aaa29d2cd018a4227fd2af7f2636a50cedb83526db69be910",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "a26e4a94",
+      "cell_type": "code",
+      "source_sha256": "8cb451d454cfe557b48e9ab9ef53a03aadd316f572b9415c1a7c52fc0f0ca818",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "79efbf22",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "cell_id": "f5869caf0e66",
+      "cell_type": "code",
+      "source_sha256": "3aea35fef05e0e416da2e6c9a109945c524cd156909d3d1d7c8d876e798df4fc",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "cell_id": "ed09f833",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "cell_id": "222b086d",
+      "cell_type": "markdown",
+      "source_sha256": "5c206f023a7a3f76d2ae81d021eca271f65c8aed7f3842cc8ba5439006151df1",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "cell_id": "6d1e659d8ad6",
+      "cell_type": "code",
+      "source_sha256": "af218ce352cf310da47c6f4421158a4670097726b497db63cacb4fad6a7fb775",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "cell_id": "5e48f845",
+      "cell_type": "markdown",
+      "source_sha256": "878263d918aa6554f29a85f213ef235686f24acee8eac2aff812d7b0c8240011",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "cell_id": "3ad4c2c331c5",
+      "cell_type": "code",
+      "source_sha256": "255eca2428c194c908c2671c9624e25566ba46cc6ec19a9b2f77d94e796646b7",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "e8aee40c",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "02cf3620",
+      "cell_type": "markdown",
+      "source_sha256": "223868352ef1825339d9b5c737538af6b0d4c59a24d1c8c9194b1522d8b43d70",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "b72d1d0aa30e",
+      "cell_type": "code",
+      "source_sha256": "62129dd36aa09e7887721e3017287f9bbb14226253dc968bf89951f952c1517e",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "5e15a0ef",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "98846d34eb65",
+      "cell_type": "markdown",
+      "source_sha256": "32533c28e44a36caba37967933dc2ff3ffbebaef115c1475591131f1357dda63",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "2757b03929ac",
+      "cell_type": "code",
+      "source_sha256": "9d54261baf7d79182e919501e098320dcd7115965cd32416e5c78bd821231c2e",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
+      "cell_id": "b8a64023",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
+      "cell_id": "52b20a31",
+      "cell_type": "markdown",
+      "source_sha256": "67c3ad361a88fae7381cd61df7377b1c3698623f0ad63e1ce93864163d1af3bc",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
+      "cell_id": "24096bdb",
+      "cell_type": "markdown",
+      "source_sha256": "46cfdb837540464519fd178235a6f25f65a0d21dd3274e643a932f4764fd1130",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
+      "cell_id": "648a7465",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
+      "cell_id": "44358b42",
+      "cell_type": "markdown",
+      "source_sha256": "996953e0da7eda2b3da1f3c652b3b0600df05f4b98d48c09b66f5ff0724f50d9",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
+      "cell_id": "bc265623",
+      "cell_type": "markdown",
+      "source_sha256": "20f06782b428208135d2d149bc601ebf347d79322f128b5aea684a32f98c4cac",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "4bf47992",
+      "cell_type": "markdown",
+      "source_sha256": "91f5144e25da7003a5be1775dc2674e69b73c8fcbd78c54099bbe0a32d5c5300",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "91b4f0eb",
+      "cell_type": "markdown",
+      "source_sha256": "23e12100b4a560af22c198eca802a98c58c1e011b08fb1f2ea73d7d34406c54c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "fcbb21332824",
+      "cell_type": "code",
+      "source_sha256": "6ce8e6dc47d34a63ca787ab2b3323b6881600a6afff0ab9b5fba999da591f0d6",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "f9e3d39b",
+      "cell_type": "code",
+      "source_sha256": "137260db05797dc2ac04e8e3276128e6914a1364e26f4b4384f94a2d4aabd313",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "166b809c",
+      "cell_type": "code",
+      "source_sha256": "960b85edde2e2e5aca48ef68c23c6d9dee9b0885d8fbc943ef5a67bd1a54061c",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "24e2e7fe",
+      "cell_type": "code",
+      "source_sha256": "7526cc98a5b865ba0d1042cb070127e546322328b6ddb5b51c22a71d50493574",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "b8f639d5",
+      "cell_type": "code",
+      "source_sha256": "2abbbc1e20e29f7f8c99d70fdd7f6f235a52416732804f50d6470503306c1b61",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "ac3076af",
+      "cell_type": "markdown",
+      "source_sha256": "b99990bef6e23e39d5a557a026e7daa3daf01fc75442971081bce7159d63ea86",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "7ab3a5502949",
+      "cell_type": "markdown",
+      "source_sha256": "22961c56b4bf4e88237859c1afe53099ff03c94540fb17222e260219ceb49b9d",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "e3f53901191d",
+      "cell_type": "code",
+      "source_sha256": "d08a8d72da5dccea9506cf25255dbab6941d00879acf2347c021fa7d370928ef",
+      "reason": "Repeated validation appendix or arithmetic demonstration; application calculations retained"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/00_tutorial.ipynb",
+      "cell_id": "a9fe2ccb",
+      "cell_type": "markdown",
+      "source_sha256": "bb98efc25cf555bfaf9c7dfc0737b80807e1df6938e0a16aae8d018ef9926830",
+      "reason": "Duplicate unit-rescaling exercise; retain the worked measurements exercise"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/00_tutorial.ipynb",
+      "cell_id": "1b4f5394",
+      "cell_type": "code",
+      "source_sha256": "aa74ac265308a3dccb4dd5b9531f1f952fec4dfd5de8edb3adf800a747b1d248",
+      "reason": "Duplicate unit-rescaling exercise; retain the worked measurements exercise"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "cell_id": "a0e543e2dfdb",
+      "cell_type": "markdown",
+      "source_sha256": "616dfc1524b4639636fc760d8430c1ddc79bbb34691ade212d5b37af492d3eaf",
+      "reason": "Redundant distribution formula checks; retain probability transforms and one event-count comparison"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "cell_id": "53dc248c94e8",
+      "cell_type": "code",
+      "source_sha256": "f18f3bbe80d6e2382abfac6c8cf84654e67964cffc8bcbb79409b0f2bc53641a",
+      "reason": "Redundant distribution formula checks; retain probability transforms and one event-count comparison"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "cell_id": "a88edc0b",
+      "cell_type": "code",
+      "source_sha256": "bf62bd8cc16b7f347aa9750342af7dc7af61359d7d501f0e78798650356ce975",
+      "reason": "Redundant distribution formula checks; retain probability transforms and one event-count comparison"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "cell_id": "c7eb3a28a64b",
+      "cell_type": "markdown",
+      "source_sha256": "576b8d8c212f7a38cb63eda559ff0430de4edec8972a9e01a0b97950c8336a22",
+      "reason": "Redundant distribution formula checks; retain probability transforms and one event-count comparison"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb",
+      "cell_id": "d20de06c5597",
+      "cell_type": "code",
+      "source_sha256": "51dda6828e4bbafed76e3d7e2610f064fefc0ecb1a9f8754b7c830b4dd7d01e6",
+      "reason": "Redundant distribution formula checks; retain probability transforms and one event-count comparison"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15c_linear_programming_duality.ipynb",
+      "cell_id": "c48d9d61",
+      "cell_type": "markdown",
+      "source_sha256": "67157f8a051ffae717140ee3f836b02c26ff7c0e557f983db47868c5f7a7ee4f",
+      "reason": "Repeated random quadratic-identity checks; retain the compact change-of-origin example"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15c_linear_programming_duality.ipynb",
+      "cell_id": "5b10c25c",
+      "cell_type": "code",
+      "source_sha256": "cf963812cd81bd000829deccf4bfbc30fccf9c45bcb226f41c16fec1767201d1",
+      "reason": "Repeated random quadratic-identity checks; retain the compact change-of-origin example"
+    },
+    {
+      "notebook": "notebooks/hsf/implementations/15c_linear_programming_duality.ipynb",
+      "cell_id": "ea7b48aed82c",
+      "cell_type": "code",
+      "source_sha256": "9d4bc7855270c695c04090c29f25f1c6ad4ba8cde31d9d021a13d32eebd2a089",
+      "reason": "Repeated random quadratic-identity checks; retain the compact change-of-origin example"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "616f591861e7",
+      "cell_type": "markdown",
+      "source_sha256": "618339f9e017bc5cd4307e0075d2a87ce1e05b91d59dd9e66efcc0492bcabe12",
+      "reason": "Duplicate Paris coordinate conversion; retain the earlier pyproj worked example"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "fd1b9ec4513c",
+      "cell_type": "code",
+      "source_sha256": "99963a21edda4d90eaa92b653da913c0e4f47b9074724cd5525979d124836cb6",
+      "reason": "Duplicate Paris coordinate conversion; retain the earlier pyproj worked example"
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "cell_id": "700cd239396b",
+      "cell_type": "code",
+      "source_sha256": "0c70d982d8be37438f5163a112b0b7921fd97ee218259003d7bf0c8cda562949",
+      "reason": "Duplicate Paris coordinate conversion; retain the earlier pyproj worked example"
+    }
+  ],
+  "new_notebook_count": 61,
+  "precourse_notebook_count": 7,
+  "main_notebook_count": 54,
+  "simplified_result_checks": [
+    {
+      "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "16c53f2a",
+      "original_code_characters": 4793,
+      "retained_code_characters": 138
+    },
+    {
+      "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "cell_id": "7ef13894",
+      "original_code_characters": 3808,
+      "retained_code_characters": 0
+    },
+    {
+      "notebook": "08klm_climate_scenario_families.ipynb",
+      "cell_id": "77ef7c6d",
+      "original_code_characters": 3112,
+      "retained_code_characters": 0
+    },
+    {
+      "notebook": "08klm_climate_scenario_families.ipynb",
+      "cell_id": "cee210a2",
+      "original_code_characters": 2737,
+      "retained_code_characters": 400
+    },
+    {
+      "notebook": "08klm_climate_scenario_families.ipynb",
+      "cell_id": "510811c9",
+      "original_code_characters": 3944,
+      "retained_code_characters": 497
+    },
+    {
+      "notebook": "08n_iam_ngfs_transition_scenarios.ipynb",
+      "cell_id": "8e7e34ad",
+      "original_code_characters": 3098,
+      "retained_code_characters": 195
+    },
+    {
+      "notebook": "08o_cop_emissions_tracking.ipynb",
+      "cell_id": "7bfac197",
+      "original_code_characters": 3239,
+      "retained_code_characters": 105
+    },
+    {
+      "notebook": "08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+      "cell_id": "08p-a8c2cd36",
+      "original_code_characters": 2441,
+      "retained_code_characters": 111
+    },
+    {
+      "notebook": "08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+      "cell_id": "08q-0ee6c369",
+      "original_code_characters": 2899,
+      "retained_code_characters": 114
+    },
+    {
+      "notebook": "08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "08r-11-aa7eb478",
+      "original_code_characters": 2940,
+      "retained_code_characters": 75
+    },
+    {
+      "notebook": "08ru_eeio_multiregion_and_trade_carbon.ipynb",
+      "cell_id": "08u-07-2e6cc2e1",
+      "original_code_characters": 1927,
+      "retained_code_characters": 115
+    },
+    {
+      "notebook": "08st_eeio_carbon_tax_and_country_applications.ipynb",
+      "cell_id": "08s-11-8b8bd367",
+      "original_code_characters": 4046,
+      "retained_code_characters": 462
+    },
+    {
+      "notebook": "08st_eeio_carbon_tax_and_country_applications.ipynb",
+      "cell_id": "08t-11-f59db506",
+      "original_code_characters": 3288,
+      "retained_code_characters": 469
+    },
+    {
+      "notebook": "16a_chap2_esg_scoring.ipynb",
+      "cell_id": "80dc7408",
+      "original_code_characters": 3663,
+      "retained_code_characters": 251
+    },
+    {
+      "notebook": "16b_chap3_esg_investing.ipynb",
+      "cell_id": "1d9dbe43",
+      "original_code_characters": 1048,
+      "retained_code_characters": 70
+    },
+    {
+      "notebook": "16b_chap3_esg_investing.ipynb",
+      "cell_id": "8fdc11c5",
+      "original_code_characters": 1752,
+      "retained_code_characters": 233
+    },
+    {
+      "notebook": "16b_chap3_esg_investing.ipynb",
+      "cell_id": "a7c85433",
+      "original_code_characters": 2430,
+      "retained_code_characters": 265
+    },
+    {
+      "notebook": "16c_chap5_biodiversity_dynamics.ipynb",
+      "cell_id": "e041d62e",
+      "original_code_characters": 8113,
+      "retained_code_characters": 160
+    },
+    {
+      "notebook": "16d_chap5_risk_and_health_economics.ipynb",
+      "cell_id": "38a58082",
+      "original_code_characters": 3257,
+      "retained_code_characters": 237
+    },
+    {
+      "notebook": "16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "40471212",
+      "original_code_characters": 1555,
+      "retained_code_characters": 430
+    },
+    {
+      "notebook": "16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "fcd3742f",
+      "original_code_characters": 992,
+      "retained_code_characters": 267
+    },
+    {
+      "notebook": "16f_chap11_carbon_portfolio_optimization.ipynb",
+      "cell_id": "d8e6c55f",
+      "original_code_characters": 344,
+      "retained_code_characters": 270
+    }
+  ]
+}
