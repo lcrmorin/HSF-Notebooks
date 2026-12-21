@@ -55,7 +55,7 @@ a lesson's sequence; the current 72 lessons are not a consolidation backlog.
 
 | Work | State | Next concrete action | Dependency |
 |---|---|---|---|
-| Package integration | Validated | All 72 lessons pass against the integrated package; the [audit](reports/integration-2026-12-21/summary.md) retains kernel, source and output checks. | Rerun affected lessons when numerical code or inputs change. |
+| Package integration | Validated | All 72 lessons pass against the standard-statistics replacements; the [latest audit](reports/standard-statistics-2026-12-21/summary.md) retains kernel, source and output checks. | Rerun affected lessons when numerical code or inputs change. |
 | Reproducible setup | Documented | Use the pinned package setup in the README or the separate editable development instructions. | The pinned package commit and recorded notebook source hashes. |
 | Warning/assertion audit | Deferred | Review warning filters when changing the affected numerical lesson; keep independent assertions. | A concrete lesson change; no blanket warning suppression. |
 | Proprietary ESG inputs | Blocked by data | Record schemas, vintages and lawful access if a consumer sponsors reproduction. | Missing rating-provider, Trucost/MSCI and CDP inputs; disclosures remain in 03a/09bc/09fg. |

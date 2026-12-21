@@ -45,7 +45,7 @@ Poisson-binomial implementations, so each calculation stays separate.
 ## Setup
 
 The latest audit used QuantToolBox
-[`eb3b3ac`](https://github.com/lcrmorin/QuantToolBox/commit/eb3b3ace98ebebb5516059e1bc851794d62a655b),
+[`94424d5`](https://github.com/lcrmorin/QuantToolBox/commit/94424d57101dec2f026e2b99b062d8e1cebb1206),
 including additions not yet available in the published PyPI release. The saved
 audit records the exact package source hash and notebook cell sources. Use this
 pinned package for the saved lessons:
@@ -54,7 +54,7 @@ pinned package for the saved lessons:
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@eb3b3ace98ebebb5516059e1bc851794d62a655b"
+python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@94424d57101dec2f026e2b99b062d8e1cebb1206"
 python -m ipykernel install --sys-prefix --name hsf-notebooks
 jupyter lab
 ```
@@ -76,7 +76,16 @@ jupyter lab
 
 ## Execution audit
 
-The latest [integration audit](reports/integration-2026-12-21/summary.md) passes
+The latest [standard-statistics audit](reports/standard-statistics-2026-12-21/summary.md)
+passes **72/72 notebooks, 949 code cells and 435 PNG figures** against the new
+library adapters. Every kernel verified the same tested package source. No errors
+or notebook stderr were captured; cell sources and all 166 data files are unchanged.
+Dedicated teaching algorithms remain intact. The package passes 1,427 tests on both
+current and minimum supported dependencies.
+
+### Previous integration audit: 72 notebooks
+
+The previous [integration audit](reports/integration-2026-12-21/summary.md) passes
 **72/72 notebooks, 949 code cells and 435 PNG figures** against the updated package.
 Every kernel verified the same tested package source. No errors or notebook stderr
 were captured; notebook cell sources and all 166 data files were preserved.
