@@ -1,11 +1,11 @@
 # Reading the course
 
-The collection has **74 lessons in 81 notebooks**:
+The collection has **61 reading units in 68 notebooks**:
 
 | Part | Lessons | Notebook files | How to read it |
 |---|---:|---:|---|
 | Technical pre-course | 7 | 14 | An implementation notebook teaches each technique; its use case shows a library-based workflow. |
-| Main HSF course | 67 | 67 | One applied notebook per lesson, with the model's equations, inputs, calculations, plots and interpretation together. |
+| Main HSF course | 54 | 54 | Related topics share a notebook with Markdown part headings; equations, inputs, plots and interpretation stay together. |
 
 Start with the [technical pre-course](PRECOURSE.md) or go directly to the
 [main course](INDEX.md#main-hsf-course). Prerequisite links identify relevant
@@ -26,7 +26,12 @@ in Chapter 9. Portfolio feasibility, accounting identities, probability bounds a
 model-specific checks stay with the result they help interpret. Such checks do not
 need a separate implementation notebook.
 
-Each notebook runs from top to bottom in a fresh kernel. It contains its own
+All 74 previous topic units remain represented, now organized into 61 reading units.
+
+Each notebook runs from top to bottom in a fresh kernel. Grouped lessons reset the
+Python namespace at part boundaries and repeat their own small setup, so unrelated
+parameters cannot leak from one original topic into another. Run parts in order;
+inputs and conventions are stated again when they differ. It contains its own
 lesson-specific functions at the point where they are needed. No notebook imports
 or executes another notebook's cells. This preserves the timing of defaults and
 scenario variables while removing the companion loader.
@@ -39,16 +44,16 @@ technique demonstration in the pre-course; applications link to the explanation
 but do not depend on executing it.
 
 ```bash
-# All 81 notebooks, independently.
+# All 68 notebooks, independently.
 python scripts/execute_notebooks.py --kernel hsf-notebooks
 
 # One main-course lesson.
-python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '09a*'
+python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '09ae*'
 
 # The seven technical implementation notebooks.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --kind implementation
 
-# All 74 applied notebooks, including the seven pre-course use cases.
+# All 61 applied notebooks, including the seven pre-course use cases.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --kind use-case
 ```
 

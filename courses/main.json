@@ -1,0 +1,484 @@
+{
+  "title": "Main HSF course",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Introduction",
+      "lessons": [
+        {
+          "title": "Introduction",
+          "notebook": "notebooks/hsf/01_introduction.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "ESG ratings and scores",
+      "lessons": [
+        {
+          "title": "Ratings and rating transitions",
+          "notebook": "notebooks/hsf/02a_ratings_and_transitions.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Scoring methodology",
+          "notebook": "notebooks/hsf/02b_scoring_methodology.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "ESG investing",
+      "lessons": [
+        {
+          "title": "ESG risk premia, factor models, and ESG-tilted minimum variance",
+          "notebook": "notebooks/hsf/03a_esg_risk_and_factors.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Pastor-Stambaugh, Pedersen-Fitzgibbons-Pomorski, and tracking error",
+          "notebook": "notebooks/hsf/03b_pastor_pedersen_te.ipynb",
+          "parts": []
+        },
+        {
+          "title": "ESG investing performance measurement",
+          "notebook": "notebooks/hsf/03c_performance_measurement.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Markets, bonds and real assets",
+      "lessons": [
+        {
+          "title": "ESG markets and labelled bonds",
+          "notebook": "notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
+          "parts": []
+        },
+        {
+          "title": "The greenium",
+          "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Real assets & impact investing vehicles",
+          "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Biodiversity and natural capital",
+      "lessons": [
+        {
+          "title": "Impact investing market & instruments",
+          "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Biodiversity as an asset class I: extinction & diversity theory",
+          "notebook": "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Biodiversity as an asset class II: species-abundance & community-ecology models",
+          "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Biodiversity, land use & food systems",
+          "notebook": "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Biodiversity, pollution & environmental health",
+          "notebook": "notebooks/hsf/05e_biodiversity_pollution.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Biodiversity, bioeconomic models & natural capital valuation",
+          "notebook": "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "Engagement",
+      "lessons": [
+        {
+          "title": "Engagement",
+          "notebook": "notebooks/hsf/06_engagement.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Accounting",
+      "lessons": [
+        {
+          "title": "Accounting",
+          "notebook": "notebooks/hsf/07_accounting.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Climate science and economic models",
+      "lessons": [
+        {
+          "title": "Energy balance and climate sensitivity",
+          "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+          "parts": [
+            {
+              "anchor": "part-08a",
+              "source": "08a_physics_energy_balance.ipynb",
+              "title": "Planetary energy balance"
+            },
+            {
+              "anchor": "part-08b",
+              "source": "08b_physics_feedbacks_sensitivity.ipynb",
+              "title": "Feedbacks and climate sensitivity"
+            }
+          ]
+        },
+        {
+          "title": "Nonlinear climate dynamics",
+          "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+          "parts": [
+            {
+              "anchor": "part-08c",
+              "source": "08c_physics_ice_albedo.ipynb",
+              "title": "Ice-albedo feedback"
+            },
+            {
+              "anchor": "part-08d",
+              "source": "08d_physics_bifurcations_chaos.ipynb",
+              "title": "Bifurcations and chaos"
+            }
+          ]
+        },
+        {
+          "title": "Observed warming and emissions",
+          "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+          "parts": [
+            {
+              "anchor": "part-08e",
+              "source": "08e_anthropogenic_temperature_carbon_budget.ipynb",
+              "title": "Temperature records and global carbon accounting"
+            },
+            {
+              "anchor": "part-08f",
+              "source": "08f_anthropogenic_shares_intensity_multigas.ipynb",
+              "title": "Emission shares, intensity and multiple gases"
+            }
+          ]
+        },
+        {
+          "title": "Palaeoclimate Records and the Scientific Consensus",
+          "notebook": "notebooks/hsf/08g_palaeoclimate_consensus.ipynb",
+          "parts": []
+        },
+        {
+          "title": "DICE: calibration, dynamics and scenarios",
+          "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+          "parts": [
+            {
+              "anchor": "part-08h",
+              "source": "08h_dice_calibration_building_blocks.ipynb",
+              "title": "Calibration building blocks"
+            },
+            {
+              "anchor": "part-08i",
+              "source": "08i_dice_carbon_climate_module.ipynb",
+              "title": "Carbon-cycle and climate dynamics"
+            },
+            {
+              "anchor": "part-08j",
+              "source": "08j_dice_scenario_runs_and_scc.ipynb",
+              "title": "Scenarios and the social cost of carbon"
+            }
+          ]
+        },
+        {
+          "title": "Climate scenario families and databases",
+          "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+          "parts": [
+            {
+              "anchor": "part-08k",
+              "source": "08k_iam_rcp_pathways.ipynb",
+              "title": "RCP pathways"
+            },
+            {
+              "anchor": "part-08l",
+              "source": "08l_iam_scenario_databases.ipynb",
+              "title": "IAMC and AR6 scenario databases"
+            },
+            {
+              "anchor": "part-08m",
+              "source": "08m_iam_ssp_pathways.ipynb",
+              "title": "SSP pathways"
+            }
+          ]
+        },
+        {
+          "title": "(Economic Modeling) \u2014 NGFS Transition Scenarios",
+          "notebook": "notebooks/hsf/08n_iam_ngfs_transition_scenarios.ipynb",
+          "parts": []
+        },
+        {
+          "title": "(Economic Modeling) \u2014 COP Emissions Tracking",
+          "notebook": "notebooks/hsf/08o_cop_emissions_tracking.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Input-output fundamentals and carbon tiers",
+          "notebook": "notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Multi-region footprints and embodied-carbon trade",
+          "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Carbon-tax pass-through: mechanisms and country applications",
+          "notebook": "notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Carbon trajectories and budgets",
+      "lessons": [
+        {
+          "title": "Emissions forecasts and carbon budgets",
+          "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+          "parts": [
+            {
+              "anchor": "part-09e",
+              "source": "09e_emission_trend_forecasting.ipynb",
+              "title": "Emissions trend forecasting"
+            },
+            {
+              "anchor": "part-09a",
+              "source": "09a_carbon_budget_accounting.ipynb",
+              "title": "Cumulative carbon budgets"
+            }
+          ]
+        },
+        {
+          "title": "GHG accounting and portfolio intensity",
+          "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Global Warming Potential and radiative forcing",
+          "notebook": "notebooks/hsf/09d_gwp_radiative_forcing.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Transition pathways and net-zero commitment tracking",
+          "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Carbon pricing",
+      "lessons": [
+        {
+          "title": "Project appraisal and transition investment",
+          "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Externalities and environmental policy",
+          "notebook": "notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb",
+          "parts": []
+        },
+        {
+          "title": "The real-world carbon-pricing landscape",
+          "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Stranded fossil-fuel assets",
+          "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Portfolio construction and net zero",
+      "lessons": [
+        {
+          "title": "Tracking-error objectives and portfolio scenarios",
+          "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Decarbonization: portfolio mechanisms and frontier results",
+          "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Net-zero pathways, portfolios and risk",
+          "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+          "parts": [
+            {
+              "anchor": "part-11fg",
+              "source": "11fg_net_zero_pathways_and_carbon_budgets.ipynb",
+              "title": "Pathways and cumulative budgets"
+            },
+            {
+              "anchor": "part-11hi",
+              "source": "11hi_net_zero_optimization_and_results.ipynb",
+              "title": "Portfolio optimization and results"
+            },
+            {
+              "anchor": "part-11l",
+              "source": "11l_net_zero_barahhou_te_decomposition.ipynb",
+              "title": "Tracking-error decomposition"
+            }
+          ]
+        },
+        {
+          "title": "Thematic instruments and core-satellite allocation",
+          "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "Physical climate risk",
+      "lessons": [
+        {
+          "title": "Crop and Climate Indices",
+          "notebook": "notebooks/hsf/12a_crop_climate_indices.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Geography and climate-model resolution",
+          "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+          "parts": [
+            {
+              "anchor": "part-12b",
+              "source": "12b_geodesy_wind_and_map_projections.ipynb",
+              "title": "Coordinates, wind and map projections"
+            },
+            {
+              "anchor": "part-12cd",
+              "source": "12cd_climate_model_grid_resolution.ipynb",
+              "title": "Climate-model grids and resolution"
+            }
+          ]
+        },
+        {
+          "title": "Vulnerability, exposure and physical losses",
+          "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+          "parts": [
+            {
+              "anchor": "part-12ef",
+              "source": "12ef_country_vulnerability_and_hazard_indicators.ipynb",
+              "title": "Country vulnerability and hazard indicators"
+            },
+            {
+              "anchor": "part-12gh",
+              "source": "12gh_physical_risk_losses_and_exposures.ipynb",
+              "title": "Losses and exposed assets"
+            }
+          ]
+        },
+        {
+          "title": "Physical-risk models: hazard intensity and damage",
+          "notebook": "notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Credit risk",
+      "lessons": [
+        {
+          "title": "Structural and jump credit risk",
+          "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+          "parts": [
+            {
+              "anchor": "part-13abc",
+              "source": "13abc_structural_credit_and_climate_shocks.ipynb",
+              "title": "Structural credit models and climate shocks"
+            },
+            {
+              "anchor": "part-13d",
+              "source": "13d_jump_diffusion_and_hazard_curves.ipynb",
+              "title": "Jump diffusion and hazard curves"
+            }
+          ]
+        },
+        {
+          "title": "Rating transitions and climate stress",
+          "notebook": "notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Conditional default and portfolio default-rate distributions",
+          "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+          "parts": []
+        },
+        {
+          "title": "LGD models and climate-correlation calibration",
+          "notebook": "notebooks/hsf/13hi_lgd_models_and_calibration.ipynb",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Applied exercises",
+      "lessons": [
+        {
+          "title": "Chapter 2 Exercise: ESG Scoring",
+          "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+          "parts": []
+        },
+        {
+          "title": "(Exercise Solution) \u2014 Chapter 3 Exercise: CAPM and ESG-Tilted Portfolio Theory",
+          "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Chapter 5 Exercise: Species-Richness Birth-Death Dynamics",
+          "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Chapter 5 Exercises: Food Security, Aggregate Risk, and Health Economics",
+          "notebook": "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
+          "parts": []
+        },
+        {
+          "title": "Chapter 10 Exercise: Cobb-Douglas Consumer Welfare",
+          "notebook": "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
+          "parts": []
+        },
+        {
+          "title": "(Exercise Solution) \u2014 Chapter 11 Capstone: Carbon-Constrained Bond Portfolio Optimization",
+          "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+          "parts": []
+        }
+      ]
+    }
+  ]
+}

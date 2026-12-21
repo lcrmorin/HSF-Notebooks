@@ -1,0 +1,17 @@
+{
+  "baseline": "100428e4a842f294a47cb0e1c6d99450990770b6",
+  "notebook_files": 68,
+  "precourse_notebooks": 14,
+  "main_notebooks": 54,
+  "groups": 10,
+  "original_main_topic_units": 67,
+  "precourse_topics": 7,
+  "merged_code_cells_preserved": 254,
+  "unmerged_main_code_cells_preserved": 722,
+  "removed_duplicate_plot_cells": 2,
+  "original_main_anchors_preserved_or_mapped": 250,
+  "data_files_unchanged": 166,
+  "recovery_moves_verified": 23,
+  "local_links_checked": 967,
+  "implicit_heading_links_to_review": []
+}

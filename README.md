@@ -11,13 +11,13 @@ redistribution is permitted; each lesson identifies its data sources and omissio
 
 ## Navigation
 
-The collection contains **74 lessons in 81 notebooks**: seven technical pre-course
-topics have separate implementation and use-case notebooks; each of the 67 main
-HSF lessons has one applied notebook. Start with the [technical pre-course](PRECOURSE.md)
-or the [main-course catalogue](INDEX.md#main-hsf-course). Original applied filenames,
-exercise numbers and part links are retained. The [reading guide](LESSONS.md)
-explains the structure, and the [migration catalogue](COURSE_MIGRATION.md) locates
-material from the retired companions.
+The collection contains **68 notebook files**: seven technical pre-course topics
+have 14 implementation and use-case notebooks; the main course has 54 notebooks.
+Related HSF topics share a notebook with Markdown part titles and a contents list.
+All 74 previous topic units remain represented, grouped into 61 reading units.
+Start with the [pre-course](PRECOURSE.md) or [main-course catalogue](INDEX.md#main-hsf-course).
+The [reading guide](LESSONS.md) explains the structure; the
+[migration catalogue](COURSE_MIGRATION.md) maps original files to current parts.
 
 ## Structure
 
@@ -81,12 +81,17 @@ jupyter lab
 
 ## Execution audit
 
-The [consolidation audit](reports/course-consolidation-2026-12-21/summary.md) passes
-**81/81 notebooks**, with **1,104 code cells and 460 PNG figures**.
-All **19 runner/navigation/structure tests** pass. There are no notebook errors or
-stderr outputs. All 166 data files, original applied code and explicit section
-anchors are preserved. No notebook depends on executing another notebook.
-Earlier reports below retain their original counts and tested source versions.
+The [course-flow audit](reports/course-flow-2026-12-21/summary.md) passes **68/68
+notebooks**, with **1125 executed code cells and 456 PNG figures**. All
+**21 runner/navigation/structure tests** pass, with no notebook errors or stderr.
+The audit verifies preserved main-course calculations, mapped anchors and all
+166 unchanged data files.
+
+### Previous consolidation audit: 81 notebooks
+
+The [consolidation audit](reports/course-consolidation-2026-12-21/summary.md) passed
+81 notebooks, 1,104 code cells, 460 figures and 19 runner/navigation/structure tests.
+Earlier reports retain their original counts and tested source versions.
 
 ### Previous technical pre-course audit: 148 notebooks
 

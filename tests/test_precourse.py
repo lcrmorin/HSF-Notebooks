@@ -81,3 +81,41 @@ def test_no_notebook_loads_another_notebooks_code():
                 assert "load_implementation" not in cell.source, path
                 assert "_lesson_support" not in cell.source, path
                 assert "%run" not in cell.source, path
+
+
+def test_main_course_route_covers_each_application_once():
+    route = json.loads((ROOT / "courses/main.json").read_text())
+    technical = {ROOT / m["use_case"] for m in COURSE["modules"]}
+    expected = set((ROOT / "notebooks/hsf").glob("*.ipynb")) - technical
+    lessons = [lesson for chapter in route["chapters"] for lesson in chapter["lessons"]]
+    paths = [ROOT / lesson["notebook"] for lesson in lessons]
+    assert len(paths) == len(set(paths))
+    assert set(paths) == expected
+    catalogue = (ROOT / "INDEX.md").read_text()
+    for lesson in lessons:
+        assert lesson["notebook"] in catalogue
+        notebook = nbformat.read(ROOT / lesson["notebook"], as_version=4)
+        assert notebook.metadata.get("hsf_parts", []) == lesson["parts"]
+        anchors = re.findall(r'<a id="([^"]+)"', "\n".join(
+            cell.source for cell in notebook.cells if cell.cell_type == "markdown"
+        ))
+        assert len(anchors) == len(set(anchors)), lesson["notebook"]
+        for part in lesson["parts"]:
+            assert part["anchor"] in anchors
+            assert f'{lesson["notebook"]}#{part["anchor"]}' in catalogue
+
+
+def test_grouped_parts_begin_with_an_independent_setup():
+    route = json.loads((ROOT / "courses/main.json").read_text())
+    for chapter in route["chapters"]:
+        for lesson in chapter["lessons"]:
+            if not lesson["parts"]:
+                continue
+            notebook = nbformat.read(ROOT / lesson["notebook"], as_version=4)
+            for part in lesson["parts"]:
+                heading = next(i for i, cell in enumerate(notebook.cells)
+                               if f'id="{part["anchor"]}"' in cell.source)
+                reset = notebook.cells[heading + 1]
+                assert reset.cell_type == "code"
+                assert reset.metadata.get("hsf_part_reset") == part["anchor"][5:]
+                assert 'run_line_magic("reset", "-f")' in reset.source

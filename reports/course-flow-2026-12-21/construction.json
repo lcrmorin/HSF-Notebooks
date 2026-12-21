@@ -1,0 +1,1633 @@
+{
+  "baseline": "100428e4a842f294a47cb0e1c6d99450990770b6",
+  "groups": [
+    {
+      "notebook": "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+      "title": "Energy balance and climate sensitivity",
+      "parts": [
+        {
+          "original": "notebooks/hsf/08a_physics_energy_balance.ipynb",
+          "anchor": "part-08a",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "bc1e7f26",
+              "source_sha256": "c74fc1fcd44bb3f4944c2e495af429eef726783585e4e1f344c2d51dfaa378ac"
+            },
+            {
+              "original_cell": 5,
+              "id": "bc838345",
+              "source_sha256": "d87f01d02cbfcf13ad4ab14da09c1aff1772cdc9b9de596a80c48883478514d9"
+            },
+            {
+              "original_cell": 7,
+              "id": "1e75de37",
+              "source_sha256": "9192bffd2e797df1f8fce33c9062644c042b5e3cb42f3c086ea0f894f32d61d7"
+            },
+            {
+              "original_cell": 8,
+              "id": "fb647ba4",
+              "source_sha256": "537e656e3a6bec9387080c1a5b2c61c3c634349e4e1e40f4eb3f0d2f8eec3e1b"
+            },
+            {
+              "original_cell": 10,
+              "id": "b3b7a7e5",
+              "source_sha256": "7312c97cf9ed6bca39814e5e12c16b275f3c3e4dcf4a9d8b5a8de6722d1ce9dc"
+            },
+            {
+              "original_cell": 12,
+              "id": "c4e433ff",
+              "source_sha256": "11e15bb6176fa70a2481cc3ef0451ba6664e1f825c58e64bc13c6c61599a9abb"
+            },
+            {
+              "original_cell": 13,
+              "id": "247c34fe",
+              "source_sha256": "4c5f46cfcfc6992f5902f530b6ad42ae6f0f671543296c5cfe5bfcb3e91c7171"
+            },
+            {
+              "original_cell": 14,
+              "id": "44203f79",
+              "source_sha256": "96fcb37e2bee720279e2e632164555dacbd511b47071c1ec5366c355a2fb24c4"
+            },
+            {
+              "original_cell": 16,
+              "id": "020af882",
+              "source_sha256": "768a0f588a242ed4376d1b8295d99da9c68c2d5253e7d48f10a0f566544368cb"
+            },
+            {
+              "original_cell": 17,
+              "id": "9a3b4060",
+              "source_sha256": "a7122d745c2e45f3b019657f3ae9e7f29de1994ddd261808d362e9885bc20b6f"
+            },
+            {
+              "original_cell": 18,
+              "id": "dc9bee43",
+              "source_sha256": "7eb55f6c605a9597399564dfe75d9afe33d18e1123afa5ddfe411b2bd6dceee7"
+            },
+            {
+              "original_cell": 19,
+              "id": "e54939ea",
+              "source_sha256": "f44b25aa3987e401ac83465c4d4b374f901a3416246e01c83bf32728dde96a2d"
+            },
+            {
+              "original_cell": 23,
+              "id": "4323956d7e12",
+              "source_sha256": "b948e4372680b43426aff508136606a006f77aa59693d60375efeca1bcdd2414"
+            },
+            {
+              "original_cell": 25,
+              "id": "c23f09f64a3c",
+              "source_sha256": "74fe4cc91daba7dbae8c75bd3e28d3b8a130aeb2ec41ddb99e76e6de0b424651"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08b_physics_feedbacks_sensitivity.ipynb",
+          "anchor": "part-08b",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "50701ff4",
+              "source_sha256": "7f159e035e19f75cd51a907b5138d39daa07c8ec8b154e6cc3476ca6447740aa"
+            },
+            {
+              "original_cell": 5,
+              "id": "6fe0b709",
+              "source_sha256": "f5834709868e872430fab0968fbef2c3419c43af4077c7e4d372e7b105ca2794"
+            },
+            {
+              "original_cell": 6,
+              "id": "477725b2",
+              "source_sha256": "64f4287f3ae1fce543d86c7c9b2d8ade95cac81835a82ad3899db68bbefd0a08"
+            },
+            {
+              "original_cell": 7,
+              "id": "086be939",
+              "source_sha256": "e7fedea345e82bd3207acd1d66293f4c9d526db34c94ff4be8f85558b6f1bfd8"
+            },
+            {
+              "original_cell": 9,
+              "id": "5d743269",
+              "source_sha256": "6b81a4c7a109776342ac1ee0bc09e57936dab556e892fcde9a28a394bda583c9"
+            },
+            {
+              "original_cell": 10,
+              "id": "5dcf8ea1",
+              "source_sha256": "0aa816acb53469288cfd533250c2c4dbd2988023e20ae8513af1a018bc1ad8f3"
+            },
+            {
+              "original_cell": 11,
+              "id": "05c6e5ad",
+              "source_sha256": "6f63c87ab1dac84483f1c02bb37f1411792cb2c45d2f8bb868de24d9d26765e1"
+            },
+            {
+              "original_cell": 12,
+              "id": "2498045e",
+              "source_sha256": "659f03864fbce80f1a541a5dc2b5c3904b2320c5cf387018414b9d7d2a2ca4f8"
+            },
+            {
+              "original_cell": 13,
+              "id": "d40647c8",
+              "source_sha256": "b1af8408b2890b0a99ee31066f75c097f334599f5982a7a4554c7eaca3956eb5"
+            },
+            {
+              "original_cell": 15,
+              "id": "3700ae1c",
+              "source_sha256": "6aa42ac0575cf70868d1cb738eff5d0847c8ad798229fcd9cf3066d684e6d985"
+            },
+            {
+              "original_cell": 17,
+              "id": "c85a4c41",
+              "source_sha256": "3ce4698a96503f123341ac0bd40137efe49ad267dbb87f5392cd6a51533643d3"
+            },
+            {
+              "original_cell": 19,
+              "id": "6d2f7df2",
+              "source_sha256": "c8465a25f8edad17f9ed8c5f0ae8629822a9d5ced6bc767da37be7ad414b94bf"
+            },
+            {
+              "original_cell": 20,
+              "id": "dbbe6de9",
+              "source_sha256": "34aa4f3eb4469eee01346cd631d339b0924c61fc550d4f7633af979fe2041e94"
+            },
+            {
+              "original_cell": 21,
+              "id": "ed490c19",
+              "source_sha256": "8475bdae32fb76e6b747fe172a32f7bdd81188ef4b55713a8466d588494ba050"
+            },
+            {
+              "original_cell": 22,
+              "id": "3d0def95",
+              "source_sha256": "e0100f85eed1590f14778a569eb6ee527fe19b3a95292b9e95bb832dc0e43417"
+            },
+            {
+              "original_cell": 24,
+              "id": "c3a13504",
+              "source_sha256": "c377d513a87a5c76cf5e44d1d2e9c25c5b664e9a8e1d168c640d16afb0e9ce74"
+            },
+            {
+              "original_cell": 26,
+              "id": "1dbb9037",
+              "source_sha256": "8c461db34fb324876c5b27f4a5902769b9b1b8561981d0d6933e508e93958a46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+      "title": "Nonlinear climate dynamics",
+      "parts": [
+        {
+          "original": "notebooks/hsf/08c_physics_ice_albedo.ipynb",
+          "anchor": "part-08c",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "5a54763a",
+              "source_sha256": "b935b99e7d70145de7f10cad2616dd2f93b95114f0f27120ed02b6c47774ca65"
+            },
+            {
+              "original_cell": 5,
+              "id": "5b8cabba",
+              "source_sha256": "7ad269cb7857b59f69bfb8be67cb6727e44749d295854e7cb051fa387b18e536"
+            },
+            {
+              "original_cell": 7,
+              "id": "0571c0df",
+              "source_sha256": "f16caa890b1ce3a344e22d9bb3d6f73a16e17454250c18e86400d2c046a42eb5"
+            },
+            {
+              "original_cell": 8,
+              "id": "afca9526",
+              "source_sha256": "ff800ad651e2d4348d380be2ef6291b218331642120ed521ce827b2463f0a0f5"
+            },
+            {
+              "original_cell": 10,
+              "id": "489d44a9",
+              "source_sha256": "d50a3bf27a94ebc27ba62b75ea27ec1fe34664cc28a7e115ab1fb8799179984f"
+            },
+            {
+              "original_cell": 12,
+              "id": "028e65df",
+              "source_sha256": "7e82b4b8a392d487474d064bf96932662e9ad1b863b691d24ebf3677f26357d2"
+            },
+            {
+              "original_cell": 14,
+              "id": "97c5db5e",
+              "source_sha256": "a955522c3e0de642504e5bf1fd3f06d1a1f18a8464675a744d8788e2db009eab"
+            },
+            {
+              "original_cell": 16,
+              "id": "515be94f",
+              "source_sha256": "05ba52631dc55efa695a1dec9f01c73fe83195407b6b0a906c3c49b0f1f930b8"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08d_physics_bifurcations_chaos.ipynb",
+          "anchor": "part-08d",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "9c18309a",
+              "source_sha256": "83dd3460854e377d57624f813e9cdff02a3cb240f8f0da7f79579a71d4583675"
+            },
+            {
+              "original_cell": 5,
+              "id": "28e340b0",
+              "source_sha256": "e4c832378a3fbebcd368e0108cd131dc32045e7235b05141bf32d89d33df00c2"
+            },
+            {
+              "original_cell": 7,
+              "id": "f7485c2d",
+              "source_sha256": "f70527a2b326798906340e0d214587324b8f0deb83e1e6de04746e16fc4883d1"
+            },
+            {
+              "original_cell": 9,
+              "id": "b2f116f8",
+              "source_sha256": "2e4b199267a0894ddbdcc7d2b3624efd61454b53bc9b5e4fd1e92e47a0d80ce6"
+            },
+            {
+              "original_cell": 11,
+              "id": "063484e7",
+              "source_sha256": "d7217b3c0858ac2be694be78379244a0540db160c1bfd42f52384561b80fc09c"
+            },
+            {
+              "original_cell": 13,
+              "id": "a778c4f1",
+              "source_sha256": "a80113cf3f18dbdb06baa1f32627f7a3e3cc2c2d63cdda88a19e2043de681451"
+            },
+            {
+              "original_cell": 15,
+              "id": "fe76501f",
+              "source_sha256": "d950a4b626fa8719f758fc88ae9cbae54d2007d2ee5f92440c981b21e0fb3bd2"
+            },
+            {
+              "original_cell": 19,
+              "id": "9279436aef4b",
+              "source_sha256": "e50df7b5bc4acee27f95b174c5957dfa6d5f66547faeed7ba0c8a20f52ffe696"
+            },
+            {
+              "original_cell": 21,
+              "id": "f0470255e950",
+              "source_sha256": "07c908f247a07d3db9d44293c3e58cd3b67875c86b44870b42c58d745ab49097"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/08ef_observed_warming_and_emissions.ipynb",
+      "title": "Observed warming and emissions",
+      "parts": [
+        {
+          "original": "notebooks/hsf/08e_anthropogenic_temperature_carbon_budget.ipynb",
+          "anchor": "part-08e",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "d0b0bbb9",
+              "source_sha256": "9b4267561b2826b94c6e5d52be90799189096a7423ac5dcc954778465ec2e6cb"
+            },
+            {
+              "original_cell": 6,
+              "id": "e6d2d67a",
+              "source_sha256": "a797e5ae64fcf970980a6d6c2a62312bf7fdc2de877479bd8cee926e3281396c"
+            },
+            {
+              "original_cell": 8,
+              "id": "afe306b3",
+              "source_sha256": "699d8877bcefd49001b736d43aca0a16313b7dd74d660770d95c961fbed11101"
+            },
+            {
+              "original_cell": 10,
+              "id": "9c0073bb",
+              "source_sha256": "811edc8856d150d8aed2e08e8f6228f2823b675b84253998a4650ef3bd64d56a"
+            },
+            {
+              "original_cell": 12,
+              "id": "5d23d431",
+              "source_sha256": "8f32135de075376717e893a15064abe4d083db62382b1547d3be1a59500bcee7"
+            },
+            {
+              "original_cell": 14,
+              "id": "a17be652",
+              "source_sha256": "053f035ceac19a3b71e70585778a1faca73073f2378eab4c81ff558d1aa7fb83"
+            },
+            {
+              "original_cell": 16,
+              "id": "f42a32c2",
+              "source_sha256": "c107e0c954dc2d40b85e3adca3cc02cc763fe09d67f8a6640f0fc517eb970209"
+            },
+            {
+              "original_cell": 17,
+              "id": "c96a78d2",
+              "source_sha256": "74494d210fb977b291b459282f9aff5156343bc56dacfeada77d61c5d68ec085"
+            },
+            {
+              "original_cell": 19,
+              "id": "3a013ee5",
+              "source_sha256": "e1fefc84528fa3352f46c217dced557f4dff20dd19c75f4f6e13b8a27115c09f"
+            },
+            {
+              "original_cell": 21,
+              "id": "d8281c39",
+              "source_sha256": "e510e2b8a105b2db493264402ee3ec39b145531d00fbf7e34c817010dc2956a2"
+            },
+            {
+              "original_cell": 23,
+              "id": "e62d1da6",
+              "source_sha256": "a1c55d915a3ed68edd48d7ce3b780f053eb183f93753e02d07ea6096118b5084"
+            },
+            {
+              "original_cell": 25,
+              "id": "c0857f63",
+              "source_sha256": "33b0a9a46617632d886d4498c27d1f62488146609eb72bf448afe59071dd7410"
+            },
+            {
+              "original_cell": 27,
+              "id": "5cd9aced",
+              "source_sha256": "05b69c173c4063a1f82a4e7761cc32b85c543192fd7dae0f8f89d897f7994c2e"
+            },
+            {
+              "original_cell": 29,
+              "id": "9e8679dc",
+              "source_sha256": "661aa1f19b20cfb3b4434b529c418a789e3893568cf0930a939916fb64591fcc"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08f_anthropogenic_shares_intensity_multigas.ipynb",
+          "anchor": "part-08f",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "d00a87af",
+              "source_sha256": "9b089cdbb7f8a6fd71343e5b3523d20dddc911c90db36be3b9365b63edda7b97"
+            },
+            {
+              "original_cell": 5,
+              "id": "6ab6ceed",
+              "source_sha256": "e42b01723ae35832d414cc22d0e552d6f31a50cc3019ab4b220e9c0687117cb9"
+            },
+            {
+              "original_cell": 7,
+              "id": "a74b070c",
+              "source_sha256": "0357ee9852d81f0bc7df3bb1c3be56f72ea92ee1b53ad549e1f470a5abdd0f26"
+            },
+            {
+              "original_cell": 9,
+              "id": "fc638979",
+              "source_sha256": "f767887388a58c0786b00cd80ee8114282ed5dfa44c677416d773905f6b24c29"
+            },
+            {
+              "original_cell": 11,
+              "id": "1d6aa47f",
+              "source_sha256": "aea5d68db7aaaa347e0dbb1fe3d4a09c9e63dff0846649e26ec811c94f8664fd"
+            },
+            {
+              "original_cell": 13,
+              "id": "0e61d6ab",
+              "source_sha256": "3c575472a1251ad0813d102c3ff4944d55d1a0aaff6eb03e8003021889a29116"
+            },
+            {
+              "original_cell": 14,
+              "id": "8d9d5f77",
+              "source_sha256": "c19e340661fa9ee8767636c22580c65d10e5a03926ce66f47322bb7fac4ad51c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "title": "DICE: calibration, dynamics and scenarios",
+      "parts": [
+        {
+          "original": "notebooks/hsf/08h_dice_calibration_building_blocks.ipynb",
+          "anchor": "part-08h",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "db48eaa7",
+              "source_sha256": "c8fd15d272f65055d599d24518431aa117790c85a2fa0787678d7d59111603ee"
+            },
+            {
+              "original_cell": 5,
+              "id": "c54e73c6",
+              "source_sha256": "08e30db68817599c8fc9133bc1587156626faf56da97c7d92fef60de39c59165"
+            },
+            {
+              "original_cell": 7,
+              "id": "46c20fdb",
+              "source_sha256": "c347e4e9a54452bf94be77287560e2d5ab4a0e37f7017cba09b6f122f5144cba"
+            },
+            {
+              "original_cell": 9,
+              "id": "fc378417",
+              "source_sha256": "165ccab5a7186f582e78b3efa3bb21c40ae15495eaa9306bab2e1cf4a9f1adf7"
+            },
+            {
+              "original_cell": 11,
+              "id": "75f6be63",
+              "source_sha256": "c297a0740babca086eafea3279c15b28aa88d481bc0667254e3774424d4afcf0"
+            },
+            {
+              "original_cell": 13,
+              "id": "635c5861",
+              "source_sha256": "3e48d96c0848a4514027180acfdc550d0aaa5fac706f15d4088fbe0d275382d1"
+            },
+            {
+              "original_cell": 15,
+              "id": "800480b6",
+              "source_sha256": "87f313e7052947a1fe8dee591ce2152ce134357db90865b3c69b60bd66733acb"
+            },
+            {
+              "original_cell": 17,
+              "id": "e6911d71",
+              "source_sha256": "3ad0876524754d4299d28a69cc908f35fc2028d8a33794dd5f7f767c6bc42e66"
+            },
+            {
+              "original_cell": 19,
+              "id": "939d7f61",
+              "source_sha256": "15314ce1fa97adc031f09228b447d6cdb65ff0d05b664a74530a95d60148d92e"
+            },
+            {
+              "original_cell": 21,
+              "id": "b78b3748",
+              "source_sha256": "1000969460b52b084fac962698c773ac38a740fcd1f3486ceff39892510cadce"
+            },
+            {
+              "original_cell": 23,
+              "id": "8585b4e5",
+              "source_sha256": "d55413adad2d0c50ec791ad1f7fcf59f159f581357b1a2236f62870230fbd84a"
+            },
+            {
+              "original_cell": 25,
+              "id": "88d68475",
+              "source_sha256": "7430588a74e16ad97e7ec59e61d73f5984990ec00de41dd10dc2fa7d25043b50"
+            },
+            {
+              "original_cell": 27,
+              "id": "16c53f2a",
+              "source_sha256": "965c8bb70f2d982327847e5632a229239a52558d21ea7b9fce386a26dff83a3a"
+            },
+            {
+              "original_cell": 31,
+              "id": "ff0c258c39ee",
+              "source_sha256": "ca4cc1ddc33902fe539c7da5d6ed368942e2c786772b3ad7e770ce7b779b59f9"
+            },
+            {
+              "original_cell": 33,
+              "id": "c2e265223353",
+              "source_sha256": "93eb85745263114f9edaeeef685e6d42bdca2662e905bdb9bcd2c96708b4ebe2"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08i_dice_carbon_climate_module.ipynb",
+          "anchor": "part-08i",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "f5b6b3c5",
+              "source_sha256": "0bfd70cabedfce77aef0c28baaea675ab69039ef02d91336606353d013009e92"
+            },
+            {
+              "original_cell": 5,
+              "id": "981cb2e0",
+              "source_sha256": "5d42a448b2cd9e4641b2137611c578dc0ca06784e6ebefc45baa3bdc6ee9db5e"
+            },
+            {
+              "original_cell": 7,
+              "id": "015fe898",
+              "source_sha256": "422217b6383f40f46c6a3375180208af7a90409dd85f548b08527ddea6a66609"
+            },
+            {
+              "original_cell": 10,
+              "id": "0703301a",
+              "source_sha256": "03050d514420a032ae0fc40b50088ccc6d63ac3d375fd4b62b944086552a52bf"
+            },
+            {
+              "original_cell": 12,
+              "id": "57993769",
+              "source_sha256": "55efa94b77a86d40ba2d26fadd32120e8284be3762c3454169d0586c845da051"
+            },
+            {
+              "original_cell": 14,
+              "id": "eac6e141",
+              "source_sha256": "2cdc6f4c939cb38db622bd9b804964606e3ad016dfd5e0f068c1928216fd7f85"
+            },
+            {
+              "original_cell": 16,
+              "id": "f3c9bcaa",
+              "source_sha256": "20f7fe6bfc9c2f450753ca0c4a3368137e48fcbbf89cb0eece9d7cf4a8b0a69a"
+            },
+            {
+              "original_cell": 18,
+              "id": "25226c58",
+              "source_sha256": "e28c60ae41a4b60d4b1d506fc95ebb8a61f766ef00a5b4c754e22b8250d3c722"
+            },
+            {
+              "original_cell": 20,
+              "id": "75f310a9",
+              "source_sha256": "133f332b19bdba975df99f0c9138c4aaf10cd6260fe666c83335e6228ca26c87"
+            },
+            {
+              "original_cell": 22,
+              "id": "08aac524",
+              "source_sha256": "d33277c30c1916860c1044aaa7464635bf3a5e2e2deed06589f450890c32941d"
+            },
+            {
+              "original_cell": 28,
+              "id": "5ec85486d0ff",
+              "source_sha256": "38f9b64ab6a244e65d962265c92b87eb346e3f149ef8cd94ba5fcabf102c8a9b"
+            },
+            {
+              "original_cell": 30,
+              "id": "b254687f1314",
+              "source_sha256": "c4a295c6ac66547482d39afdaf837604c63ddf68df3b7442a50dd21d5f8f6e4d"
+            },
+            {
+              "original_cell": 32,
+              "id": "6a375184fb5a",
+              "source_sha256": "e1f4bdc2457ce6e25e6fc77e5168a44e1e8ac41577169c3cb7ce4f5ed9571f8e"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08j_dice_scenario_runs_and_scc.ipynb",
+          "anchor": "part-08j",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "1a792f90",
+              "source_sha256": "512528d95aca9a26bab465b5f9daf2723d5fa8df39f554edc18ba675b6ea03dc"
+            },
+            {
+              "original_cell": 5,
+              "id": "fd1345fa",
+              "source_sha256": "a464bd994616c99f4487d353f4157d709216763f4f11baac2f0c9e844e2415c7"
+            },
+            {
+              "original_cell": 7,
+              "id": "d59d9ee7",
+              "source_sha256": "eff93d31b1711e7ee76f87f7ed55c95fa4218b32593b3f16e67ad8588dea79b1"
+            },
+            {
+              "original_cell": 9,
+              "id": "7133afa2",
+              "source_sha256": "f101a0a47459d733b8c3989ff4f20e0d085071a66759c1a526e849f6f43f88b1"
+            },
+            {
+              "original_cell": 11,
+              "id": "c54b53b9",
+              "source_sha256": "5e7f4f084797f7ba95dde39e37c6dd47ffc7ecef17b24de996102ed89570fa4b"
+            },
+            {
+              "original_cell": 13,
+              "id": "f8a844ee",
+              "source_sha256": "fe72d7fc2ddcadc82a47907f273d63e5471ddb709a731735af27f38247a9a3db"
+            },
+            {
+              "original_cell": 15,
+              "id": "7ef13894",
+              "source_sha256": "384d8e8fdc05e949bec1543b6efb108ab7fd62959e500dde58caafc3a77b0f28"
+            },
+            {
+              "original_cell": 19,
+              "id": "a2ceff57c112",
+              "source_sha256": "0e8b7bba61ed37ddbbbeae2f1d87b51efe78d91f6a85cd7a222b004adb822565"
+            },
+            {
+              "original_cell": 21,
+              "id": "9e819b47d907",
+              "source_sha256": "dfe093511393f926e4d62a94d1eba9c915c881eeea3a82e39abfa59148d2f5f4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/08klm_climate_scenario_families.ipynb",
+      "title": "Climate scenario families and databases",
+      "parts": [
+        {
+          "original": "notebooks/hsf/08k_iam_rcp_pathways.ipynb",
+          "anchor": "part-08k",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "dda98bc4",
+              "source_sha256": "86e3705193dfd6c94817404247c7f49464d661df6061b75d5e4e902488e04e2c"
+            },
+            {
+              "original_cell": 5,
+              "id": "5ac57642",
+              "source_sha256": "ed5c997c4cac744a6ebfebc53db3a799b6c04cbcb8927401bc484aec98c1b71f"
+            },
+            {
+              "original_cell": 7,
+              "id": "dd167078",
+              "source_sha256": "ffbcf784b8d7aac25b60ec4906963bd6da6db220b7055d621307fa834ccd8327"
+            },
+            {
+              "original_cell": 9,
+              "id": "98491b0f",
+              "source_sha256": "6638ff342acf71466ab03f69234db25ab77bbae33a1149f7bb10bd84cf4a9609"
+            },
+            {
+              "original_cell": 11,
+              "id": "22c58002",
+              "source_sha256": "3a8a6e889e9fcbcd2a310db13f35d3abf3421c63052710eecc8466d36f940a06"
+            },
+            {
+              "original_cell": 13,
+              "id": "4310dc50",
+              "source_sha256": "d9e51a344525a1d73a3eb1a3da77d9a5f7b9a13930cdd2574787f229beb01ce0"
+            },
+            {
+              "original_cell": 15,
+              "id": "77ef7c6d",
+              "source_sha256": "ed694bb9b492c106746511ddb463c165c890cdb530bf6ab9eaa5e4401e3bdf70"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08l_iam_scenario_databases.ipynb",
+          "anchor": "part-08l",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "e50e3daa",
+              "source_sha256": "bd3d206dfea55bf4bd54d056ff9f84c8136618f6af8966eb9cb53ddbf7336d2f"
+            },
+            {
+              "original_cell": 5,
+              "id": "ae1c3299",
+              "source_sha256": "bac8d8d108bc5d9fd04a728fb47b9bd6448f0a53425b563127b61ec9de0d8c13"
+            },
+            {
+              "original_cell": 7,
+              "id": "8b6b5579",
+              "source_sha256": "7eb46a9948ed9b51c7969820e17a3baacbdd9f68f646c16901d4df18162cb891"
+            },
+            {
+              "original_cell": 9,
+              "id": "aa2a42b0",
+              "source_sha256": "18e52eb55396366aa39ff443cb6d47f8a1319b3aa4a66483ee719718603f6ce9"
+            },
+            {
+              "original_cell": 11,
+              "id": "92cfc066",
+              "source_sha256": "808ef508f4657a428881589300d6b026eeac1d643c30cc4d0576e955368416c2"
+            },
+            {
+              "original_cell": 13,
+              "id": "1001dce5",
+              "source_sha256": "a47867591d997543158de04dd7c69a6b58fa29cd9249af306bf72b45fcdb1e1d"
+            },
+            {
+              "original_cell": 15,
+              "id": "cee210a2",
+              "source_sha256": "d7776dbb2892e566c6c8b73c19df94aaf228da9e0ecc79cf1514d7add1844362"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/08m_iam_ssp_pathways.ipynb",
+          "anchor": "part-08m",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "99fa2bce",
+              "source_sha256": "eb2f89f57dd816854d0878c1f87791349f13481e6b667b5c69de021952f2b52d"
+            },
+            {
+              "original_cell": 5,
+              "id": "b771f500",
+              "source_sha256": "f260086d095fca790420dea47178bf6421a18871074f02eb4a5db43e46df350c"
+            },
+            {
+              "original_cell": 7,
+              "id": "1149c8b0",
+              "source_sha256": "dd3457fc276eff643793f1b066b1c4547b61397b5f86596080793309b5dce2f3"
+            },
+            {
+              "original_cell": 9,
+              "id": "30503dd5",
+              "source_sha256": "e07bb16385aaaf2b029db30bb106c44c42ca67844343f15217942a502224180d"
+            },
+            {
+              "original_cell": 11,
+              "id": "42d14ff8",
+              "source_sha256": "40fa993fe90c6d7ea1fbae8700f58e78516f0d5e2fbd1d7bb8d28e7198c28985"
+            },
+            {
+              "original_cell": 13,
+              "id": "23ae9957",
+              "source_sha256": "c2fb217eca8943fdda7ae7be1fcd04419f61d78325b08a33cb62590bae4e7132"
+            },
+            {
+              "original_cell": 15,
+              "id": "84dc4829",
+              "source_sha256": "fd3d2593a6a2e3431ea1387655c74ec0abcd07265555cd32edf77f126b62fdec"
+            },
+            {
+              "original_cell": 17,
+              "id": "510811c9",
+              "source_sha256": "e05dde4b53c2490958628f68da2085a566db7342f7946b0681985faa05ce1c5e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "title": "Emissions forecasts and carbon budgets",
+      "parts": [
+        {
+          "original": "notebooks/hsf/09e_emission_trend_forecasting.ipynb",
+          "anchor": "part-09e",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "6cf650e3",
+              "source_sha256": "2a19811932c0f037cc2a2832f2ec14a7fbbfa29c5046aadbd06eece6f25166ca"
+            },
+            {
+              "original_cell": 5,
+              "id": "565991d1",
+              "source_sha256": "ef7cf5f365bd3b9411a789d2409d2e19acbb86be76b4577188967d425ee9ecbe"
+            },
+            {
+              "original_cell": 7,
+              "id": "c4e1a5b3",
+              "source_sha256": "e92bffba97bde33ddd1b9fb37f03a789a015fa108410548366f61ee4f92f74c9"
+            },
+            {
+              "original_cell": 9,
+              "id": "fadf5d9f",
+              "source_sha256": "1e57847a31d2c0bcaf481d22933f83f4320de0394d858fcba2b185d9c0a10993"
+            },
+            {
+              "original_cell": 11,
+              "id": "2f3875ea",
+              "source_sha256": "839b80085c5e40c3df7317e83e613038b4c8d4580eb588bf7b67fd1546875ab0"
+            },
+            {
+              "original_cell": 13,
+              "id": "537dfcb2",
+              "source_sha256": "e2fffe5613f93cef250c251c9ed78173d4d7727c43614333afbd81553c999e67"
+            },
+            {
+              "original_cell": 15,
+              "id": "26add1d8",
+              "source_sha256": "eab941d135298b06b7f176bf18a52d5824e6f725e72cd16dc9b0400e4c2900c9"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/09a_carbon_budget_accounting.ipynb",
+          "anchor": "part-09a",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "29a08c84",
+              "source_sha256": "909c862e2a58d2a6ef79f7543c45649869225d805167898a88a4fd92f3d2687f"
+            },
+            {
+              "original_cell": 5,
+              "id": "fee71c2f",
+              "source_sha256": "d2ee4099127cee7c56171a3800ce7c88e0ad371832beab304dd58aa5a74aca70"
+            },
+            {
+              "original_cell": 7,
+              "id": "f5f2a4c7",
+              "source_sha256": "a3d4a12f1cbc0ddc1b0d35130bda412e52830235fdf2a5327149baf3420834c2"
+            },
+            {
+              "original_cell": 9,
+              "id": "ebad6060",
+              "source_sha256": "86c6183ed1a8c6d995c84dec22f8dc9f24740f4bf56ab041612a651bbeff3c99"
+            },
+            {
+              "original_cell": 11,
+              "id": "8ee2c1b7",
+              "source_sha256": "63404b59265e6c101a56fe09794e0fdba391e1412f228d7f084d9bd1bb4db985"
+            },
+            {
+              "original_cell": 13,
+              "id": "a25b8ce3",
+              "source_sha256": "be31b98ef775b517fc7c7c926bf53de8f75103d298be7531b74185ea883c7117"
+            },
+            {
+              "original_cell": 14,
+              "id": "544d8317",
+              "source_sha256": "d7934a799ab882ed09172e9181bb231ee10b3ee0e97d60dde01fe0aa59c8dd70"
+            },
+            {
+              "original_cell": 18,
+              "id": "2926d84a7906",
+              "source_sha256": "cd781340f8647a76d114faa30f220c042e2a03915296f2e478b39f426cec51ef"
+            },
+            {
+              "original_cell": 19,
+              "id": "2b8065f8",
+              "source_sha256": "b2e0885631362998cbd23255cfedd5576fdbf9ef8e4deb165b45e27e6b949ae8"
+            },
+            {
+              "original_cell": 20,
+              "id": "4d204868",
+              "source_sha256": "33742355dc6601342a8f257a8a6d69b8a9a09a54791f86d2bffe97785a9868c8"
+            },
+            {
+              "original_cell": 22,
+              "id": "062fa22170ff",
+              "source_sha256": "d314e0924d0588b45efba9cf7a3e2e59a2b18a66d2b27a5af79871940d2445c8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "title": "Net-zero pathways, portfolios and risk",
+      "parts": [
+        {
+          "original": "notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb",
+          "anchor": "part-11fg",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "11fg_net_zero_pathways_and_carbon_budgets-imports",
+              "source_sha256": "5e0a841b852e02aedd7cfe475962fdf7441af5e5e1065f97e7d4b152c1b94c19"
+            },
+            {
+              "original_cell": 5,
+              "id": "11f-f36f8f96",
+              "source_sha256": "f52466abb01b4720bf0592f3673c35d2958bb63848f43ef2dbd1882dde34f650"
+            },
+            {
+              "original_cell": 7,
+              "id": "11f-decb89d8",
+              "source_sha256": "22b57f6a90c5d749ff143b2aa4de22eeb7d5a098b7e31b6b967759730dfb035e"
+            },
+            {
+              "original_cell": 9,
+              "id": "11f-950173d8",
+              "source_sha256": "5ee85edab19ed182829da8141c80d4e741c7c096957c690e0ff8edd37b286545"
+            },
+            {
+              "original_cell": 11,
+              "id": "11f-94fd17ee",
+              "source_sha256": "0b8329343e8fe9190e05369450bc96e4a2b3c574d5c9c9814fe80c602c01f369"
+            },
+            {
+              "original_cell": 13,
+              "id": "11f-b86dcaf1",
+              "source_sha256": "515677eca8a022d37946e081962dcf95b88e0e60343be4b763a20bee445440af"
+            },
+            {
+              "original_cell": 15,
+              "id": "11f-54d19908",
+              "source_sha256": "c49c622fd998a693450c91027cc9256f699e8f0d35503e24af3aaa13f6cfa70c"
+            },
+            {
+              "original_cell": 18,
+              "id": "11g-3d7abfcd",
+              "source_sha256": "36720ca8c898159e99e57bd92197972775d0e77c8474334595f0afde204e9f8b"
+            },
+            {
+              "original_cell": 20,
+              "id": "11g-3a613e0d",
+              "source_sha256": "f8ca5aca8ed7cf263a984dc3f98bb571bc26f4ff8ad8c63067ec2a211f442cbc"
+            },
+            {
+              "original_cell": 22,
+              "id": "11g-acf105fa",
+              "source_sha256": "3237c1cff66509540becf5cb9a0f8d3ef7503c62287df55b1fe9ac87bf68f949"
+            },
+            {
+              "original_cell": 24,
+              "id": "11g-45246486",
+              "source_sha256": "dea171aa976f64679ad1b4e509150709c8b7e64d430111c519da0b119455ba76"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb",
+          "anchor": "part-11hi",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "11hi_net_zero_optimization_and_results-imports",
+              "source_sha256": "34e972a8c827f16ffc3d9b3079b6422364d35f93a6a0842657cbe38b906a7fc0"
+            },
+            {
+              "original_cell": 5,
+              "id": "11h-514018eb",
+              "source_sha256": "cf0ba8eb3fa0e7ba03c29419ce5e7fa00a58dcd81a256be010f6ad820a326076"
+            },
+            {
+              "original_cell": 7,
+              "id": "11h-1e18be8d",
+              "source_sha256": "a5c9e56d6dc1d4e8fd745cf772a96465806b1e80b63a664f6e23696140004645"
+            },
+            {
+              "original_cell": 9,
+              "id": "11h-482f0a64",
+              "source_sha256": "3b10b04b936af192b5a3d73d46f2be769bd1d7637e43c06717227c420931354f"
+            },
+            {
+              "original_cell": 11,
+              "id": "11h-2af13908",
+              "source_sha256": "5c6c23f1c5ec48841da9ba57f62d64efd733f6f9317473a151a85f3acd20f344"
+            },
+            {
+              "original_cell": 13,
+              "id": "11h-b0baf903",
+              "source_sha256": "2319363b329881985eda93693488eb07944c738d967dde01d7b13e248b37a7e1"
+            },
+            {
+              "original_cell": 15,
+              "id": "11i-e104b303",
+              "source_sha256": "c8b99b803c58611b8e2c6fa2ce3a031a0d581ff8bef89a015faacbe7f21ed4c9"
+            },
+            {
+              "original_cell": 17,
+              "id": "11i-cdc1a70a",
+              "source_sha256": "4b42843d2f1b2e9fbffd416871ade9f1fb9309544c6cba9ebcfda5f112ad850d"
+            },
+            {
+              "original_cell": 19,
+              "id": "11i-96fb9d50",
+              "source_sha256": "1a42bd6646d54f2a83d5eccdca0d425796a940cb44a6ad9efa7b1f7c231d503e"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/11l_net_zero_barahhou_te_decomposition.ipynb",
+          "anchor": "part-11l",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "256aacae",
+              "source_sha256": "71f890c4ca50eaf949e7025b443a76fd78ce4e2a1e77ce97460e6723fa71f31c"
+            },
+            {
+              "original_cell": 5,
+              "id": "ffccce7d",
+              "source_sha256": "7b1d21bb54264121a2c3a6d78ce96bb9882598f094db974813ce598e42054918"
+            },
+            {
+              "original_cell": 7,
+              "id": "38f01cba",
+              "source_sha256": "9333db33beb147ba720517ce273de96a9f853717feb3dddf07a15c404f61b7e5"
+            },
+            {
+              "original_cell": 9,
+              "id": "72e60263",
+              "source_sha256": "8ebe2b8494983340d019219a70f05b233644f500ab34c79a2578f15bad539d34"
+            },
+            {
+              "original_cell": 10,
+              "id": "a3212670",
+              "source_sha256": "7cd96b7b8c7c88c1cb789dbb2bad4996b69a8d5fc2792d51298e8625049f59db"
+            },
+            {
+              "original_cell": 12,
+              "id": "59a07e29",
+              "source_sha256": "1369765c5a8f31371395d6509787f23acb5db12143c71a07044412c4554ba90d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+      "title": "Geography and climate-model resolution",
+      "parts": [
+        {
+          "original": "notebooks/hsf/12b_geodesy_wind_and_map_projections.ipynb",
+          "anchor": "part-12b",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "a95d78fe",
+              "source_sha256": "373620631ad261666d07b8883a7daffb7ecc17c68b8030edde2fd4ad4bd26c8c"
+            },
+            {
+              "original_cell": 5,
+              "id": "de042777",
+              "source_sha256": "6f26501852f3e8b85e800d50abac58aa41b88fc4487bf1a5eff5e0a725fab7d6"
+            },
+            {
+              "original_cell": 7,
+              "id": "f509388e",
+              "source_sha256": "7676b3b8bda41cd9ffee9cd2b5689fee6fbdc8251fb55afe0c52ae24a0632582"
+            },
+            {
+              "original_cell": 8,
+              "id": "eadc565d",
+              "source_sha256": "f1146c25c152afb487d4c5fc71185f5235d3876bb8baed763fef7c670deef299"
+            },
+            {
+              "original_cell": 10,
+              "id": "06893ee6",
+              "source_sha256": "70c8f83675037b6efa051c8dfc6c8db225ffbf303910c9dfbd9d5e0b5ef00d1f"
+            },
+            {
+              "original_cell": 12,
+              "id": "0a8e4e8c",
+              "source_sha256": "104924a0ae2598f054b8843764d0934621a1dec07c664e514874ae17a8f3bec0"
+            },
+            {
+              "original_cell": 14,
+              "id": "12959390",
+              "source_sha256": "e15a185e5f928adf903988ac637361b994da5960e59a54b90a489d498edc0e09"
+            },
+            {
+              "original_cell": 16,
+              "id": "571455e4",
+              "source_sha256": "821e38e6f144001a5a58096ce5c68ae3fcd4926f7b928d54584db2469ef3104d"
+            },
+            {
+              "original_cell": 18,
+              "id": "0120be97",
+              "source_sha256": "7610b4aead63d8dde8d67954642dae19c086b9a62737c2b6acaa6e23d2790422"
+            },
+            {
+              "original_cell": 20,
+              "id": "9113ca7e",
+              "source_sha256": "7d364fd24a316171f9629389b197fc3a28cbee12b93669355aa107c7c05a5fc4"
+            },
+            {
+              "original_cell": 23,
+              "id": "683ba6a2a69b",
+              "source_sha256": "93eadd4ea039401aa65cc1e02320d717a598abe3ab0fbd66765aab150ff52e85"
+            },
+            {
+              "original_cell": 26,
+              "id": "fd1b9ec4513c",
+              "source_sha256": "03209849afaedb8496325022f39e3c34e67d2b683ed56fa691f2b90f5769ab8a"
+            },
+            {
+              "original_cell": 27,
+              "id": "700cd239396b",
+              "source_sha256": "0c70d982d8be37438f5163a112b0b7921fd97ee218259003d7bf0c8cda562949"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/12cd_climate_model_grid_resolution.ipynb",
+          "anchor": "part-12cd",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "12cd_climate_model_grid_resolution-imports",
+              "source_sha256": "257cea22aac9d8501b606c6d024d48eea8ebcd46cde82504a1ea7019fc9d2045"
+            },
+            {
+              "original_cell": 5,
+              "id": "12c-64fa7c18",
+              "source_sha256": "419f0d0fb2591ecd8dff13b2dd2d1b3dc8df547575685ff487fdf4631cf4f5e8"
+            },
+            {
+              "original_cell": 7,
+              "id": "12c-888b9dc4",
+              "source_sha256": "6fe21fe7a5e30ae3233bb2e180fcd8fae179efab3ded6a2c747ccdc1af768b03"
+            },
+            {
+              "original_cell": 9,
+              "id": "12c-ac996722",
+              "source_sha256": "c753ef5e5e5a38b5befd48ba280733b382159c61a942b619e0c0c47240e49e16"
+            },
+            {
+              "original_cell": 11,
+              "id": "12c-0b56107d",
+              "source_sha256": "18547a8cf326561e0281d7bdd68055403fc22a2e862891bc248fc800b148cf69"
+            },
+            {
+              "original_cell": 13,
+              "id": "12c-70c08459",
+              "source_sha256": "9fb10e51d843f8c8857c649e550249465dba9d674f9ceb87ae08ecc2e0c45e1c"
+            },
+            {
+              "original_cell": 15,
+              "id": "12c-f3fa5b8a",
+              "source_sha256": "bad7d4654a4dba60568bcfd494e2b54c26aefb626f48aa1ea1cf894b77026e0e"
+            },
+            {
+              "original_cell": 17,
+              "id": "12c-4df4e1b7",
+              "source_sha256": "05a6f9173d6232e3059610738f89fc1cd36657b9ca4ead8c0f90ef5bc0cd0811"
+            },
+            {
+              "original_cell": 20,
+              "id": "12d-178c1e90",
+              "source_sha256": "734e0c0cc80e9817365eceb053bb92b026daaea9f6c4a2a04cb6b561125c330d"
+            },
+            {
+              "original_cell": 22,
+              "id": "12d-d0ffa9d5",
+              "source_sha256": "3686f2f6845c34a38e7ecab2bf802bfc4f48bfb15bbdf001e29583fed2c2b9f3"
+            },
+            {
+              "original_cell": 24,
+              "id": "12d-1eef74a5",
+              "source_sha256": "05617a845a090d62638a3c227079f6c0e17b3363d06cc27077ee14cf0feae372"
+            },
+            {
+              "original_cell": 26,
+              "id": "12d-69fc662d",
+              "source_sha256": "0ebf21bd844530821110b8320264ee2eb381d8abeed8d9a577de1fe438b5e43c"
+            },
+            {
+              "original_cell": 29,
+              "id": "90e21df29a3a",
+              "source_sha256": "aa1b18409516580a861f5f0226de1b6ec63b75fd66aeebcd9e7322e128ee4f89"
+            },
+            {
+              "original_cell": 31,
+              "id": "8d6defb55ab7",
+              "source_sha256": "c9c35c1ebde3f65a75f658d27746ec711a1141418a04701751d3e2e4f287b315"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+      "title": "Vulnerability, exposure and physical losses",
+      "parts": [
+        {
+          "original": "notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb",
+          "anchor": "part-12ef",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "country-risk-setup",
+              "source_sha256": "2d650bab8de1fc295248b2fbb2636a75a1cb09562c40753cf79db2d07824f31b"
+            },
+            {
+              "original_cell": 5,
+              "id": "12e-source-2",
+              "source_sha256": "fdabba455ab46895788b100c01081f124098e5195cb3830a3b154384ac8ae54a"
+            },
+            {
+              "original_cell": 7,
+              "id": "12e-source-4",
+              "source_sha256": "14b99b2931da6842f157e55ce778c158a158659962c0231d3079972aad0577bb"
+            },
+            {
+              "original_cell": 9,
+              "id": "12e-source-6",
+              "source_sha256": "2db45f7d135910c1c644d3b66997af439412eeb8957f3ab1a539b97fa71c7d63"
+            },
+            {
+              "original_cell": 11,
+              "id": "12e-source-8",
+              "source_sha256": "c740bfbc8078e61580e75ed1df829e37791d7c4e6e49e952db670182f18cff66"
+            },
+            {
+              "original_cell": 13,
+              "id": "12e-source-10",
+              "source_sha256": "867ec23e91288f0afdf92db7072709ac008ee1fbd35dccbfb7436491183c1f5a"
+            },
+            {
+              "original_cell": 15,
+              "id": "12e-source-12",
+              "source_sha256": "530b86424e8e525f2331ce97266a391ab3d4795a0b256d8bdf5c6eab925531b5"
+            },
+            {
+              "original_cell": 19,
+              "id": "12f-source-3",
+              "source_sha256": "10b5c6431e1f112b59b9337c39c873b6d5dd360225e95c69139316997625d784"
+            },
+            {
+              "original_cell": 21,
+              "id": "12f-source-5",
+              "source_sha256": "dc97a0b6b328a5ae585cbdfc97fe521d57f2b557f59f23608e07e8537da0631d"
+            },
+            {
+              "original_cell": 23,
+              "id": "12f-source-7",
+              "source_sha256": "d7051a8be0ceb62394b427cbc726ab6c292ec4f0053c5155b1c07ac52690f694"
+            },
+            {
+              "original_cell": 25,
+              "id": "12f-source-9",
+              "source_sha256": "af29303902362a3a256e9c32530962c3743789af7600acf4e174d068b3d105a7"
+            },
+            {
+              "original_cell": 29,
+              "id": "b9809518db6c",
+              "source_sha256": "d5a09da907e54b558f444a26e38a1c181ec891f1a3c12118bd6c3821568be84f"
+            },
+            {
+              "original_cell": 31,
+              "id": "1e42f88da202",
+              "source_sha256": "cf1496cd352eae5bfe935dfc2dc117e24ad4e10ac64c40c2b97f29def9ec3495"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb",
+          "anchor": "part-12gh",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "12gh_physical_risk_losses_and_exposures-imports",
+              "source_sha256": "98e298eb10e2888970e4ed405573d77da4c53e0b0ef32f635b045a84bd8f0cf9"
+            },
+            {
+              "original_cell": 5,
+              "id": "12g-9f65544f",
+              "source_sha256": "31d53cb9b0fdce04a68121b95e0eb78f0c07d01edb94990947731365ef4fa221"
+            },
+            {
+              "original_cell": 7,
+              "id": "12g-447bb816",
+              "source_sha256": "48257ec94ba6c4660bd6cd7b457969f8f56fae827ccd9d04bb5a47fdd2eb1374"
+            },
+            {
+              "original_cell": 9,
+              "id": "12g-6c6a56d0",
+              "source_sha256": "cffac6eaecc8d2a6923ffc88b6075a00e764e3a088a0d286821810ee1c5eea21"
+            },
+            {
+              "original_cell": 11,
+              "id": "12g-284219f9",
+              "source_sha256": "9dfab3fb257f45cf90bff94fe249443f74cf6e360b16d54b94a0797b671fb6be"
+            },
+            {
+              "original_cell": 13,
+              "id": "12g-ac53c1f6",
+              "source_sha256": "dcea95c0ea5f3991e75a6dbab3e2f4734a91a573d88e36651b5bf97c419810ba"
+            },
+            {
+              "original_cell": 15,
+              "id": "12g-54e9a5f9",
+              "source_sha256": "fcace7c946b866c2507eb4fb4bd29392fdbd734054b00f821ef6759232ad142d"
+            },
+            {
+              "original_cell": 17,
+              "id": "12g-5f102964",
+              "source_sha256": "43abb916d9e4d968a1a1d4e8ad7389ea9f6b410f9f601e1e65989f853b0a1815"
+            },
+            {
+              "original_cell": 20,
+              "id": "12h-674da840",
+              "source_sha256": "6feba3c883edb3b4d029866696614a6f9937c9026ed1078891a894d85a95c5b4"
+            },
+            {
+              "original_cell": 22,
+              "id": "12h-97a26e1d",
+              "source_sha256": "04002c2f8b2a7be531fcab50c930ae690f4814608ef8cdd158977a278c75c1c8"
+            },
+            {
+              "original_cell": 24,
+              "id": "12h-fc7e8e6b",
+              "source_sha256": "10af0fd749e738df20df9e320a7a0406c0086b2ec894c9719d5ae226312ea102"
+            },
+            {
+              "original_cell": 26,
+              "id": "12h-35ae9693",
+              "source_sha256": "71f133b93f3f665ebf64ae5c7e753d5278a57659e29ba9497c96d0974a9c94c5"
+            },
+            {
+              "original_cell": 28,
+              "id": "12h-d922a385",
+              "source_sha256": "a18c9be6d93b76aca4c96f0585edddf41f982e291fb0c78c973e73bacd8f949c"
+            },
+            {
+              "original_cell": 30,
+              "id": "12h-3d315e2c",
+              "source_sha256": "7da9a364e743f6eedf27d9a42fc1bf0ed23820027426e5401689e13a844dc664"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+      "title": "Structural and jump credit risk",
+      "parts": [
+        {
+          "original": "notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb",
+          "anchor": "part-13abc",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "13abc_structural_credit_and_climate_shocks-imports",
+              "source_sha256": "32338ba6073385330be8bbce6fb68106558e0c41878a0c143664da7894fe7177"
+            },
+            {
+              "original_cell": 5,
+              "id": "13a-74d7dc61",
+              "source_sha256": "7756031c45819ceae1f1f20e1dee46b573c332ce40be5460e458d7ec7e4b6390"
+            },
+            {
+              "original_cell": 7,
+              "id": "13a-6b01fbd3",
+              "source_sha256": "3fc5230f0ed65dd10ab619e62873ff435022aa238a40f51aaa03420613906840"
+            },
+            {
+              "original_cell": 8,
+              "id": "13a-cad9e08b",
+              "source_sha256": "7802d6de13bc65cc81d795340e60c42e118c0c208f545b1047dd983797e059cf"
+            },
+            {
+              "original_cell": 10,
+              "id": "13a-e86b8037",
+              "source_sha256": "c786079e221122b62bd85b2a6d12bc1f85fafbc3c417388528758b2dc1cab200"
+            },
+            {
+              "original_cell": 12,
+              "id": "13a-f14465de",
+              "source_sha256": "a61f23a6dbbc7eea4dd9c0f5c5ef6ece049ce636289e9c6a6de65392c4a90426"
+            },
+            {
+              "original_cell": 15,
+              "id": "13b-d157fca7",
+              "source_sha256": "2d326641f589707781d2d2b0c134f0d3f94aa51d35179e8d756e6f9bafbff5c8"
+            },
+            {
+              "original_cell": 16,
+              "id": "13b-7161c3ea",
+              "source_sha256": "c9fc37c45e4a6ccf0c0ce38b6d94346c27c553dd1312827453bdc5a837c861c0"
+            },
+            {
+              "original_cell": 17,
+              "id": "13b-ae808223",
+              "source_sha256": "9ca6e5402a95bcefd127c5bc8a9324adcdc49e7e0192d1a7a12ea09605ef21a5"
+            },
+            {
+              "original_cell": 18,
+              "id": "13b-d94f7456",
+              "source_sha256": "41886027a9fdcdf59a1a055e894610ea5f3c6cc99c4aa6f4c7e7ee815f5a0752"
+            },
+            {
+              "original_cell": 20,
+              "id": "13b-30333766",
+              "source_sha256": "caccb985df32c1e0f056e8ac4ed3a4e2210962a20e2a56fc5d0db35d560b3d74"
+            },
+            {
+              "original_cell": 22,
+              "id": "13b-09a47653",
+              "source_sha256": "fa401ecc060ca9667d5b264bd6f1d29259ce125b504672ac2acd54132e06aded"
+            },
+            {
+              "original_cell": 24,
+              "id": "13b-a0065c60",
+              "source_sha256": "f593690cfd5ec19f89d6f118504fcaae1c159d4f38e1326589aed08ea3c17528"
+            },
+            {
+              "original_cell": 27,
+              "id": "13c-f0fca0b2",
+              "source_sha256": "cae2f0f5efae2aeb75c096e8061a812464b3e7d08d6a6e01773054d9e7669129"
+            },
+            {
+              "original_cell": 29,
+              "id": "13c-c1d8196a",
+              "source_sha256": "49c3d07e3068a636c84ada2a002ccde981956f25a871b604b9bfc791cb7def56"
+            },
+            {
+              "original_cell": 30,
+              "id": "13c-145bbae9",
+              "source_sha256": "ed9fc826fc476260cf579abd75c0628105534e0641f259f7392d0f5649dd0183"
+            },
+            {
+              "original_cell": 31,
+              "id": "13c-89691b30",
+              "source_sha256": "4e00ebcd70f13e0f79742e5e19be9122b3d74fd5302f611a8816ce65bdd26290"
+            },
+            {
+              "original_cell": 32,
+              "id": "13c-834ffe5a",
+              "source_sha256": "304b148a1f72668bc9a0db85a0ae1d9e492648907133d22693a9535bdcf6ef91"
+            },
+            {
+              "original_cell": 35,
+              "id": "3ef2aa27341d",
+              "source_sha256": "efabbe0ee55d3531076906a8310876c2986fbdc758869ab4f08cc28b01b43f13"
+            },
+            {
+              "original_cell": 36,
+              "id": "34fa0829",
+              "source_sha256": "a69391cd4cc3fe3a09d84f495de8cbe23eb9bb975aeb6276670fa3c2825176fb"
+            },
+            {
+              "original_cell": 37,
+              "id": "27841ba9",
+              "source_sha256": "c1b561d65bab0747a87d033399bdda00d2958293dc88440ece279eb571396c17"
+            },
+            {
+              "original_cell": 40,
+              "id": "cade4004b73c",
+              "source_sha256": "3e9c0257176d78533e727a774b7843b8f297f67eb8639eedb0e5d232a1896969"
+            }
+          ]
+        },
+        {
+          "original": "notebooks/hsf/13d_jump_diffusion_and_hazard_curves.ipynb",
+          "anchor": "part-13d",
+          "code_cells": [
+            {
+              "original_cell": 3,
+              "id": "76ad4ba9",
+              "source_sha256": "c6d236ae9496b9da7b2e8bdb81680e415935beb6157b23616eaf2812394a995f"
+            },
+            {
+              "original_cell": 5,
+              "id": "71521b73",
+              "source_sha256": "41a616725f4809b9d7bb1cb0150ef7382da6bd733e69eb32e9d682c180eea0c2"
+            },
+            {
+              "original_cell": 7,
+              "id": "b5b18532",
+              "source_sha256": "0f4f8deb1c01caa3e5421e624811c237aa9da5b98033d2a7bc247b7c5bc57448"
+            },
+            {
+              "original_cell": 9,
+              "id": "9fde0461",
+              "source_sha256": "5723175b73df2a0097723bfe2beb1fe28fc4ba527df0d3d454ad25d8db445b79"
+            },
+            {
+              "original_cell": 12,
+              "id": "61f040c2d54b",
+              "source_sha256": "63f8d80320338327d844e4480883d2864cf0e1f0a8ed552b170c2f7212251846"
+            },
+            {
+              "original_cell": 14,
+              "id": "ba7608718e0c",
+              "source_sha256": "5ad932ec92c26778242b253efaaed630f06b737c3cae3f97c0a1005d39ea84ce"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08a_physics_energy_balance.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08a_physics_energy_balance.ipynb",
+      "bytes": 295401,
+      "sha256": "b2b17703f28e02d739f1b1222c137029f08c223bcfa163c0c563f6c7a4137748"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08b_physics_feedbacks_sensitivity.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08b_physics_feedbacks_sensitivity.ipynb",
+      "bytes": 636437,
+      "sha256": "643a72f34fd3c67258b5ebadc4aa03922211c0afe86cdd765d60d0e2d670b351"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08c_physics_ice_albedo.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08c_physics_ice_albedo.ipynb",
+      "bytes": 439066,
+      "sha256": "7654cc1f45ade3041c6f46250c2b6ca69f03de77ca18e4f035c31e08064e4a9a"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08d_physics_bifurcations_chaos.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08d_physics_bifurcations_chaos.ipynb",
+      "bytes": 858504,
+      "sha256": "3ee4c1a363d026f71ddefb8a27412d098107e30dd7f3890df95a982790c260a5"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08e_anthropogenic_temperature_carbon_budget.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08e_anthropogenic_temperature_carbon_budget.ipynb",
+      "bytes": 768570,
+      "sha256": "520c42df7ce339cb48fc117f3044b9619abfbf16b7b2c91b8997eaa043ce24bd"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08f_anthropogenic_shares_intensity_multigas.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08f_anthropogenic_shares_intensity_multigas.ipynb",
+      "bytes": 499299,
+      "sha256": "415eb1c2403e2462b4ccc0e66db9d7d714a00662f5406a455b96dbb88c678f01"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08h_dice_calibration_building_blocks.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08h_dice_calibration_building_blocks.ipynb",
+      "bytes": 791332,
+      "sha256": "188a2242f4443036681ec38198631e1e0202d0efd1e10c87a699a757a650c722"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08i_dice_carbon_climate_module.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08i_dice_carbon_climate_module.ipynb",
+      "bytes": 291346,
+      "sha256": "85a5dab8835975a55686790f6b40fbefb82ecedbcf8984182baa1b165f121ac9"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08j_dice_scenario_runs_and_scc.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08j_dice_scenario_runs_and_scc.ipynb",
+      "bytes": 562181,
+      "sha256": "b143de5beb224f1965b443c40c7e82c85699d33170331b4275b77d7df4cf92c2"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08k_iam_rcp_pathways.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08k_iam_rcp_pathways.ipynb",
+      "bytes": 532520,
+      "sha256": "234ec6a5fa17e649bb4581520255b6d97755fef12836d047a33840bb2770d123"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08l_iam_scenario_databases.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08l_iam_scenario_databases.ipynb",
+      "bytes": 1933602,
+      "sha256": "cc39b7f1c70dcf7cfca5eff240ecfbb7ae7898e4eaa75c8828d5c1daefd68730"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/08m_iam_ssp_pathways.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/08m_iam_ssp_pathways.ipynb",
+      "bytes": 854506,
+      "sha256": "6b2c6dbc4304a391eb932b36bfbb93c468c990a531bf5f29adb7b60e78dd2fd0"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09e_emission_trend_forecasting.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/09e_emission_trend_forecasting.ipynb",
+      "bytes": 349290,
+      "sha256": "db8e7ca1e0d4f6ceb9e5966c254b68dcff8bccef5a04667ecc17dedbdc99f24d"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/09a_carbon_budget_accounting.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/09a_carbon_budget_accounting.ipynb",
+      "bytes": 385019,
+      "sha256": "508ca3e5a93c66221fcad103b12a7f4c9357955089b405e4f13f7b17f220c12e"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/11fg_net_zero_pathways_and_carbon_budgets.ipynb",
+      "bytes": 411499,
+      "sha256": "41e4c53c38b8a60f8f02d5f0a0614f76b2ec1d0773a76e9039559ca6e991cbb7"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/11hi_net_zero_optimization_and_results.ipynb",
+      "bytes": 383533,
+      "sha256": "a8d5e5a0c9ff78d7d095895cb908c3d13e2b3e8400cc965fd7343171e75631e1"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/11l_net_zero_barahhou_te_decomposition.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/11l_net_zero_barahhou_te_decomposition.ipynb",
+      "bytes": 1096764,
+      "sha256": "b9c205c1b4b72fa0111cd8efb3f33202231b051c178ae8622530d347ea94d44d"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12b_geodesy_wind_and_map_projections.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/12b_geodesy_wind_and_map_projections.ipynb",
+      "bytes": 556052,
+      "sha256": "f210a51eef0fbe8023857ca501c099ce1cd1010776ad1a45e505cd69974c43d4"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12cd_climate_model_grid_resolution.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/12cd_climate_model_grid_resolution.ipynb",
+      "bytes": 117518,
+      "sha256": "4418b8287a4e066c65b7d6084b19610e6e9d72f56f7de99028f6ebc70193741a"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/12ef_country_vulnerability_and_hazard_indicators.ipynb",
+      "bytes": 334206,
+      "sha256": "4cc0afc7835c9337c456bcbcb9ed2746605bb672376f48b1e36a3386aa83f327"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/12gh_physical_risk_losses_and_exposures.ipynb",
+      "bytes": 244071,
+      "sha256": "916f6edc9c4b28a8b636170f0a64a7a215c58aad2a79c91003f193d454d933a3"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/13abc_structural_credit_and_climate_shocks.ipynb",
+      "bytes": 590991,
+      "sha256": "277fc32082a3691d8bd1cfba380b37675f994204e203430b14921ce46ec839b4"
+    },
+    {
+      "original": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf/13d_jump_diffusion_and_hazard_curves.ipynb",
+      "destination": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/retired/notebooks/hsf/13d_jump_diffusion_and_hazard_curves.ipynb",
+      "bytes": 152317,
+      "sha256": "3b8256142f36e0d30cf2b4e48a256e07fda0083128d250ff7cb824572e368700"
+    }
+  ],
+  "duplicate_figures_removed": {
+    "notebook": "13gj_conditional_default_and_portfolio_distributions.ipynb",
+    "original_cells": [
+      47,
+      51
+    ],
+    "retained_cells": [
+      12,
+      15
+    ]
+  },
+  "precourse_order": [
+    "foundations",
+    "probability",
+    "linear-models",
+    "optimization",
+    "regularization",
+    "classification",
+    "numerical-methods"
+  ]
+}

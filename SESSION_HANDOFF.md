@@ -1,23 +1,27 @@
 # HSF notebook maintenance notes
 
-> **Current checkpoint — 2026-12-21:** The course has **74 lessons in 81 notebooks**:
-> seven technical pre-course pairs and 67 main-course applications. **All 81 passed**
-> (1,104 code cells, 460 figures); **19 tests passed**.
-> [Audit](reports/course-consolidation-2026-12-21/summary.md), [pre-course](PRECOURSE.md),
+> **Current checkpoint — 2026-12-21:** The collection has **68 notebook files**:
+> seven pre-course pairs (14 files) and 54 main-course notebooks. All 68 passed
+> in fresh kernels (1125 code cells, 456 figures, no stderr); 21 tests passed.
+> [Audit](reports/course-flow-2026-12-21/summary.md), [pre-course](PRECOURSE.md),
 > [catalogue](INDEX.md), [migration map](COURSE_MIGRATION.md).
 >
-> Main-course lessons contain their own definitions and model checks. No notebook
-> loads another notebook's cells. DICE stays in Chapter 8; carbon budgets in Chapter 9.
-> Shared techniques and algorithm comparisons live in the seven pre-course implementations.
-> All 905 original applied code cells are preserved, with 262 loader calls replaced
-> by their exact definitions in place. All original applied anchors and 166 data files remain.
+> Related main-course topics are actually merged under Markdown part headings.
+> Ten groups replace 23 files; all 74 previous topic units remain represented.
+> Parts reset the namespace and run their own setup. All main calculations remain,
+> except two exact repeated credit-distribution plot cells now linked to their first
+> figures. Original anchors are preserved or mapped; all 166 data files are unchanged.
 >
-> The 67 retired companions, notebook loader and loader tests are protected under
-> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-consolidation-2026-12-21/`.
-> Exact paths and hashes are in the construction record. Earlier recovery material,
-> exploratory failures and research artifacts remain in place.
+> The pre-course now places probability before fitting and optimization before
+> Lasso/SVM. Generic technical examples live there; DICE stays in Chapter 8 and
+> carbon budgets in Chapter 9. There are no main-course implementation companions.
 >
-> QuantToolBox's numerical source is unchanged from `94424d5`; use the README setup.
+> Recovery copies and the 23 retired originals are protected under
+> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-course-flow-2026-12-21/`.
+> Earlier recovery copies and exploratory failures remain in place. The construction
+> record lists exact original/destination paths and hashes. Do not delete them.
+>
+> Package numerical source is unchanged from `94424d5`; use the README setup.
 > No PyPI release was created. Legacy cloud instructions below are historical.
 
 ## Historical project handoff
