@@ -1,26 +1,25 @@
 # HSF notebook maintenance notes
 
-> **Current checkpoint — 2026-12-21:** 72 lessons now have separate
-> implementation and use-case notebooks. All **144 notebooks passed**, producing
-> **1,399 code cells and 443 figures**; **25 runner/helper tests passed**.
-> [Final audit](reports/lesson-pairs-2026-12-21/summary.md),
+> **Current checkpoint — 2026-12-21:** The six-topic [technical pre-course](PRECOURSE.md)
+> is built from four existing pairs and two new pairs. **All 148 notebooks passed**
+> (1,427 code cells, 459 figures); **28 tests passed**.
+> [Execution audit](reports/technical-precourse-2026-12-21/summary.md),
 > [catalogue](INDEX.md), [reading guide](LESSONS.md).
+>
+> DICE stays in Chapter 8; carbon budgets stay in Chapter 9. Original cell sources
+> in all 136 main-course notebooks and all 166 data files are preserved. The
+> tutorial population example now lives in `00a_linear_models.ipynb`.
 >
 > QuantToolBox's numerical source is unchanged from `94424d5`; use the pinned
 > setup in [README.md](README.md#setup). No PyPI release was created.
-> Applied filenames and explicit part anchors remain valid. Method comparisons
-> are in `notebooks/hsf/implementations/`; scenario comparisons, provenance and
-> applied feasibility checks remain in the use cases. Shared definitions load at
-> their original execution positions using `_lesson_support.py`.
+> The course reading order is in `courses/technical.json`. Existing lesson
+> filenames and explicit part anchors remain valid.
 >
 > Original notebooks and guides are protected at
-> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-lesson-pairs-2026-12-21/`.
-> Initial exploratory reports and failed partial notebooks remain local.
-> Research artifacts and previous recovery material were not changed.
->
-> The legacy cloud paths and workflow instructions below are historical and do
-> not override the current workspace or user authorization. Current work is
-> tracked in [CHAPTERS.md](CHAPTERS.md#follow-up-plan-2026-12-20).
+> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-technical-precourse-2026-12-21/`.
+> Earlier recovery material, exploratory failures and research artifacts remain
+> in place. The legacy cloud instructions below are historical and do not
+> override the current workspace or user authorization.
 
 ## Historical project handoff
 

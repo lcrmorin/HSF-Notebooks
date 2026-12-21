@@ -1,0 +1,101 @@
+{
+  "title": "Technical pre-course",
+  "modules": [
+    {
+      "id": "foundations",
+      "title": "Numerical foundations",
+      "stem": "00_tutorial",
+      "prerequisites": [],
+      "outcomes": [
+        "Read array shapes and use matrix products.",
+        "Solve a linear system and interpret conditioning.",
+        "Build and check a small data-analysis workflow."
+      ],
+      "order": 1,
+      "use_case": "notebooks/hsf/00_tutorial.ipynb",
+      "implementation": "notebooks/hsf/implementations/00_tutorial.ipynb"
+    },
+    {
+      "id": "linear-models",
+      "title": "Linear models",
+      "stem": "00a_linear_models",
+      "prerequisites": [
+        "foundations"
+      ],
+      "outcomes": [
+        "Build a design matrix with an explicit intercept.",
+        "Interpret least-squares residuals and inverse-variance weights.",
+        "Distinguish a fitted curve from reliable extrapolation."
+      ],
+      "order": 2,
+      "use_case": "notebooks/hsf/00a_linear_models.ipynb",
+      "implementation": "notebooks/hsf/implementations/00a_linear_models.ipynb"
+    },
+    {
+      "id": "regularization",
+      "title": "Ridge, Lasso and ElasticNet",
+      "stem": "15b_lasso_regularization_path",
+      "prerequisites": [
+        "linear-models"
+      ],
+      "outcomes": [
+        "Explain L1 and L2 penalties and their scaling.",
+        "Read coefficient paths and algorithm convergence.",
+        "Tune a pipeline using training-only preprocessing."
+      ],
+      "order": 3,
+      "use_case": "notebooks/hsf/15b_lasso_regularization_path.ipynb",
+      "implementation": "notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb"
+    },
+    {
+      "id": "classification",
+      "title": "Logistic regression and SVM",
+      "stem": "15d_svm_margins_and_duality",
+      "prerequisites": [
+        "linear-models"
+      ],
+      "outcomes": [
+        "Distinguish probabilities, scores and class decisions.",
+        "Interpret log loss, hinge loss, margins and dual weights.",
+        "Use a separate test split and explain threshold trade-offs."
+      ],
+      "order": 4,
+      "use_case": "notebooks/hsf/15d_svm_margins_and_duality.ipynb",
+      "implementation": "notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb"
+    },
+    {
+      "id": "optimization",
+      "title": "Constrained optimization: LP and QP",
+      "stem": "15c_linear_programming_duality",
+      "prerequisites": [
+        "foundations"
+      ],
+      "outcomes": [
+        "Write an objective, constraints and bounds.",
+        "Check feasibility and distinguish it from optimality.",
+        "Interpret LP duality and solve repeated convex QPs."
+      ],
+      "order": 5,
+      "use_case": "notebooks/hsf/15c_linear_programming_duality.ipynb",
+      "implementation": "notebooks/hsf/implementations/15c_linear_programming_duality.ipynb"
+    },
+    {
+      "id": "numerical-methods",
+      "title": "Roots, interpolation, integration and ODEs",
+      "stem": "00b_numerical_methods",
+      "prerequisites": [
+        "foundations"
+      ],
+      "outcomes": [
+        "Choose a bracket and check a root residual.",
+        "Separate interpolation assumptions from integration accuracy.",
+        "Check ODE solver status, convergence and physical bounds."
+      ],
+      "order": 6,
+      "use_case": "notebooks/hsf/00b_numerical_methods.ipynb",
+      "implementation": "notebooks/hsf/implementations/00b_numerical_methods.ipynb"
+    }
+  ],
+  "main_course": "INDEX.md#main-hsf-course",
+  "dice_course": "notebooks/hsf/08h_dice_calibration_building_blocks.ipynb"
+}

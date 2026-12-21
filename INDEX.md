@@ -1,6 +1,6 @@
 # Notebook index
 
-72 lessons, each with a separate implementation and use-case notebook, covering the *Handbook of Sustainable Finance*. Choose **Implementation** to study methods and numerical checks, or **Use case**
+74 lessons (six pre-course topics and 68 main-course topics), each with a separate implementation and use-case notebook, covering the *Handbook of Sustainable Finance*. Choose **Implementation** to study methods and numerical checks, or **Use case**
 for data, scenarios and interpretation. Run either notebook from top to bottom in
 its own kernel. See [how the pairs work](LESSONS.md). Combined letter codes identify related topics taught in one
 lesson; part labels keep the book's topic codes and exercise numbers.
@@ -9,11 +9,30 @@ The [package source catalogue](https://github.com/lcrmorin/QuantToolBox/blob/mai
 lists MATLAB source files and their Python package or example destinations.
 
 
+## Technical pre-course
+
+Start with the [pre-course reading guide](PRECOURSE.md) for prerequisites, learning goals and exercises.
+
+| Order | Topic | Implementation | Use case |
+|---|---|---|---|
+| 1 | Numerical foundations | [Methods and checks](notebooks/hsf/implementations/00_tutorial.ipynb) | [Examples and interpretation](notebooks/hsf/00_tutorial.ipynb) |
+| 2 | Linear models | [Methods and checks](notebooks/hsf/implementations/00a_linear_models.ipynb) | [Examples and interpretation](notebooks/hsf/00a_linear_models.ipynb) |
+| 3 | Ridge, Lasso and ElasticNet | [Methods and checks](notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb) | [Examples and interpretation](notebooks/hsf/15b_lasso_regularization_path.ipynb) |
+| 4 | Logistic regression and SVM | [Methods and checks](notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb) | [Examples and interpretation](notebooks/hsf/15d_svm_margins_and_duality.ipynb) |
+| 5 | Constrained optimization: LP and QP | [Methods and checks](notebooks/hsf/implementations/15c_linear_programming_duality.ipynb) | [Examples and interpretation](notebooks/hsf/15c_linear_programming_duality.ipynb) |
+| 6 | Roots, interpolation, integration and ODEs | [Methods and checks](notebooks/hsf/implementations/00b_numerical_methods.ipynb) | [Examples and interpretation](notebooks/hsf/00b_numerical_methods.ipynb) |
+
+<a id="main-hsf-course"></a>
+
+## Main HSF course
+
+DICE and carbon-budget applications remain in their original chapters. Chapter 0 and the method lessons in Chapter 15 below are references to the pre-course, not additional lessons.
+
 ## Chapter 0
 
 | Lesson | Implementation | Use case |
 |---|---|---|
-| Chapter 0 — Python tutorial | [Methods and checks](notebooks/hsf/implementations/00_tutorial.ipynb) | [Scenarios and results](notebooks/hsf/00_tutorial.ipynb) |
+| Numerical foundations (pre-course) | [Methods and checks](notebooks/hsf/implementations/00_tutorial.ipynb) | [Scenarios and results](notebooks/hsf/00_tutorial.ipynb) |
 
 ## Chapter 1
 
@@ -146,9 +165,9 @@ lists MATLAB source files and their Python package or example destinations.
 | Lesson | Implementation | Use case |
 |---|---|---|
 | 15a — Copula Functions, Diagrams and NORTA | [Methods and checks](notebooks/hsf/implementations/15a_copula_functions_and_diagrams.ipynb) | [Scenarios and results](notebooks/hsf/15a_copula_functions_and_diagrams.ipynb) |
-| 15b — Lasso paths, CCD and ADMM convergence | [Methods and checks](notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb) | [Scenarios and results](notebooks/hsf/15b_lasso_regularization_path.ipynb) |
-| 15c — Linear Programming and Duality | [Methods and checks](notebooks/hsf/implementations/15c_linear_programming_duality.ipynb) | [Scenarios and results](notebooks/hsf/15c_linear_programming_duality.ipynb) |
-| 15d — SVM margins and duality | [Methods and checks](notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb) | [Scenarios and results](notebooks/hsf/15d_svm_margins_and_duality.ipynb) — explicit primal/dual teaching models compared with the general library adapter |
+| 15b — Ridge, Lasso and ElasticNet (pre-course) | [Methods and checks](notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb) | [Scenarios and results](notebooks/hsf/15b_lasso_regularization_path.ipynb) |
+| 15c — LP/QP optimization and duality (pre-course) | [Methods and checks](notebooks/hsf/implementations/15c_linear_programming_duality.ipynb) | [Scenarios and results](notebooks/hsf/15c_linear_programming_duality.ipynb) |
+| 15d — Logistic regression and SVM (pre-course) | [Methods and checks](notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb) | [Scenarios and results](notebooks/hsf/15d_svm_margins_and_duality.ipynb) — explicit primal/dual teaching models compared with the general library adapter |
 
 ## Chapter 16
 

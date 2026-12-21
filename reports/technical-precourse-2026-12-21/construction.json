@@ -1,0 +1,24 @@
+{
+  "baseline_backup": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-technical-precourse-2026-12-21",
+  "reused_pairs": [
+    "00_tutorial",
+    "15b_lasso_regularization_path",
+    "15c_linear_programming_duality",
+    "15d_svm_margins_and_duality"
+  ],
+  "added_pairs": [
+    "00a_linear_models",
+    "00b_numerical_methods"
+  ],
+  "moved_population_example": {
+    "from": "notebooks/hsf/implementations/00_tutorial.ipynb",
+    "to": "notebooks/hsf/00a_linear_models.ipynb",
+    "original_cell_ids": [
+      "6c23640c",
+      "a51aaa04",
+      "8e1d686d",
+      "84b120bf"
+    ]
+  },
+  "main_course_changes": "Prerequisite navigation only; no changes to original code cells or domain explanations."
+}

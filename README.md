@@ -11,8 +11,10 @@ redistribution is permitted; each lesson identifies its data sources and omissio
 
 ## Navigation
 
-The collection contains **72 lessons in 144 notebooks**: one implementation and one
-use case per lesson. Start with the [notebook index](INDEX.md),
+The collection contains **74 lessons in 148 notebooks**: one implementation and one
+use case per lesson. Start with the six-topic [technical pre-course](PRECOURSE.md)
+for numerical foundations, linear models, regularization, classification,
+optimization and numerical methods. Then use the [notebook index](INDEX.md),
 which lists each lesson and the original section codes combined within merged lessons.
 Merged lessons retain local exercise numbers and part links. See [how the pairs work](LESSONS.md)
 for the distinction between method comparisons and applied scenarios.
@@ -21,7 +23,7 @@ for the distinction between method comparisons and applied scenarios.
 
 ```
 notebooks/
-  hsf/          use cases grouped by HSF chapter; 00 = tutorial.
+  hsf/          use cases grouped by HSF chapter; see PRECOURSE.md for the technical route.
     implementations/  paired methods, derivations and numerical checks.
                 Letters identify topics; combined letters identify merged
                 lessons (for example, 13ef combines baseline and stressed transitions).
@@ -78,6 +80,17 @@ jupyter lab
 ```
 
 ## Execution audit
+
+The [technical pre-course audit](reports/technical-precourse-2026-12-21/summary.md)
+passes **148/148 notebooks: 74 implementation companions and 74 use cases**,
+with **1,427 executed code cells and 459 PNG figures**.
+All **28 runner/helper/navigation tests** pass. There are no notebook errors or
+stderr outputs. All 166 data files and original main-course cell sources remain
+unchanged; prerequisite navigation connects the main course to the six-topic
+pre-course. DICE remains in Chapter 8. The report records exact source and kernel
+versions and links the package's current/minimum test and example checks.
+
+### Previous lesson-pair audit: 144 notebooks
 
 The [lesson-pair audit](reports/lesson-pairs-2026-12-21/summary.md) passes
 **144/144 notebooks: 72 implementation companions and 72 use cases**, with

@@ -1,0 +1,18 @@
+{
+  "lesson_pairs": 74,
+  "precourse_pairs": 6,
+  "main_course_pairs": 68,
+  "notebooks_passed": 148,
+  "code_cells": 1427,
+  "figures": 459,
+  "stderr_outputs": 0,
+  "notebook_tests_passed": 28,
+  "data_files_unchanged": 166,
+  "main_course_notebooks_original_cells_preserved": 136,
+  "existing_precourse_code_cells_preserved": 54,
+  "source_hashes_match_saved_notebooks": true,
+  "package_source_sha256": [
+    "1ecc4ea43f3975ffaa5d6ec1e0727be0fabf11fc9e59e2eaad9d88e4521725ef"
+  ],
+  "recovery_files_verified": 149
+}

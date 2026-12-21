@@ -1,6 +1,6 @@
 # Implementation and use-case notebooks
 
-Each of the 72 lessons has two notebooks, listed side by side in the
+Each of the 74 lessons has two notebooks, listed side by side in the
 [catalogue](INDEX.md). The existing filenames remain the use cases, so links to
 lessons and their original part anchors still work.
 
@@ -14,6 +14,10 @@ carbon budgets, comparing emissions pathways and interpreting cumulative-emissio
 plots stay in the carbon-budget use case. Comparing quadrature with an analytical
 integral belongs in its implementation companion. Portfolio feasibility checks,
 accounting identities and probability bounds stay close to the applied result.
+
+Begin with the six-topic [technical pre-course](PRECOURSE.md) when you need the
+foundations. Each main-course pair links to relevant prerequisites. DICE stays
+in Chapter 8; carbon-budget integration stays in Chapter 9.
 
 ## Reading a lesson
 
@@ -47,7 +51,7 @@ case may need its companion and `_lesson_support.py`, as well as `data/`.
 From the repository root, using the environment described in the [README](README.md):
 
 ```bash
-# Both notebooks for every lesson (144 notebooks).
+# Both notebooks for every lesson (148 notebooks).
 python scripts/execute_notebooks.py --kernel hsf-notebooks
 
 # Both notebooks for a single lesson.
