@@ -12,7 +12,8 @@ import nbformat
 import pytest
 
 SPEC = importlib.util.spec_from_file_location(
-    "execute_notebooks", Path(__file__).resolve().parents[1] / "scripts" / "execute_notebooks.py"
+    "execute_notebooks",
+    Path(__file__).resolve().parents[1] / "scripts" / "execute_notebooks.py",
 )
 runner = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(runner)
@@ -71,7 +72,11 @@ def _notebook(path, *sources):
                 nbformat.v4.new_code_cell(
                     source,
                     execution_count=42,
-                    outputs=[nbformat.v4.new_output("stream", name="stdout", text="old output\n")],
+                    outputs=[
+                        nbformat.v4.new_output(
+                            "stream", name="stdout", text="old output\n"
+                        )
+                    ],
                 )
                 for source in sources
             ],
@@ -135,7 +140,9 @@ print(json.dumps(dict(toolbox=str(Path(quanttoolbox.__file__).resolve()),
     environment = result["environment"]
     executed = nbformat.read(lesson, as_version=4)
     payload = json.loads(executed.cells[1].outputs[0].text)
-    expected = str((runner.DEFAULT_TOOLBOX_SOURCE / "quanttoolbox" / "__init__.py").resolve())
+    expected = str(
+        (runner.DEFAULT_TOOLBOX_SOURCE / "quanttoolbox" / "__init__.py").resolve()
+    )
     assert environment["verified"] is True
     assert environment["quanttoolbox_source"] == payload["toolbox"] == expected
     assert environment["executable"] == payload["executable"] == sys.executable
@@ -153,14 +160,22 @@ print(json.dumps(dict(toolbox=str(Path(quanttoolbox.__file__).resolve()),
     assert all(runner.ENVIRONMENT_MIME not in str(cell) for cell in executed.cells)
 
 
-def test_failed_bootstrap_preserves_original_and_does_not_run_lesson(tmp_path, kernel_factory):
+def test_failed_bootstrap_preserves_original_and_does_not_run_lesson(
+    tmp_path, kernel_factory
+):
     source = tmp_path / "broken-toolbox" / "src"
     package = source / "quanttoolbox"
     package.mkdir(parents=True)
-    (package / "__init__.py").write_text('raise RuntimeError("broken local checkout")\n')
+    (package / "__init__.py").write_text(
+        'raise RuntimeError("broken local checkout")\n'
+    )
     lesson, marker = tmp_path / "lesson.ipynb", tmp_path / "must-not-exist.txt"
-    original = _notebook(lesson, f"from pathlib import Path\nPath({str(marker)!r}).touch()")
-    result = runner.run_notebook(lesson, kernel_factory(), 30, tmp_path / "reports", source)
+    original = _notebook(
+        lesson, f"from pathlib import Path\nPath({str(marker)!r}).touch()"
+    )
+    result = runner.run_notebook(
+        lesson, kernel_factory(), 30, tmp_path / "reports", source
+    )
     assert result["status"] == "failed"
     assert result["error_stage"] == "bootstrap"
     assert "broken local checkout" in result["error"]
@@ -175,10 +190,14 @@ def test_failed_bootstrap_preserves_original_and_does_not_run_lesson(tmp_path, k
     assert all(runner.ENVIRONMENT_MIME not in str(cell) for cell in partial.cells)
 
 
-def test_preloaded_release_is_rejected_instead_of_claiming_local_source(tmp_path, kernel_factory):
+def test_preloaded_release_is_rejected_instead_of_claiming_local_source(
+    tmp_path, kernel_factory
+):
     lesson = tmp_path / "lesson.ipynb"
     original = _notebook(lesson, "print('must not run')")
-    result = runner.run_notebook(lesson, kernel_factory(preload=True), 30, tmp_path / "reports")
+    result = runner.run_notebook(
+        lesson, kernel_factory(preload=True), 30, tmp_path / "reports"
+    )
     assert result["status"] == "failed"
     assert result["error_stage"] == "bootstrap"
     assert "Expected local toolbox" in result["error"]
@@ -188,7 +207,9 @@ def test_preloaded_release_is_rejected_instead_of_claiming_local_source(tmp_path
     assert result["executed_cells"] == 0
 
 
-def test_lesson_error_preserves_original_and_saves_partial_outputs(tmp_path, kernel_factory):
+def test_lesson_error_preserves_original_and_saves_partial_outputs(
+    tmp_path, kernel_factory
+):
     lesson = tmp_path / "lesson.ipynb"
     original = _notebook(
         lesson,
@@ -228,7 +249,8 @@ path.write_bytes(path.read_bytes() + b'\\n')""",
 
 
 @pytest.mark.parametrize(
-    "option,value", [("--jobs", "0"), ("--jobs", "-1"), ("--timeout", "0"), ("--timeout", "-1")]
+    "option,value",
+    [("--jobs", "0"), ("--jobs", "-1"), ("--timeout", "0"), ("--timeout", "-1")],
 )
 def test_nonpositive_execution_limits_are_rejected(option, value):
     with pytest.raises(SystemExit) as exc:
@@ -246,7 +268,9 @@ def test_source_hash_ignores_outputs_but_detects_edits():
     notebook = nbformat.v4.new_notebook(cells=[nbformat.v4.new_code_cell("1 + 1")])
     before = runner._source_hash(notebook)
     notebook.cells[0].execution_count = 1
-    notebook.cells[0].outputs = [nbformat.v4.new_output("stream", name="stdout", text="2\n")]
+    notebook.cells[0].outputs = [
+        nbformat.v4.new_output("stream", name="stdout", text="2\n")
+    ]
     notebook.cells[0].metadata["execution"] = {"iopub.status.busy": "timestamp"}
     assert runner._source_hash(notebook) == before
     notebook.cells[0].source = "1 + 2"
@@ -270,11 +294,89 @@ def test_atomic_write_failure_keeps_previous_report(tmp_path, monkeypatch):
 def test_summary_does_not_misrepresent_different_kernel_environments():
     report = {
         "results": [
-            {"environment": {"python": "first", "executable": "/first", "packages": {}}},
-            {"environment": {"python": "second", "executable": "/second", "packages": {}}},
+            {
+                "environment": {
+                    "python": "first",
+                    "executable": "/first",
+                    "packages": {},
+                }
+            },
+            {
+                "environment": {
+                    "python": "second",
+                    "executable": "/second",
+                    "packages": {},
+                }
+            },
         ]
     }
     runner._update_kernel_summary(report)
     assert report["python"] is None
     assert report["executable"] is None
     assert report["packages"] == {}
+
+
+def test_pair_discovery_preserves_kind_and_unique_report_labels(tmp_path, monkeypatch):
+    monkeypatch.setattr(runner, "ROOT", tmp_path)
+    root = tmp_path / "notebooks/hsf"
+    _notebook(root / "01_example.ipynb", "x = 1")
+    _notebook(root / "implementations/01_example.ipynb", "x = 2")
+    _notebook(root / "02_example.ipynb", "x = 3")
+    paths = runner._discover_notebooks(["01*"], "both")
+    assert [runner._notebook_label(p) for p in paths] == [
+        "01_example.ipynb",
+        "implementations/01_example.ipynb",
+    ]
+    assert runner._discover_notebooks(["01*"], "use-case") == [
+        root / "01_example.ipynb"
+    ]
+    assert runner._discover_notebooks(["01*"], "implementation") == [
+        root / "implementations/01_example.ipynb"
+    ]
+
+
+def test_dependency_hashes_ignore_outputs_but_detect_helper_edits(
+    tmp_path, monkeypatch
+):
+    monkeypatch.setattr(runner, "ROOT", tmp_path)
+    root = tmp_path / "notebooks/hsf"
+    path = root / "lesson.ipynb"
+    companion = root / "implementations/lesson.ipynb"
+    _notebook(path, "value = 1")
+    _notebook(companion, "def helper():\n    return 1")
+    support = root / "_lesson_support.py"
+    support.write_text("# loader\n")
+    before = runner._lesson_dependencies(path)
+    notebook = nbformat.read(companion, as_version=4)
+    notebook.cells[1].outputs = []
+    nbformat.write(notebook, companion)
+    assert runner._lesson_dependencies(path) == before
+    notebook.cells[1].source = "def helper():\n    return 2"
+    nbformat.write(notebook, companion)
+    assert runner._lesson_dependencies(path) != before
+    support.write_text("# changed loader\n")
+    assert all(
+        runner._lesson_dependencies(path)[key] != value for key, value in before.items()
+    )
+
+
+def test_helper_edit_during_execution_preserves_saved_outputs(
+    tmp_path, monkeypatch, kernel_factory
+):
+    monkeypatch.setattr(runner, "ROOT", tmp_path)
+    root = tmp_path / "notebooks/hsf"
+    lesson = root / "lesson.ipynb"
+    companion = root / "implementations/lesson.ipynb"
+    _notebook(companion, "def helper():\n    return 1")
+    support = root / "_lesson_support.py"
+    support.write_text("# original loader\n")
+    original = _notebook(
+        lesson,
+        f"from pathlib import Path\nPath({str(support)!r}).write_text('# edited loader\\n')",
+    )
+    result = runner.run_notebook(lesson, kernel_factory(), 30, tmp_path / "reports")
+    assert result["status"] == "failed"
+    assert result["error_stage"] == "save"
+    assert "implementation changed" in result["error"]
+    assert lesson.read_bytes() == original
+    assert support.read_text() == "# edited loader\n"

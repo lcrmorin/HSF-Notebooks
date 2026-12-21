@@ -1,0 +1,128 @@
+{
+  "started_at": "2026-12-21T11:14:04.151400+00:00",
+  "controller": {
+    "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+    "executable": "/tmp/hsf-fix-env/bin/python",
+    "packages": {
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0"
+    }
+  },
+  "environment_source": "kernel",
+  "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "executable": "/tmp/hsf-fix-env/bin/python",
+  "quanttoolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.0",
+    "pandas": "3.0.5",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "openpyxl": "3.1.5",
+    "xlrd": "2.0.2",
+    "csaps": "1.3.3",
+    "scikit-learn": "1.9.1",
+    "pyproj": "3.7.2",
+    "basemap": "2.0.0",
+    "cvxpy": "1.9.2",
+    "qpsolvers": "4.13.0",
+    "statsmodels": "0.14.6"
+  },
+  "expected_toolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+  "previous_report": null,
+  "kernel": "hsf-fix",
+  "timeout_seconds_per_cell": 1200,
+  "results": [
+    {
+      "notebook": "15b_lasso_regularization_path.ipynb",
+      "status": "passed",
+      "error": null,
+      "environment": {
+        "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+        "executable": "/tmp/hsf-fix-env/bin/python",
+        "cwd": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf",
+        "expected_toolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source_sha256": "1ecc4ea43f3975ffaa5d6ec1e0727be0fabf11fc9e59e2eaad9d88e4521725ef",
+        "toolbox_hash_scope": "quanttoolbox/**/*.py",
+        "packages": {
+          "numpy": "2.3.5",
+          "scipy": "1.18.0",
+          "pandas": "3.0.5",
+          "matplotlib": "3.10.9",
+          "nbformat": "5.11.1",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0",
+          "openpyxl": "3.1.5",
+          "xlrd": "2.0.2",
+          "csaps": "1.3.3",
+          "scikit-learn": "1.9.1",
+          "pyproj": "3.7.2",
+          "basemap": "2.0.0",
+          "cvxpy": "1.9.2",
+          "qpsolvers": "4.13.0",
+          "statsmodels": "0.14.6"
+        },
+        "verified": true
+      },
+      "source_sha256_before": "28fdcc958c6a5f415cfdfa942a6c01bef13098b49b74b592d98bdf59143a480e",
+      "source_sha256_after": "28fdcc958c6a5f415cfdfa942a6c01bef13098b49b74b592d98bdf59143a480e",
+      "lesson_dependencies": {
+        "notebooks/hsf/implementations/15b_lasso_regularization_path.ipynb": "7c98faea6a3acf48d3a4365fedaea9be3d450aba9e61d92ef79f4882110d99cb",
+        "notebooks/hsf/_lesson_support.py": "0c0b82fe595986abdb805e02bec391e102ea99e88612082eb89526e26c6f6e30"
+      },
+      "seconds": 2.5,
+      "code_cells": 1,
+      "executed_cells": 1,
+      "stderr": [],
+      "figures": 1
+    },
+    {
+      "notebook": "15d_svm_margins_and_duality.ipynb",
+      "status": "passed",
+      "error": null,
+      "environment": {
+        "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+        "executable": "/tmp/hsf-fix-env/bin/python",
+        "cwd": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf",
+        "expected_toolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source_sha256": "1ecc4ea43f3975ffaa5d6ec1e0727be0fabf11fc9e59e2eaad9d88e4521725ef",
+        "toolbox_hash_scope": "quanttoolbox/**/*.py",
+        "packages": {
+          "numpy": "2.3.5",
+          "scipy": "1.18.0",
+          "pandas": "3.0.5",
+          "matplotlib": "3.10.9",
+          "nbformat": "5.11.1",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0",
+          "openpyxl": "3.1.5",
+          "xlrd": "2.0.2",
+          "csaps": "1.3.3",
+          "scikit-learn": "1.9.1",
+          "pyproj": "3.7.2",
+          "basemap": "2.0.0",
+          "cvxpy": "1.9.2",
+          "qpsolvers": "4.13.0",
+          "statsmodels": "0.14.6"
+        },
+        "verified": true
+      },
+      "source_sha256_before": "c7840b1b062a33660e22035c9f21eacd0b7b80a35abec1777102f0752a8973d7",
+      "source_sha256_after": "c7840b1b062a33660e22035c9f21eacd0b7b80a35abec1777102f0752a8973d7",
+      "lesson_dependencies": {
+        "notebooks/hsf/implementations/15d_svm_margins_and_duality.ipynb": "ce5aea1ab472adbfd63904c11576600a90ed3902368c5801b2284de6f259a116",
+        "notebooks/hsf/_lesson_support.py": "0c0b82fe595986abdb805e02bec391e102ea99e88612082eb89526e26c6f6e30"
+      },
+      "seconds": 2.79,
+      "code_cells": 1,
+      "executed_cells": 1,
+      "stderr": [],
+      "figures": 1
+    }
+  ],
+  "finished_at": "2026-12-21T11:14:06.946207+00:00"
+}

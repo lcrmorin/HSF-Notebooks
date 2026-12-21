@@ -1,26 +1,26 @@
 # HSF notebook maintenance notes
 
-> **Current publication checkpoint — 2026-12-21:**
-> [72/72 notebooks passed](reports/replacements-2026-12-20/all-notebooks.json),
-> with 949 code cells and 435 figures. Dedicated Lasso (15b) and
-> [SVM (15d)](notebooks/hsf/15d_svm_margins_and_duality.ipynb) lessons retain explicit
-> algorithms and compare them with general-use library APIs.
-> [The replacement report](reports/replacements-2026-12-20/notebook-changes.md)
-> records the source hashes, numerical changes and checks.
+> **Current checkpoint — 2026-12-21:** 72 lessons now have separate
+> implementation and use-case notebooks. All **144 notebooks passed**, producing
+> **1,399 code cells and 443 figures**; **25 runner/helper tests passed**.
+> [Final audit](reports/lesson-pairs-2026-12-21/summary.md),
+> [catalogue](INDEX.md), [reading guide](LESSONS.md).
 >
-> Use the current package `main` checkout and its `sklearn` extra, following
-> [README setup](README.md#setup). Repository publication does not imply that
-> the published PyPI release contains these additions. Current work is tracked in
-> [CHAPTERS.md](CHAPTERS.md#follow-up-plan-2026-12-20) and
-> [the package work plan](https://github.com/lcrmorin/QuantToolBox/blob/main/docs/migration_map.md#current-package-work-plan-2026-12-20).
-> Research protocols and pilot outputs remain separately owned local material,
-> outside the package/teaching publication.
+> QuantToolBox's numerical source is unchanged from `94424d5`; use the pinned
+> setup in [README.md](README.md#setup). No PyPI release was created.
+> Applied filenames and explicit part anchors remain valid. Method comparisons
+> are in `notebooks/hsf/implementations/`; scenario comparisons, provenance and
+> applied feasibility checks remain in the use cases. Shared definitions load at
+> their original execution positions using `_lesson_support.py`.
 >
-> Successive consolidations reduced 83 lessons to 71; the added SVM lesson brings the total to 72.
-> Read [INDEX.md](INDEX.md) for active filenames. Earlier execution snapshots remain
-> in [the audit history](README.md#execution-audit). The legacy cloud paths,
-> workflow instructions and outstanding-commit list below are historical;
-> they do not describe the current workspace or override current user instructions.
+> Original notebooks and guides are protected at
+> `/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-lesson-pairs-2026-12-21/`.
+> Initial exploratory reports and failed partial notebooks remain local.
+> Research artifacts and previous recovery material were not changed.
+>
+> The legacy cloud paths and workflow instructions below are historical and do
+> not override the current workspace or user authorization. Current work is
+> tracked in [CHAPTERS.md](CHAPTERS.md#follow-up-plan-2026-12-20).
 
 ## Historical project handoff
 

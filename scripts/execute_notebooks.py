@@ -53,10 +53,58 @@ PACKAGES = (
 
 def _source_hash(notebook):
     """Hash cell types and source text, independently of outputs and timing."""
-    sources = [{"cell_type": cell.cell_type, "source": cell.source} for cell in notebook.cells]
+    sources = [
+        {"cell_type": cell.cell_type, "source": cell.source} for cell in notebook.cells
+    ]
     return hashlib.sha256(
         json.dumps(sources, sort_keys=True, ensure_ascii=False).encode("utf-8")
     ).hexdigest()
+
+
+def _lesson_dependencies(path):
+    """Record the helper source that a paired use case can execute."""
+    root = ROOT / "notebooks" / "hsf"
+    if path.parent != root.resolve():
+        return {}
+    companion = root / "implementations" / path.name
+    support = root / "_lesson_support.py"
+    if not companion.is_file():
+        return {}
+    return {
+        str(companion.relative_to(ROOT)): _source_hash(
+            nbformat.read(companion, as_version=4)
+        ),
+        str(support.relative_to(ROOT)): hashlib.sha256(
+            support.read_bytes()
+        ).hexdigest(),
+    }
+
+
+def _notebook_label(path):
+    try:
+        return path.relative_to((ROOT / "notebooks" / "hsf").resolve()).as_posix()
+    except ValueError:
+        return path.name
+
+
+def _discover_notebooks(patterns, kind):
+    root = ROOT / "notebooks" / "hsf"
+    paths = {
+        path for pattern in patterns for path in root.glob(pattern) if path.is_file()
+    }
+    if kind != "use-case":
+        paths.update(
+            path
+            for pattern in patterns
+            for path in (root / "implementations").glob(pattern)
+            if path.is_file()
+        )
+    return sorted(
+        path
+        for path in paths
+        if path.suffix == ".ipynb"
+        and (kind == "both" or (path.parent == root) == (kind == "use-case"))
+    )
 
 
 def _atomic_write(path, text):
@@ -145,7 +193,9 @@ def _bootstrap_cell(toolbox_source):
 class _ProvenanceNotebookClient(NotebookClient):
     """Keep the transient bootstrap out of the lesson's execution history."""
 
-    async def async_execute_cell(self, cell, cell_index, execution_count=None, store_history=True):
+    async def async_execute_cell(
+        self, cell, cell_index, execution_count=None, store_history=True
+    ):
         if cell_index == 0:
             result = await super().async_execute_cell(
                 cell, cell_index, execution_count=execution_count, store_history=False
@@ -153,7 +203,10 @@ class _ProvenanceNotebookClient(NotebookClient):
             self.code_cells_executed = 0
             return result
         return await super().async_execute_cell(
-            cell, cell_index, execution_count=execution_count, store_history=store_history
+            cell,
+            cell_index,
+            execution_count=execution_count,
+            store_history=store_history,
         )
 
 
@@ -165,18 +218,21 @@ def _kernel_environment(bootstrap):
     return None
 
 
-def run_notebook(path, kernel, timeout, report_dir, toolbox_source=DEFAULT_TOOLBOX_SOURCE):
+def run_notebook(
+    path, kernel, timeout, report_dir, toolbox_source=DEFAULT_TOOLBOX_SOURCE
+):
     start = time.monotonic()
     path, report_dir = Path(path).resolve(), Path(report_dir).resolve()
     toolbox_source = Path(toolbox_source).resolve()
     notebook, bootstrap, original = None, None, None
     result = {
-        "notebook": path.name,
+        "notebook": _notebook_label(path),
         "status": "passed",
         "error": None,
         "environment": None,
         "source_sha256_before": None,
         "source_sha256_after": None,
+        "lesson_dependencies": None,
     }
     stage = "load"
     try:
@@ -184,6 +240,7 @@ def run_notebook(path, kernel, timeout, report_dir, toolbox_source=DEFAULT_TOOLB
         notebook = nbformat.reads(original.decode("utf-8"), as_version=4)
         nbformat.validate(notebook)
         result["source_sha256_before"] = _source_hash(notebook)
+        result["lesson_dependencies"] = _lesson_dependencies(path)
         for cell in notebook.cells:
             if cell.cell_type == "code":
                 cell.outputs = []
@@ -208,7 +265,13 @@ def run_notebook(path, kernel, timeout, report_dir, toolbox_source=DEFAULT_TOOLB
         stage = "save"
         nbformat.validate(notebook)
         if path.read_bytes() != original:
-            raise RuntimeError("Notebook changed during execution; original left untouched")
+            raise RuntimeError(
+                "Notebook changed during execution; original left untouched"
+            )
+        if _lesson_dependencies(path) != result["lesson_dependencies"]:
+            raise RuntimeError(
+                "Lesson implementation changed during execution; original left untouched"
+            )
         _atomic_write(path, nbformat.writes(notebook))
     except Exception as exc:  # noqa: BLE001 - record failures and continue the batch
         result["status"] = "failed"
@@ -257,8 +320,15 @@ def _update_kernel_summary(report):
     """Retain legacy summary keys only when all recorded kernels agree."""
     environments = [item["environment"] for item in report["results"]]
     for key in ("python", "executable", "quanttoolbox_source", "packages"):
-        values = [environment.get(key) if environment else None for environment in environments]
-        report[key] = values[0] if values and all(value == values[0] for value in values) else None
+        values = [
+            environment.get(key) if environment else None
+            for environment in environments
+        ]
+        report[key] = (
+            values[0]
+            if values and all(value == values[0] for value in values)
+            else None
+        )
 
 
 def _positive_integer(value):
@@ -271,8 +341,13 @@ def _positive_integer(value):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pattern", nargs="+", default=["*.ipynb"])
+    parser.add_argument(
+        "--kind", choices=("both", "implementation", "use-case"), default="both"
+    )
     parser.add_argument("--jobs", type=_positive_integer, default=2)
-    parser.add_argument("--timeout", type=_positive_integer, default=600, help="Seconds per cell")
+    parser.add_argument(
+        "--timeout", type=_positive_integer, default=600, help="Seconds per cell"
+    )
     parser.add_argument("--kernel", default="python3")
     parser.add_argument(
         "--toolbox-source",
@@ -280,20 +355,15 @@ def main(argv=None):
         default=DEFAULT_TOOLBOX_SOURCE,
         help="Local toolbox src directory (default: absolute sibling QuantToolBox/src)",
     )
-    parser.add_argument("--report", type=Path, default=ROOT / "reports" / "notebook-execution.json")
+    parser.add_argument(
+        "--report", type=Path, default=ROOT / "reports" / "notebook-execution.json"
+    )
     args = parser.parse_args(argv)
     args.toolbox_source = args.toolbox_source.resolve()
     expected = args.toolbox_source / "quanttoolbox" / "__init__.py"
     if not expected.is_file():
         parser.error(f"Local toolbox checkout is missing: {expected}")
-    paths = sorted(
-        {
-            path
-            for pattern in args.pattern
-            for path in (ROOT / "notebooks" / "hsf").glob(pattern)
-            if path.is_file()
-        }
-    )
+    paths = _discover_notebooks(args.pattern, args.kind)
     if not paths:
         parser.error("No matching notebooks")
     args.report = args.report.resolve()

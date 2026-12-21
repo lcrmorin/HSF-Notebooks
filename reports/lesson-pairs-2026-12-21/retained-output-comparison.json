@@ -1,0 +1,24 @@
+{
+  "unchanged_source_cells": 698,
+  "identical_outputs": 695,
+  "different_outputs": [
+    {
+      "notebook": "08e_anthropogenic_temperature_carbon_budget.ipynb",
+      "cell": "a17be652"
+    },
+    {
+      "notebook": "16d_chap5_risk_and_health_economics.ipynb",
+      "cell": "9ab6a4ab"
+    },
+    {
+      "notebook": "11abc_tracking_error_objectives_and_optimization.ipynb",
+      "cell": "9e4ad754329a"
+    }
+  ],
+  "scope": "Same cell id and identical code source, matched across both sides of each pair. Changed source cells are excluded; numerical equality is not claimed for excluded cells.",
+  "reviewed_differences": {
+    "08e": "Same displayed tables; stdout is split into fewer stream messages.",
+    "16d": "The helper now presents one package PMF and expected count; three-algorithm columns moved to the companion. Probabilities agree with the independent checks.",
+    "11abc": "The moved norm-geometry figure has the same seeded points and dimensions; the independent companion uses visible top/right axes spines."
+  }
+}

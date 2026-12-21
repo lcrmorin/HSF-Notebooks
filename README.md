@@ -11,15 +11,18 @@ redistribution is permitted; each lesson identifies its data sources and omissio
 
 ## Navigation
 
-The collection contains **72 notebooks**. Start with the [notebook index](INDEX.md),
+The collection contains **72 lessons in 144 notebooks**: one implementation and one
+use case per lesson. Start with the [notebook index](INDEX.md),
 which lists each lesson and the original section codes combined within merged lessons.
-Merged notebooks have a contents list and retain local exercise numbers within each part.
+Merged lessons retain local exercise numbers and part links. See [how the pairs work](LESSONS.md)
+for the distinction between method comparisons and applied scenarios.
 
 ## Structure
 
 ```
 notebooks/
-  hsf/          lessons grouped by HSF chapter; 00 = tutorial.
+  hsf/          use cases grouped by HSF chapter; 00 = tutorial.
+    implementations/  paired methods, derivations and numerical checks.
                 Letters identify topics; combined letters identify merged
                 lessons (for example, 13ef combines baseline and stressed transitions).
 data/           small sample datasets a notebook reads directly (xlsx/csv);
@@ -39,8 +42,8 @@ result has been independently reproduced. See [`CHAPTERS.md`](CHAPTERS.md) for t
 chapter tracker and [current follow-up plan](CHAPTERS.md#follow-up-plan-2026-12-20).
 
 Shared calculations use `quanttoolbox`. Model-specific helpers and teaching
-algorithms remain in the notebooks. For example, lesson 16d compares independent
-Poisson-binomial implementations, so each calculation stays separate.
+algorithms live in the implementation companions. For example, lesson 16d compares
+independent Poisson-binomial algorithms there; its use case interprets the event-count distribution.
 
 ## Setup
 
@@ -76,7 +79,19 @@ jupyter lab
 
 ## Execution audit
 
-The latest [standard-statistics audit](reports/standard-statistics-2026-12-21/summary.md)
+The [lesson-pair audit](reports/lesson-pairs-2026-12-21/summary.md) passes
+**144/144 notebooks: 72 implementation companions and 72 use cases**, with
+**1,399 executed code cells and 443 PNG figures**. The runner/helper suite passes
+**25 tests**. All 166 data files, original applied filenames and explicit part
+anchors are preserved. No error outputs or notebook stderr were captured.
+
+Each kernel verified the pinned package source. The final validation records both
+the notebook source and any shared definitions it loads. Earlier audit snapshots
+below remain records of their own source versions.
+
+### Previous standard-statistics audit: 72 notebooks
+
+The [standard-statistics audit](reports/standard-statistics-2026-12-21/summary.md)
 passes **72/72 notebooks, 949 code cells and 435 PNG figures** against the new
 library adapters. Every kernel verified the same tested package source. No errors
 or notebook stderr were captured; cell sources and all 166 data files are unchanged.
@@ -107,7 +122,7 @@ outputs or captured notebook stderr. Every kernel verified the local package,
 and the report records the notebook cell sources used for that run. Existing warning filters remain;
 zero captured stderr does not establish that no warning was suppressed.
 
-The collection now has **72 notebooks**. Dedicated algorithm lessons remain
+At that audit, the collection had **72 notebooks**. Dedicated algorithm lessons remain
 separate from general-use estimators: [15b](notebooks/hsf/15b_lasso_regularization_path.ipynb)
 shows CCD/ADMM convergence and checks against the library Lasso adapter;
 [15d](notebooks/hsf/15d_svm_margins_and_duality.ipynb) compares explicit SVM primal/dual
@@ -217,7 +232,8 @@ to retain. Failed runs leave the original notebook intact and save a dated
 partial copy in `reports/failed/`. Edits made to a notebook while it runs
 are also preserved. Report writes are atomic; before replacing an existing
 report, the runner saves it as a dated `*.pre-run-*.json` file alongside it.
-Use `--pattern '04c*'` to rerun a lesson, `--jobs 1` to reduce memory use,
+Use `--pattern '04c*'` to rerun both notebooks for a lesson,
+`--kind implementation` or `--kind use-case` to choose one side, `--jobs 1` to reduce memory use,
 `--timeout 1200` to allow longer individual cells, or `--report` to keep a
 subset audit separate from the full report.
 
