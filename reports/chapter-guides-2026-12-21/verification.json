@@ -1,0 +1,53 @@
+{
+  "baseline_ref": "cf7dd4d698eef7ce6ec3ff3fe0ce92213e38d36e",
+  "chapter_introductions": 14,
+  "lesson_descriptions": 52,
+  "applied_exercises": [
+    {
+      "notebook": "notebooks/hsf/16a_chap2_esg_scoring.ipynb",
+      "number": "2.1",
+      "chapter": 2,
+      "anchor": "exercise-2-1",
+      "code_cells_and_outputs_unchanged": true
+    },
+    {
+      "notebook": "notebooks/hsf/16b_chap3_esg_investing.ipynb",
+      "number": "3.1",
+      "chapter": 3,
+      "anchor": "exercise-3-1",
+      "code_cells_and_outputs_unchanged": true
+    },
+    {
+      "notebook": "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb",
+      "number": "5.1",
+      "chapter": 5,
+      "anchor": "exercise-5-1",
+      "code_cells_and_outputs_unchanged": true
+    },
+    {
+      "notebook": "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb",
+      "number": "5.2",
+      "chapter": 5,
+      "anchor": "exercise-5-2",
+      "code_cells_and_outputs_unchanged": true
+    },
+    {
+      "notebook": "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb",
+      "number": "10.1",
+      "chapter": 10,
+      "anchor": "exercise-10-1",
+      "code_cells_and_outputs_unchanged": true
+    },
+    {
+      "notebook": "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb",
+      "number": "11.1",
+      "chapter": 11,
+      "anchor": "exercise-11-1",
+      "code_cells_and_outputs_unchanged": true
+    }
+  ],
+  "other_main_lessons_unchanged": 46,
+  "backup": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-chapter-guides-2026-12-21",
+  "course_tests_passed": 7,
+  "notebook_execution": "Not rerun: executable cells, execution metadata and saved outputs are identical to the validated baseline."
+}

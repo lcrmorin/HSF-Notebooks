@@ -15,10 +15,16 @@ python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '00*.ipynb'
 
 The runner records the actual kernel and package source, preserves failed runs
 separately, and refuses to overwrite a notebook edited during execution.
-The [current execution record](reports/main-course-editorial-2026-12-21/summary.md)
+The [most recent numerical execution record](reports/main-course-editorial-2026-12-21/summary.md)
 contains results and a manifest of retired or simplified material.
 The [migration catalogue](COURSE_MIGRATION.md) maps former file locations;
 [chapter maintenance](CHAPTERS.md) tracks remaining data and provenance work.
+
+## Chapter guides and exercise numbering
+
+The [editorial verification](reports/chapter-guides-2026-12-21/summary.md) records
+chapter introductions and the Chapter 16 exercise mapping. These changes affect
+Markdown and navigation only; executable cells and saved outputs are unchanged.
 
 ## Historical execution records
 

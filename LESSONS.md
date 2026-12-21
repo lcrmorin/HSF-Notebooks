@@ -11,7 +11,10 @@ Read the question and identify the inputs, units and assumptions before running
 the calculation. Run the notebook from top to bottom, then use its figures and
 tables to explain what changes across scenarios. Each main lesson ends with an exercise and a collapsible suggested answer.
 Try it before opening the answer. The applied exercise notebooks collect their
-worked problems after the setup.
+worked problems after the setup. They are collected in [Chapter 16](INDEX.md#chapter-16)
+and numbered by the chapter they practise: **Exercise 5.2** is the second applied
+exercise for Chapter 5. These numbers identify the longer applied exercises;
+the short end-of-lesson review questions are separate.
 
 Related topics may appear as named parts of one notebook. Each part states its own
 inputs; a fitted value in one part is not automatically an input to the next.
