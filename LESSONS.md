@@ -2,22 +2,21 @@
 
 Start with the [technical pre-course](PRECOURSE.md) if you need the numerical or
 statistical background. Each technical lesson combines explanations, algorithms,
-library use and worked examples. You can also open a [main-course lesson](INDEX.md#main-hsf-course)
+library use and worked examples. You can also open a [main-course chapter](README.md#main-hsf-course)
 directly and follow its prerequisite links when a method is unfamiliar.
 
-The course table places the main sequence beside optional extensions and longer
-exercises. Follow the main column in chapter order; return to the optional column
-for a specialist application or additional practice. DICE remains in the main
-Chapter 8 sequence.
+The main page introduces each chapter, with lesson links in reading order and
+optional extensions in the text. The separate [quick course table](INDEX.md)
+places the main sequence beside optional lessons and longer exercises.
 
 ## Working through a lesson
 
 Read the question and identify the inputs, units and assumptions before running
 the calculation. Run the notebook from top to bottom, then use its figures and
 tables to explain what changes across scenarios. Lessons end with short review questions and collapsible suggested answers.
-Try it before opening the answer. The applied exercise notebooks collect their
-worked problems after the setup. They appear alongside their related chapters in the table, with numbering
-explained in [Chapter 16](INDEX.md#chapter-16): **Exercise 5.2** is the second applied
+Try each question before opening its answer. The applied exercise notebooks collect their
+worked problems after the setup. They are linked from their related chapters, with numbering
+explained in [Chapter 16](README.md#chapter-16): **Exercise 5.2** is the second applied
 exercise for Chapter 5. These numbers identify the longer applied exercises;
 the short end-of-lesson review questions are separate.
 

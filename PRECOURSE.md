@@ -38,4 +38,4 @@ See the [optional lesson setup](COMPARISONS.md#run-the-lessons) for additional d
 [Structured records and multidimensional arrays](docs/reference/00_tutorial.md)
 remain a reference for foundations.
 
-[Main HSF course](INDEX.md#main-hsf-course)
+[Main HSF course](README.md#main-hsf-course)

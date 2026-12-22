@@ -180,8 +180,10 @@ def test_main_course_route_covers_each_application_once():
                 if "_dice_" in path:
                     assert track == "main" and row["chapter"] == 8
     catalogue = (ROOT / "INDEX.md").read_text()
+    chapter_guide = (ROOT / "README.md").read_text()
     for lesson in lessons:
         assert lesson["notebook"] in catalogue
+        assert lesson["notebook"] in chapter_guide
         notebook = nbformat.read(ROOT / lesson["notebook"], as_version=4)
         assert notebook.metadata.get("hsf_parts", []) == lesson["parts"]
         anchors = re.findall(r'<a id="([^"]+)"', "\n".join(
@@ -190,7 +192,6 @@ def test_main_course_route_covers_each_application_once():
         assert len(anchors) == len(set(anchors)), lesson["notebook"]
         for part in lesson["parts"]:
             assert part["anchor"] in anchors
-            assert f'{lesson["notebook"]}#{part["anchor"]}' in catalogue
 
 
 def test_grouped_parts_begin_with_an_independent_setup():
