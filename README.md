@@ -40,14 +40,14 @@ Keep the `notebooks/hsf/course_support` folder alongside the notebooks. It conta
 
 
 Use QuantToolBox
-[`115a341`](https://github.com/lcrmorin/QuantToolBox/commit/115a341c6314172ad1a91d8ef046df25e47816bc),
+[`0b44478`](https://github.com/lcrmorin/QuantToolBox/commit/0b44478ef71ec342f95918574c67659ce866fc9f),
 including additions not yet available in the published PyPI release. Install this version to run the lessons:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@115a341c6314172ad1a91d8ef046df25e47816bc"
+python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@0b44478ef71ec342f95918574c67659ce866fc9f"
 python -m ipykernel install --sys-prefix --name hsf-notebooks
 jupyter lab
 ```
@@ -56,7 +56,7 @@ jupyter lab
 
 Keep this repository and the `QuantToolBox` checkout in the same parent
 folder. Install that checkout into the notebook environment so interactive
-sessions use the same package checkout as the execution audit:
+sessions use the package checkout you are editing:
 
 ```bash
 python -m venv .venv
@@ -66,5 +66,7 @@ python -m pip install -e "../QuantToolBox[sklearn]"
 python -m ipykernel install --sys-prefix --name hsf-notebooks
 jupyter lab
 ```
+
+The optional [technical comparisons](COMPARISONS.md) use the same package revision with additional libraries listed in `requirements-comparisons.txt`.
 
 [Repository maintenance and execution records](MAINTENANCE.md)

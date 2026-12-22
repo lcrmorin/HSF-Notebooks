@@ -1,0 +1,9 @@
+# Optional technical comparisons; the main course does not need these extras.
+# This profile records the versions used for the comparison lessons.
+-r requirements.txt
+scikit-learn==1.9.1
+scipy==1.18.0
+numdifftools==0.11.2
+PyPortfolioOpt==1.6.0
+skfolio==1.17.11
+osqp==1.1.3

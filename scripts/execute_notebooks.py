@@ -48,6 +48,10 @@ PACKAGES = (
     "cvxpy",
     "qpsolvers",
     "statsmodels",
+    "numdifftools",
+    "skfolio",
+    "PyPortfolioOpt",
+    "osqp",
 )
 
 
@@ -315,7 +319,7 @@ def _positive_integer(value):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--pattern", nargs="+", default=["*.ipynb"])
+    parser.add_argument("--pattern", nargs="+", default=["*.ipynb", "comparisons/*.ipynb"])
     parser.add_argument(
         "--kind", choices=("both", "implementation", "use-case"), default="both"
     )

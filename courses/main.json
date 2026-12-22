@@ -9,7 +9,8 @@
           "title": "Introduction",
           "notebook": "notebooks/hsf/01_introduction.ipynb",
           "parts": [],
-          "description": "Read trends in sustainable-investment strategies, PRI participation and ESG regulation."
+          "description": "Read trends in sustainable-investment strategies, PRI participation and ESG regulation.",
+          "reading_label": "Introduction to sustainable finance"
         }
       ],
       "introduction": "Sustainable finance brings environmental and social considerations into investment decisions. Start by examining the growth of investment strategies, investor commitments and regulation, while distinguishing market participation from evidence of impact."
@@ -22,13 +23,15 @@
           "title": "Ratings and rating transitions",
           "notebook": "notebooks/hsf/02a_ratings_and_transitions.ipynb",
           "parts": [],
-          "description": "Construct rating scales and examine migration probabilities, long-run distributions and continuous-time transition rates."
+          "description": "Construct rating scales and examine migration probabilities, long-run distributions and continuous-time transition rates.",
+          "reading_label": "Ratings and transitions"
         },
         {
           "title": "Scoring methodology",
           "notebook": "notebooks/hsf/02b_scoring_methodology.ipynb",
           "parts": [],
-          "description": "Compare score aggregation, rescaling, uncertainty and selection rules using worked examples and observed indicators."
+          "description": "Compare score aggregation, rescaling, uncertainty and selection rules using worked examples and observed indicators.",
+          "reading_label": "Scoring methodology"
         }
       ],
       "introduction": "ESG ratings compress several judgments into a score or category. Learn how aggregation, scaling and thresholds affect those judgments, then use transition matrices to describe how ratings change over time."
@@ -41,19 +44,22 @@
           "title": "ESG risk premia, factor models, and ESG-tilted minimum variance",
           "notebook": "notebooks/hsf/03a_esg_risk_and_factors.ipynb",
           "parts": [],
-          "description": "Connect ESG exposures to covariance, expected returns and minimum-variance portfolio weights."
+          "description": "Connect ESG exposures to covariance, expected returns and minimum-variance portfolio weights.",
+          "reading_label": "ESG risk and factor models"
         },
         {
           "title": "Pastor-Stambaugh, Pedersen-Fitzgibbons-Pomorski, and tracking error",
           "notebook": "notebooks/hsf/03b_pastor_pedersen_te.ipynb",
           "parts": [],
-          "description": "Compare preference-based ESG models and their implications for efficient portfolios and tracking error."
+          "description": "Compare preference-based ESG models and their implications for efficient portfolios and tracking error.",
+          "reading_label": "Investor preferences and ESG models"
         },
         {
           "title": "ESG investing performance measurement",
           "notebook": "notebooks/hsf/03c_performance_measurement.ipynb",
           "parts": [],
-          "description": "Interpret index performance, factor exposures and sorted-portfolio comparisons across markets and periods."
+          "description": "Interpret index performance, factor exposures and sorted-portfolio comparisons across markets and periods.",
+          "reading_label": "Performance measurement"
         }
       ],
       "introduction": "ESG considerations can enter expected returns, investor preferences and portfolio constraints. Compare these mechanisms before assessing performance: a higher ESG score, a different factor exposure and a higher realized return are separate findings."
@@ -66,19 +72,22 @@
           "title": "ESG markets and labelled bonds",
           "notebook": "notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
           "parts": [],
-          "description": "Compare fund classifications, labelled-bond issuance and market composition across regions and issuers."
+          "description": "Compare fund classifications, labelled-bond issuance and market composition across regions and issuers.",
+          "reading_label": "ESG markets and labelled bonds"
         },
         {
           "title": "The greenium",
           "notebook": "notebooks/hsf/04c_the_greenium.ipynb",
           "parts": [],
-          "description": "Estimate green–conventional bond differences while accounting for duration and the choice of yield or spread measure."
+          "description": "Estimate green–conventional bond differences while accounting for duration and the choice of yield or spread measure.",
+          "reading_label": "The greenium"
         },
         {
           "title": "Real assets and impact investing vehicles",
           "notebook": "notebooks/hsf/04d_real_assets_impact.ipynb",
           "parts": [],
-          "description": "Examine real-asset allocations, impact-fund capital and the distinction between committed and deployed funds."
+          "description": "Examine real-asset allocations, impact-fund capital and the distinction between committed and deployed funds.",
+          "reading_label": "Real assets and impact funds"
         }
       ],
       "introduction": "Sustainability labels appear across funds, bonds and real assets. Explore how these markets are measured, then study the greenium and the role of matching comparable instruments when interpreting price differences."
@@ -91,37 +100,43 @@
           "title": "Impact investing market and instruments",
           "notebook": "notebooks/hsf/05a_impact_market_instruments.ipynb",
           "parts": [],
-          "description": "Explore impact funds, blended-finance waterfalls, outcome comparisons and SDG-alignment measures."
+          "description": "Explore impact funds, blended-finance waterfalls, outcome comparisons and SDG-alignment measures.",
+          "reading_label": "Impact-finance instruments"
         },
         {
           "title": "Biodiversity as an asset class I: extinction and diversity theory",
           "notebook": "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb",
           "parts": [],
-          "description": "Relate habitat area, immigration and extinction to species richness and delayed ecological loss."
+          "description": "Relate habitat area, immigration and extinction to species richness and delayed ecological loss.",
+          "reading_label": "Extinction and diversity"
         },
         {
           "title": "Biodiversity as an asset class II: species-abundance and community-ecology models",
           "notebook": "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
           "parts": [],
-          "description": "Use abundance and sampling data to study diversity, rarefaction and species-richness estimation."
+          "description": "Use abundance and sampling data to study diversity, rarefaction and species-richness estimation.",
+          "reading_label": "Species abundance"
         },
         {
           "title": "Biodiversity, land use and food systems",
           "notebook": "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
           "parts": [],
-          "description": "Connect yields, agricultural inputs, food availability and forest indicators to pressure on ecosystems."
+          "description": "Connect yields, agricultural inputs, food availability and forest indicators to pressure on ecosystems.",
+          "reading_label": "Land use and food systems"
         },
         {
           "title": "Biodiversity, pollution and environmental health",
           "notebook": "notebooks/hsf/05e_biodiversity_pollution.ipynb",
           "parts": [],
-          "description": "Compare dose-response mechanisms with observed pollution, health burdens and water-use indicators."
+          "description": "Compare dose-response mechanisms with observed pollution, health burdens and water-use indicators.",
+          "reading_label": "Pollution and health"
         },
         {
           "title": "Biodiversity, bioeconomic models and natural capital valuation",
           "notebook": "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb",
           "parts": [],
-          "description": "Study harvesting and ecological dynamics, then examine how timing and uncertainty affect natural-capital value."
+          "description": "Study harvesting and ecological dynamics, then examine how timing and uncertainty affect natural-capital value.",
+          "reading_label": "Bioeconomics and natural-capital valuation"
         }
       ],
       "introduction": "Biodiversity links ecological systems to production, health and investment. Begin with impact-finance instruments, then study species and ecosystems before considering land use, pollution, resource management and natural-capital valuation."
@@ -134,7 +149,8 @@
           "title": "Engagement",
           "notebook": "notebooks/hsf/06_engagement.ipynb",
           "parts": [],
-          "description": "Compare voting support by year, manager, region and topic, using both equal and asset-based weights."
+          "description": "Compare voting support by year, manager, region and topic, using both equal and asset-based weights.",
+          "reading_label": "Engagement and voting"
         }
       ],
       "introduction": "Investors can influence companies through ownership, voting and engagement as well as portfolio selection. Use divestment and proxy-voting data to distinguish stated commitments, voting behaviour and the weighting choices behind aggregate comparisons."
@@ -147,7 +163,8 @@
           "title": "Environmental-economic accounting",
           "notebook": "notebooks/hsf/07_accounting.ipynb",
           "parts": [],
-          "description": "Read accounting implementation by account type and country without treating adoption as a performance score."
+          "description": "Read accounting implementation by account type and country without treating adoption as a performance score.",
+          "reading_label": "Environmental-economic accounting"
         }
       ],
       "introduction": "Environmental-economic accounts organize information about natural resources and their relationship with economic activity. Examine the UN SEEA implementation survey to understand what countries measure and why accounting coverage matters before comparing environmental outcomes."
@@ -171,7 +188,8 @@
               "title": "Feedbacks and climate sensitivity"
             }
           ],
-          "description": "Derive radiative equilibrium and explore how greenhouse layers and feedbacks affect warming and adjustment time."
+          "description": "Derive radiative equilibrium and explore how greenhouse layers and feedbacks affect warming and adjustment time.",
+          "reading_label": "Energy balance and climate sensitivity"
         },
         {
           "title": "Nonlinear climate dynamics",
@@ -188,7 +206,8 @@
               "title": "Bifurcations and chaos"
             }
           ],
-          "description": "Study multiple equilibria, tipping thresholds and chaotic dynamics through simple physical models."
+          "description": "Study multiple equilibria, tipping thresholds and chaotic dynamics through simple physical models.",
+          "reading_label": "Nonlinear climate dynamics"
         },
         {
           "title": "Observed warming, emissions and country comparisons",
@@ -210,13 +229,15 @@
               "title": "Country emissions and COP comparisons"
             }
           ],
-          "description": "Compare temperature baselines, carbon flows, emissions responsibility and country-level intensity measures."
+          "description": "Compare temperature baselines, carbon flows, emissions responsibility and country-level intensity measures.",
+          "reading_label": "Observed warming and emissions"
         },
         {
           "title": "Palaeoclimate Records and the Scientific Consensus",
           "notebook": "notebooks/hsf/08g_palaeoclimate_consensus.ipynb",
           "parts": [],
-          "description": "Read climate evidence across geological and instrumental timescales, alongside surveys of the research community."
+          "description": "Read climate evidence across geological and instrumental timescales, alongside surveys of the research community.",
+          "reading_label": "Palaeoclimate evidence"
         },
         {
           "title": "DICE: calibration, dynamics and scenarios",
@@ -238,7 +259,8 @@
               "title": "Scenarios and the social cost of carbon"
             }
           ],
-          "description": "Build economic inputs and climate dynamics, then interpret supplied policy scenarios and the social cost of carbon."
+          "description": "Build economic inputs and climate dynamics, then interpret supplied policy scenarios and the social cost of carbon.",
+          "reading_label": "DICE: calibration, dynamics and scenarios"
         },
         {
           "title": "Climate scenarios and transition risk",
@@ -265,25 +287,43 @@
               "title": "NGFS macroeconomic transition scenarios"
             }
           ],
-          "description": "Distinguish concentration pathways, socioeconomic assumptions and macroeconomic transition scenarios."
+          "description": "Distinguish concentration pathways, socioeconomic assumptions and macroeconomic transition scenarios.",
+          "reading_label": "Climate and transition scenarios"
         },
         {
-          "title": "Input-output fundamentals and carbon tiers",
-          "notebook": "notebooks/hsf/08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
-          "parts": [],
-          "description": "Use the Leontief system to separate direct emissions from successive upstream production requirements."
-        },
-        {
-          "title": "Multi-region footprints and embodied-carbon trade",
-          "notebook": "notebooks/hsf/08ru_eeio_multiregion_and_trade_carbon.ipynb",
-          "parts": [],
-          "description": "Allocate footprints across regions and compare production-based with consumption-based emissions."
+          "title": "Input-output carbon accounting",
+          "notebook": "notebooks/hsf/08pqru_input_output_carbon_accounting.ipynb",
+          "parts": [
+            {
+              "anchor": "part-08p",
+              "source": "08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+              "title": "Leontief accounting and a basic implementation"
+            },
+            {
+              "anchor": "part-08q",
+              "source": "08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+              "title": "Direct and indirect carbon tiers"
+            },
+            {
+              "anchor": "part-08r",
+              "source": "08ru_eeio_multiregion_and_trade_carbon.ipynb",
+              "title": "Optional: multi-region footprints"
+            },
+            {
+              "anchor": "part-08u",
+              "source": "08ru_eeio_multiregion_and_trade_carbon.ipynb",
+              "title": "Optional: embodied-carbon trade"
+            }
+          ],
+          "description": "Build and compare a footprint calculation, trace carbon tiers, then extend the package workflow to regional allocations and trade.",
+          "reading_label": "Input-output carbon accounting"
         },
         {
           "title": "Carbon-tax pass-through: mechanisms and country applications",
           "notebook": "notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb",
           "parts": [],
-          "description": "Trace producer and consumer tax incidence in a small economy, then interpret supplied country-level results."
+          "description": "Trace producer and consumer tax incidence in a small economy, then interpret supplied country-level results.",
+          "reading_label": "Carbon-tax pass-through"
         }
       ],
       "introduction": "Climate-related financial analysis needs a physical model, an emissions account and an economic scenario. Work from energy balance and observed records to DICE and scenario databases, then trace carbon and policy costs through production networks."
@@ -307,25 +347,29 @@
               "title": "Cumulative carbon budgets"
             }
           ],
-          "description": "Fit emissions trends and compare cumulative budgets under explicitly stated pathways."
+          "description": "Fit emissions trends and compare cumulative budgets under explicitly stated pathways.",
+          "reading_label": "Emissions forecasts and carbon budgets"
         },
         {
           "title": "GHG accounting and portfolio intensity",
           "notebook": "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
           "parts": [],
-          "description": "Distinguish emissions scopes, financed emissions and weighted-average portfolio carbon intensity."
+          "description": "Distinguish emissions scopes, financed emissions and weighted-average portfolio carbon intensity.",
+          "reading_label": "GHG accounting and portfolio intensity"
         },
         {
           "title": "Global Warming Potential and radiative forcing",
           "notebook": "notebooks/hsf/09d_gwp_radiative_forcing.ipynb",
           "parts": [],
-          "description": "Study atmospheric persistence and radiative effects to explain why warming equivalents depend on the time horizon."
+          "description": "Study atmospheric persistence and radiative effects to explain why warming equivalents depend on the time horizon.",
+          "reading_label": "Warming potentials and radiative forcing"
         },
         {
           "title": "Transition pathways and net-zero commitment tracking",
           "notebook": "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb",
           "parts": [],
-          "description": "Compare historical trends, targets and scenario paths using illustrative issuer histories and accounting definitions."
+          "description": "Compare historical trends, targets and scenario paths using illustrative issuer histories and accounting definitions.",
+          "reading_label": "Transition pathways and commitments"
         }
       ],
       "introduction": "An emissions target describes an endpoint; a carbon budget depends on the entire path. Connect forecasts, greenhouse-gas accounting and warming metrics to evaluate pathways and read corporate commitments with clear units and boundaries."
@@ -338,25 +382,33 @@
           "title": "Project appraisal and transition investment",
           "notebook": "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
           "parts": [],
-          "description": "Compare project cash flows and welfare effects before examining sector-level transition-investment needs."
+          "description": "Compare project cash flows and welfare effects before examining sector-level transition-investment needs.",
+          "reading_label": "Project appraisal and transition investment"
         },
         {
           "title": "Externalities and environmental policy",
           "notebook": "notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb",
           "parts": [],
-          "description": "Use external-cost diagrams and uncertain abatement costs to compare taxes, quantity limits and welfare losses."
+          "description": "Use external-cost diagrams and uncertain abatement costs to compare taxes, quantity limits and welfare losses.",
+          "reading_label": "Externalities and environmental policy"
         },
         {
-          "title": "The real-world carbon-pricing landscape",
-          "notebook": "notebooks/hsf/10f_carbon_pricing_landscape.ipynb",
-          "parts": [],
-          "description": "Read carbon-price levels alongside emissions coverage, revenues and differences between market segments."
-        },
-        {
-          "title": "Stranded fossil-fuel assets",
-          "notebook": "notebooks/hsf/10g_stranded_fossil_assets.ipynb",
-          "parts": [],
-          "description": "Translate scenario-dependent production shortfalls into discounted losses of producer value."
+          "title": "Carbon pricing and stranded assets",
+          "notebook": "notebooks/hsf/10fg_carbon_pricing_and_stranded_assets.ipynb",
+          "parts": [
+            {
+              "anchor": "part-10f",
+              "source": "10f_carbon_pricing_landscape.ipynb",
+              "title": "Carbon-pricing markets"
+            },
+            {
+              "anchor": "part-10g",
+              "source": "10g_stranded_fossil_assets.ipynb",
+              "title": "Stranded-asset scenarios"
+            }
+          ],
+          "description": "Compare observed carbon-pricing markets with scenario-dependent stranded reserves and asset values.",
+          "reading_label": "Carbon pricing and stranded assets"
         }
       ],
       "introduction": "Carbon pricing changes incentives, project values and the distribution of costs. Start with cash flows and externalities, compare policy instruments under uncertainty, then examine observed pricing schemes and scenario-dependent stranded assets."
@@ -369,13 +421,15 @@
           "title": "Tracking-error objectives and portfolio scenarios",
           "notebook": "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
           "parts": [],
-          "description": "Formulate benchmark-relative portfolios with carbon, sector and exposure constraints under different risk objectives."
+          "description": "Formulate benchmark-relative portfolios with carbon, sector and exposure constraints under different risk objectives.",
+          "reading_label": "Tracking-error portfolio construction"
         },
         {
           "title": "Decarbonization: portfolio mechanisms and frontier results",
           "notebook": "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb",
           "parts": [],
-          "description": "Compare optimization, exclusions and simple reweighting, paying attention to feasibility and supplied frontier results."
+          "description": "Compare optimization, exclusions and simple reweighting, paying attention to feasibility and supplied frontier results.",
+          "reading_label": "Portfolio decarbonization"
         },
         {
           "title": "Net-zero pathways, portfolios and risk",
@@ -397,13 +451,15 @@
               "title": "Tracking-error decomposition"
             }
           ],
-          "description": "Turn reduction pathways into portfolio targets and interpret the resulting carbon budgets and risk exposures."
+          "description": "Turn reduction pathways into portfolio targets and interpret the resulting carbon budgets and risk exposures.",
+          "reading_label": "Net-zero pathways, portfolios and risk"
         },
         {
           "title": "Thematic instruments and core-satellite allocation",
           "notebook": "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb",
           "parts": [],
-          "description": "Examine thematic instruments, then study how sleeve weights and correlations affect a core-satellite portfolio."
+          "description": "Examine thematic instruments, then study how sleeve weights and correlations affect a core-satellite portfolio.",
+          "reading_label": "Thematic and core-satellite portfolios"
         }
       ],
       "introduction": "A portfolio climate objective must become explicit constraints on weights and exposures. Study the trade-off between carbon reduction and benchmark-relative risk, then extend the analysis to net-zero pathways and core-satellite allocations."
@@ -416,7 +472,8 @@
           "title": "Crop and Climate Indices",
           "notebook": "notebooks/hsf/12a_crop_climate_indices.ipynb",
           "parts": [],
-          "description": "Calculate growing heat and read crop-water requirements and extreme-climate indicators."
+          "description": "Calculate growing heat and read crop-water requirements and extreme-climate indicators.",
+          "reading_label": "Crop and climate indices"
         },
         {
           "title": "Geography and climate-model resolution",
@@ -433,7 +490,8 @@
               "title": "Climate-model grids and resolution"
             }
           ],
-          "description": "Translate coordinates and angular grids into physical distances and spatial resolution."
+          "description": "Translate coordinates and angular grids into physical distances and spatial resolution.",
+          "reading_label": "Geography and model resolution"
         },
         {
           "title": "Vulnerability, exposure and physical losses",
@@ -450,13 +508,15 @@
               "title": "Losses and exposed assets"
             }
           ],
-          "description": "Compare vulnerability and readiness indicators with exposed assets and financial-loss measures."
+          "description": "Compare vulnerability and readiness indicators with exposed assets and financial-loss measures.",
+          "reading_label": "Vulnerability, exposure and losses"
         },
         {
           "title": "Physical-risk models: hazard intensity and damage",
           "notebook": "notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb",
           "parts": [],
-          "description": "Connect hazard distributions and return periods to intensity-dependent flood and wind damage."
+          "description": "Connect hazard distributions and return periods to intensity-dependent flood and wind damage.",
+          "reading_label": "Hazards and damage curves"
         }
       ],
       "introduction": "Physical climate losses depend on hazard, exposure and vulnerability. Learn the spatial and probability tools needed to connect climate indicators to damage, keeping model resolution, asset exposure and loss measures distinct."
@@ -480,25 +540,29 @@
               "title": "Jump diffusion and hazard curves"
             }
           ],
-          "description": "Study default through firm value, climate-related adjustments and sudden asset-value shocks."
+          "description": "Study default through firm value, climate-related adjustments and sudden asset-value shocks.",
+          "reading_label": "Structural and jump credit risk"
         },
         {
           "title": "Rating transitions and climate stress",
           "notebook": "notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb",
           "parts": [],
-          "description": "Translate rating migrations into default timing and calibrate a stressed transition system."
+          "description": "Translate rating migrations into default timing and calibrate a stressed transition system.",
+          "reading_label": "Rating transitions and climate stress"
         },
         {
           "title": "Conditional default and portfolio default-rate distributions",
           "notebook": "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
           "parts": [],
-          "description": "Connect conditional default probabilities to finite-portfolio simulations and the large-portfolio limit."
+          "description": "Connect conditional default probabilities to finite-portfolio simulations and the large-portfolio limit.",
+          "reading_label": "Portfolio default distributions"
         },
         {
           "title": "LGD models and climate-correlation calibration",
           "notebook": "notebooks/hsf/13hi_lgd_models_and_calibration.ipynb",
           "parts": [],
-          "description": "Separate default frequency from loss severity and inspect the residuals of stressed correlation calibrations."
+          "description": "Separate default frequency from loss severity and inspect the residuals of stressed correlation calibrations.",
+          "reading_label": "Loss given default and calibration"
         }
       ],
       "introduction": "Credit risk combines the chance of default, its timing and the loss if default occurs. Compare firm-value and rating-transition models, then introduce common-factor dependence and loss-severity calibration to interpret climate stress."
@@ -516,7 +580,8 @@
             "number": "2.1",
             "chapter": 2,
             "anchor": "exercise-2-1"
-          }
+          },
+          "reading_label": "Exercise 2.1: ESG scoring"
         },
         {
           "title": "CAPM and ESG-constrained portfolios",
@@ -527,7 +592,8 @@
             "number": "3.1",
             "chapter": 3,
             "anchor": "exercise-3-1"
-          }
+          },
+          "reading_label": "Exercise 3.1: ESG-constrained portfolios"
         },
         {
           "title": "Species-richness dynamics",
@@ -538,7 +604,8 @@
             "number": "5.1",
             "chapter": 5,
             "anchor": "exercise-5-1"
-          }
+          },
+          "reading_label": "Exercise 5.1: Species-richness dynamics"
         },
         {
           "title": "Food security, aggregate risk and health valuation",
@@ -549,7 +616,8 @@
             "number": "5.2",
             "chapter": 5,
             "anchor": "exercise-5-2"
-          }
+          },
+          "reading_label": "Exercise 5.2: Food security and health valuation"
         },
         {
           "title": "Consumer welfare after a price change",
@@ -560,7 +628,8 @@
             "number": "10.1",
             "chapter": 10,
             "anchor": "exercise-10-1"
-          }
+          },
+          "reading_label": "Exercise 10.1: Consumer welfare"
         },
         {
           "title": "Carbon-constrained bond portfolios",
@@ -571,10 +640,179 @@
             "number": "11.1",
             "chapter": 11,
             "anchor": "exercise-11-1"
-          }
+          },
+          "reading_label": "Exercise 11.1: Carbon-constrained bond portfolios"
         }
       ],
       "introduction": "These longer exercises apply ideas from earlier chapters. The first number identifies the chapter being practised: Exercise 5.2 is the second applied exercise for Chapter 5. Start with the linked chapter, then work through the problem inputs, calculations and interpretation."
+    }
+  ],
+  "reading_rows": [
+    {
+      "chapter": 1,
+      "main": [
+        "notebooks/hsf/01_introduction.ipynb"
+      ],
+      "optional": []
+    },
+    {
+      "chapter": 2,
+      "main": [
+        "notebooks/hsf/02a_ratings_and_transitions.ipynb",
+        "notebooks/hsf/02b_scoring_methodology.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/16a_chap2_esg_scoring.ipynb"
+      ]
+    },
+    {
+      "chapter": 3,
+      "main": [
+        "notebooks/hsf/03a_esg_risk_and_factors.ipynb",
+        "notebooks/hsf/03c_performance_measurement.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/03b_pastor_pedersen_te.ipynb",
+        "notebooks/hsf/16b_chap3_esg_investing.ipynb"
+      ]
+    },
+    {
+      "chapter": 4,
+      "main": [
+        "notebooks/hsf/04ab_esg_markets_and_labelled_bonds.ipynb",
+        "notebooks/hsf/04c_the_greenium.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/04d_real_assets_impact.ipynb"
+      ]
+    },
+    {
+      "chapter": 5,
+      "main": [
+        "notebooks/hsf/05a_impact_market_instruments.ipynb",
+        "notebooks/hsf/05b_biodiversity_extinction_theory.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/05c_biodiversity_abundance_models.ipynb",
+        "notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb"
+      ]
+    },
+    {
+      "chapter": 5,
+      "main": [
+        "notebooks/hsf/05f_biodiversity_bioeconomic_models.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/05d_biodiversity_land_use_food_systems.ipynb",
+        "notebooks/hsf/05e_biodiversity_pollution.ipynb",
+        "notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb"
+      ]
+    },
+    {
+      "chapter": 6,
+      "main": [
+        "notebooks/hsf/06_engagement.ipynb"
+      ],
+      "optional": []
+    },
+    {
+      "chapter": 7,
+      "main": [
+        "notebooks/hsf/07_accounting.ipynb"
+      ],
+      "optional": []
+    },
+    {
+      "chapter": 8,
+      "main": [
+        "notebooks/hsf/08ab_energy_balance_and_climate_sensitivity.ipynb",
+        "notebooks/hsf/08efo_observed_warming_emissions_and_tracking.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/08cd_nonlinear_climate_dynamics.ipynb",
+        "notebooks/hsf/08g_palaeoclimate_consensus.ipynb"
+      ]
+    },
+    {
+      "chapter": 8,
+      "main": [
+        "notebooks/hsf/08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+        "notebooks/hsf/08klmn_climate_scenarios_and_transition_risk.ipynb"
+      ],
+      "optional": []
+    },
+    {
+      "chapter": 8,
+      "main": [
+        "notebooks/hsf/08pqru_input_output_carbon_accounting.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/08pqru_input_output_carbon_accounting.ipynb#part-08r",
+        "notebooks/hsf/08st_eeio_carbon_tax_and_country_applications.ipynb"
+      ]
+    },
+    {
+      "chapter": 9,
+      "main": [
+        "notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+        "notebooks/hsf/09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+        "notebooks/hsf/09fg_transition_pathways_and_commitment_tracking.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/09d_gwp_radiative_forcing.ipynb"
+      ]
+    },
+    {
+      "chapter": 10,
+      "main": [
+        "notebooks/hsf/10ab_project_appraisal_and_transition_investment.ipynb",
+        "notebooks/hsf/10cde_externalities_and_environmental_policy.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/10fg_carbon_pricing_and_stranded_assets.ipynb",
+        "notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb"
+      ]
+    },
+    {
+      "chapter": 11,
+      "main": [
+        "notebooks/hsf/11abc_tracking_error_objectives_and_optimization.ipynb",
+        "notebooks/hsf/11de_decarbonization_mechanisms_and_results.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb"
+      ]
+    },
+    {
+      "chapter": 11,
+      "main": [
+        "notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb"
+      ]
+    },
+    {
+      "chapter": 12,
+      "main": [
+        "notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb",
+        "notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb",
+        "notebooks/hsf/12a_crop_climate_indices.ipynb"
+      ]
+    },
+    {
+      "chapter": 13,
+      "main": [
+        "notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb",
+        "notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb"
+      ],
+      "optional": [
+        "notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb",
+        "notebooks/hsf/13hi_lgd_models_and_calibration.ipynb"
+      ]
     }
   ]
 }

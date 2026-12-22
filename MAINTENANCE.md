@@ -1,10 +1,29 @@
 # Repository maintenance
 
-The active collection contains seven technical lessons and 52 main-course
-notebooks. The technical route is in [courses/technical.json](courses/technical.json);
-chapter membership and part links are in [courses/main.json](courses/main.json).
+The active collection contains six core technical lessons, nine optional technical
+lessons and 50 main-course notebooks (65 in total). The core route is in
+[courses/technical.json](courses/technical.json), the optional route in
+[courses/comparisons.json](courses/comparisons.json), and chapter membership in
+[courses/main.json](courses/main.json).
 
-## Current course integration
+## Current validation
+
+The setup pins QuantToolBox
+[`0b44478`](https://github.com/lcrmorin/QuantToolBox/commit/0b44478ef71ec342f95918574c67659ce866fc9f).
+All 65 notebooks, 27 notebook tests, 1,589 package tests on each dependency
+profile and 99 examples passed. The package documentation and installed
+artifact checks also passed. The notebook runs executed 1,057 code cells and
+produced 460 figure outputs.
+
+Six lessons use the [shared package functions](https://github.com/lcrmorin/QuantToolBox/blob/0b44478ef71ec342f95918574c67659ce866fc9f/docs/examples/course_functions.md)
+while retaining eighteen explicit teaching implementations and comparisons.
+The technical route has six core and nine optional lessons, with probability
+and time series separate. Input-output accounting and carbon-pricing topics
+are grouped into related parts; all six Chapter 16 applied exercise notebooks
+remain separate. Local recovery archives and intermediate execution logs are
+not publication inputs.
+
+## Previous course integration
 
 The [shorter-lessons report](reports/shorter-lessons-2026-12-21/summary.md)
 records all 59 notebooks passing against the new EEIO, constrained-L1 and explicit
@@ -17,8 +36,10 @@ The report includes the final notebook/package source hashes and helper/data man
 ```bash
 python -m pytest tests
 python scripts/execute_notebooks.py --kernel hsf-notebooks
-# Technical lessons only.
+# Introductory technical lessons only.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '00*.ipynb' '15*.ipynb'
+# Optional comparisons only.
+python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern 'comparisons/*.ipynb'
 ```
 
 The runner records the actual kernel and package source, preserves failed runs
@@ -110,7 +131,7 @@ and the report records the notebook cell sources used for that run. Existing war
 zero captured stderr does not establish that no warning was suppressed.
 
 At that audit, the collection had **72 notebooks**. Dedicated algorithm lessons remain
-separate from general-use estimators: [15b](notebooks/hsf/15b_lasso_regularization_path.ipynb)
+separate from general-use estimators: [15b](notebooks/hsf/00a_linear_models.ipynb#regularization)
 shows CCD/ADMM convergence and checks against the library Lasso adapter;
 [15d](notebooks/hsf/15d_svm_margins_and_duality.ipynb) compares explicit SVM primal/dual
 formulations with the library classifier, using margin, slack and dual-weight plots.
@@ -220,7 +241,8 @@ partial copy in `reports/failed/`. Edits made to a notebook while it runs
 are also preserved. Report writes are atomic; before replacing an existing
 report, the runner saves it as a dated `*.pre-run-*.json` file alongside it.
 Use `--pattern '04c*'` to rerun a main-course lesson,
-`--kind implementation` or `--kind use-case` to choose technical implementations or applied lessons, `--jobs 1` to reduce memory use,
+the technical and comparison patterns above to choose those lessons,
+`--jobs 1` to reduce memory use,
 `--timeout 1200` to allow longer individual cells, or `--report` to keep a
 subset audit separate from the full report.
 

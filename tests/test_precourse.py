@@ -1,6 +1,7 @@
 """Keep the pre-course route and its links consistent with the notebooks."""
 
 import json
+import os
 import re
 from pathlib import Path
 from urllib.parse import unquote
@@ -41,7 +42,7 @@ def test_reading_order_and_prerequisites():
 def test_local_course_links_resolve():
     documents = [ROOT / name for name in (
         "PRECOURSE.md", "INDEX.md", "README.md", "LESSONS.md", "CHAPTERS.md",
-        "COURSE_MIGRATION.md", "MAINTENANCE.md"
+        "COURSE_MIGRATION.md", "MAINTENANCE.md", "COMPARISONS.md"
     )]
     documents += sorted((ROOT / "notebooks/hsf").rglob("*.ipynb"))
     for path in documents:
@@ -72,6 +73,69 @@ def test_no_retired_implementation_notebooks_remain_active():
     assert not list((ROOT / "notebooks/hsf/implementations").glob("*.ipynb"))
 
 
+def test_optional_comparisons_have_a_complete_independent_route():
+    route = json.loads((ROOT / "courses/comparisons.json").read_text())
+    guide = (ROOT / "PRECOURSE.md").read_text()
+    paths = [ROOT / module["notebook"] for module in route["modules"]]
+    assert len(paths) == len(set(paths))
+    assert set(paths) == set((ROOT / "notebooks/hsf/comparisons").glob("*.ipynb"))
+    available = {m["id"]: m for m in COURSE["modules"]}
+    for order, (module, path) in enumerate(zip(route["modules"], paths), 1):
+        assert module["order"] == order
+        assert module["notebook"] in guide
+        notebook = nbformat.read(path, as_version=4)
+        assert notebook.metadata.hsf_lesson.kind == "technical-comparison"
+        assert notebook.metadata.hsf_comparison == {"id": module["id"], "order": order}
+        assert module["id"] not in available
+        assert set(module["prerequisites"]) <= available.keys()
+        navigation = [c.source for c in notebook.cells
+                      if c.metadata.get("hsf_precourse_prerequisites")]
+        assert len(navigation) == 1
+        for prerequisite in module["prerequisites"]:
+            target = ROOT / available[prerequisite]["notebook"]
+            assert os.path.relpath(target, path.parent) in navigation[0]
+        available[module["id"]] = module
+        text = "\n".join(c.source for c in notebook.cells if c.cell_type == "markdown")
+        for heading in ("### 1. Build the method", "### 2. Compare with established solutions",
+                        "### 3. Conclusion"):
+            assert heading in text
+        assert notebook.metadata.hsf_technical_parts == module["parts"]
+        anchors = re.findall(r'<a id="([^"]+)"', text)
+        assert len(anchors) == len(set(anchors)), path
+        for part in module["parts"]:
+            assert part["id"] in anchors
+            assert f'](#{part["id"]})' in text
+
+
+def test_probability_and_time_series_have_distinct_routes():
+    route = json.loads((ROOT / "courses/comparisons.json").read_text())
+    groups = {module["id"]: module["group"] for module in route["modules"]}
+    assert groups["probability_models"] == "Probability"
+    assert groups["rolling_statistics"] == groups["time_series_models"] == "Time series"
+    probability = next(m for m in COURSE["modules"] if m["id"] == "probability")
+    core_notebook = nbformat.read(ROOT / probability["notebook"], as_version=4)
+    assert not any("def stationary_distribution_" in c.source for c in core_notebook.cells)
+
+
+def test_technical_navigation_matches_the_reading_routes():
+    routes = [COURSE, json.loads((ROOT / "courses/comparisons.json").read_text())]
+    for route in routes:
+        modules = route["modules"]
+        for index, module in enumerate(modules):
+            path = ROOT / module["notebook"]
+            notebook = nbformat.read(path, as_version=4)
+            navigation = next(c.source for c in notebook.cells if
+                              c.metadata.get("hsf_precourse_navigation") or
+                              c.metadata.get("hsf_precourse_prerequisites"))
+            for label, adjacent in (("Previous:", index-1), ("Next:", index+1)):
+                if 0 <= adjacent < len(modules):
+                    target = ROOT / modules[adjacent]["notebook"]
+                    assert f"{label} [" in navigation
+                    assert os.path.relpath(target, path.parent) in navigation
+                else:
+                    assert label not in navigation
+
+
 def test_no_notebook_loads_another_notebooks_code():
     for path in (ROOT / "notebooks/hsf").rglob("*.ipynb"):
         notebook = nbformat.read(path, as_version=4)
@@ -90,6 +154,31 @@ def test_main_course_route_covers_each_application_once():
     paths = [ROOT / lesson["notebook"] for lesson in lessons]
     assert len(paths) == len(set(paths))
     assert set(paths) == expected
+    destinations = [path for row in route["reading_rows"]
+                    for track in ("main", "optional") for path in row[track]]
+    assert len(destinations) == len(set(destinations))
+    assert {ROOT / path.partition("#")[0] for path in destinations} == expected
+    seen_bases = set()
+    chapter_by_path = {lesson["notebook"]: chapter["chapter"]
+                       for chapter in route["chapters"] for lesson in chapter["lessons"]}
+    for row in route["reading_rows"]:
+        for track in ("main", "optional"):
+            for destination in row[track]:
+                path, _, anchor = destination.partition("#")
+                # Optional sections can share a notebook with a core lesson.
+                if path in seen_bases:
+                    assert track == "optional" and anchor
+                seen_bases.add(path)
+                if anchor:
+                    notebook = nbformat.read(ROOT / path, as_version=4)
+                    assert any(f'id="{anchor}"' in c.source for c in notebook.cells)
+                chapter = chapter_by_path[path]
+                if chapter == 16:
+                    assert track == "optional"
+                    chapter = int(re.search(r"_chap(\d+)_", path).group(1))
+                assert chapter == row["chapter"]
+                if "_dice_" in path:
+                    assert track == "main" and row["chapter"] == 8
     catalogue = (ROOT / "INDEX.md").read_text()
     for lesson in lessons:
         assert lesson["notebook"] in catalogue

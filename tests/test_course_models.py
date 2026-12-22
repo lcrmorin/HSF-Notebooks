@@ -17,7 +17,7 @@ def _appraisal_irr():
         if cell["cell_type"] != "code":
             continue
         for node in ast.parse("".join(cell["source"])).body:
-            if isinstance(node, ast.FunctionDef) and node.name == "internal_rate_return":
+            if isinstance(node, ast.FunctionDef) and node.name == "internal_rate_return_teaching":
                 namespace = {"np": np}
                 exec(compile(ast.Module(body=[node], type_ignores=[]), str(path), "exec"), namespace)
                 return namespace[node.name]

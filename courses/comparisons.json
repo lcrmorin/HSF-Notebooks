@@ -1,0 +1,202 @@
+{
+  "title": "Technical comparisons",
+  "modules": [
+    {
+      "id": "numerical_methods",
+      "order": 1,
+      "title": "Numerical methods: roots, splines and derivatives",
+      "notebook": "notebooks/hsf/comparisons/numerical_methods.ipynb",
+      "group": "Numerical methods",
+      "prerequisites": [
+        "numerical-methods"
+      ],
+      "benefit": "Study numerical accuracy and conventions in three connected steps: solve a root, fit a curve and approximate derivatives. Each part compares a small calculation with QuantToolBox and a library reference.",
+      "parts": [
+        {
+          "id": "root-finding",
+          "title": "Root finding: accuracy, work and state"
+        },
+        {
+          "id": "splines",
+          "title": "Cubic splines: interpolation, smoothing and extrapolation"
+        },
+        {
+          "id": "numerical-differentiation",
+          "title": "Numerical differentiation: error versus function evaluations"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's `bisection` for its compact batch interface and explicit NaN failure convention; use `bisection2` when the calculation must thread state between evaluations. SciPy's elementwise solver is a useful alternative for pure, broadcastable functions when its measured performance matters. This workload can favor SciPy on time; it does not establish equivalence for state-dependent callbacks. Match failure handling as well as root accuracy.\n\nUse QuantToolBox's spline functions when you need its coefficient representation, smoothing-parameter convention, linear extrapolation and integral interface together. Standard fitting uses SciPy internally; the direct SciPy calculation explains the boundary and parameter mapping. The wrapper also handles the linear endpoint and small knot sets explicitly. Inversion is a separate API, not evaluated in this lesson.\n\nUse QuantToolBox's lightweight fixed-step gradient and Hessian routines when their documented step convention and evaluation cost fit the calculation. Check them against analytic derivatives when available; numdifftools adds an adaptive diagnostic. The error plot explains why a smaller step is not always more accurate. Good derivatives alone do not establish that an estimator's covariance assumptions are appropriate."
+    },
+    {
+      "id": "probability_models",
+      "order": 2,
+      "title": "Probability models: mixtures and dependence",
+      "notebook": "notebooks/hsf/comparisons/probability_models.ipynb",
+      "group": "Probability",
+      "prerequisites": [
+        "probability"
+      ],
+      "benefit": "Mixtures describe marginal heterogeneity; copulas describe dependence between marginals. Fit a mixture first, then construct joint distributions and transform correlated draws. These are probability models without a time index.",
+      "parts": [
+        {
+          "id": "gaussian-mixtures",
+          "title": "Gaussian mixtures: EM and library fitting"
+        },
+        {
+          "id": "dependence",
+          "title": "Copulas and transformed sampling"
+        }
+      ],
+      "conclusion": "Start with QuantToolBox's `gaussian_mixture_fit` for ordinary two-component fitting: it exposes the sklearn fit through the package's mixture representation and connects to its risk calculations. Use `estimate_em_mixture` to inspect EM or hold mixing weights fixed. The direct sklearn calculation is a reference for the shared fitting problem. Neither agreement nor a fitted component identifies an economic stress regime without further evidence."
+    },
+    {
+      "id": "robust_quantile",
+      "order": 3,
+      "title": "Robust and quantile regression",
+      "notebook": "notebooks/hsf/comparisons/robust_quantile.ipynb",
+      "group": "Regression",
+      "prerequisites": [
+        "linear-models",
+        "optimization"
+      ],
+      "benefit": "Least squares targets a conditional mean with quadratic loss. Compare two alternatives: Huber loss limits large-residual influence, while pinball loss targets a conditional quantile. Match each objective separately.",
+      "parts": [
+        {
+          "id": "robust-regression",
+          "title": "Robust regression: loss, scale and inference"
+        },
+        {
+          "id": "quantile",
+          "title": "Quantile regression: pinball loss and linear programming"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's `huber_regression` when you want the fixed-unit loss illustrated here, its sandwich covariance and the package's custom-score interface. The basic IRLS calculation explains those choices. Statsmodels RLM is useful when you specifically want an estimated residual scale and its inference conventions; that is a different estimator, not a numerically interchangeable default. The private-hook subclass is only a matched-scale reference.\n\nUse QuantToolBox's `quantile_regression` for the course's multi-quantile fits and residual-slack outputs. It already delegates the numerical solve to SciPy HiGHS, so the wrapper adds a consistent interface without another LP implementation. Use sklearn's estimator when pipeline integration is needed. Under nonuniqueness, compare pinball objectives and feasibility rather than demanding identical coefficients."
+    },
+    {
+      "id": "kernel_methods",
+      "order": 4,
+      "title": "Kernel methods: bandwidth and local fitting",
+      "notebook": "notebooks/hsf/comparisons/kernel_methods.ipynb",
+      "group": "Regression",
+      "prerequisites": [
+        "linear-models",
+        "probability"
+      ],
+      "benefit": "Extend weighted least squares to local fits. Match bandwidth units before comparing QuantToolBox with standard regression and density estimators.",
+      "parts": [
+        {
+          "id": "kernel-methods",
+          "title": "Kernel methods: bandwidth and local fitting"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's kernel functions for the course's local regression and density workflows, with bandwidths expressed in data units and density/CDF/bandwidth outputs together. Its higher-order, quantile and payoff variants extend beyond this demonstration. `KernelReg` and `gaussian_kde` provide independent references after matching bandwidth conventions; their native result interfaces remain useful for workflows that require them."
+    },
+    {
+      "id": "restricted_estimators",
+      "order": 5,
+      "title": "Restricted estimation: least squares, GMM and likelihood",
+      "notebook": "notebooks/hsf/comparisons/restricted_estimators.ipynb",
+      "group": "Regression",
+      "prerequisites": [
+        "linear-models",
+        "optimization",
+        "numerical_methods"
+      ],
+      "benefit": "Express the same affine restriction in least squares, moment estimation and likelihood. Compare point estimates while keeping inference conventions explicit.",
+      "parts": [
+        {
+          "id": "restricted-estimators",
+          "title": "Restricted estimation: least squares, GMM and likelihood"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's shared affine-parameter interface when the same restriction must carry across OLS, GMM, ML or VARX. It keeps full and free parameter coordinates explicit. The library recipes independently verify three simple point-estimate cases; their inference, weighting, HAC covariance and failure behavior need separate treatment. The statsmodels sandbox GMM example is a version-pinned reference, not a reason to replace the course interface."
+    },
+    {
+      "id": "svm_regression",
+      "order": 6,
+      "title": "Support-vector regression: the epsilon tube",
+      "notebook": "notebooks/hsf/comparisons/svm_regression.ipynb",
+      "group": "Regression",
+      "prerequisites": [
+        "classification"
+      ],
+      "benefit": "Replace class margins with an epsilon tube for a continuous response. Compare the explicit convex objective, QuantToolBox adapter and direct sklearn fit.",
+      "parts": [
+        {
+          "id": "svm-regression",
+          "title": "Support-vector regression: the epsilon tube"
+        }
+      ],
+      "conclusion": "Start with QuantToolBox's `svm_regression` for ordinary linear epsilon-insensitive fitting. It uses sklearn while preserving the package's coefficient, slack and original-row dual outputs. Use the explicit QP functions to teach constraints or fit the separate least-squares SVM model. The adapter does not hide standardization or change the penalty convention; the CVXPY objective is the independent reference for this example."
+    },
+    {
+      "id": "rolling_statistics",
+      "order": 7,
+      "title": "Rolling statistics and causal initialization",
+      "notebook": "notebooks/hsf/comparisons/rolling_statistics.ipynb",
+      "group": "Time series",
+      "prerequisites": [
+        "probability"
+      ],
+      "benefit": "Before fitting a time-series model, decide what each window measures and which observations were available at that time. Separate cancellation error, missing pairs and causal initialization.",
+      "parts": [
+        {
+          "id": "rolling-statistics",
+          "title": "Rolling statistics: stable centering and causal initialization"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's rolling implementation when its paired-return definition is the intended statistic. The centered pandas recipe verifies the demonstrated ordinary-correlation overlap. Keep the legacy toolbox EWMA initialization for reproducing historical calculations; use the explicit causal recipe for forecasting, where future observations must not change earlier estimates. These are different definitions, so the choice must remain visible."
+    },
+    {
+      "id": "time_series_models",
+      "order": 8,
+      "title": "Time-series models: Markov chains, VAR and Kalman filtering",
+      "notebook": "notebooks/hsf/comparisons/time_series_models.ipynb",
+      "group": "Time series",
+      "prerequisites": [
+        "probability",
+        "linear-models",
+        "rolling_statistics"
+      ],
+      "benefit": "Move from discrete-state transitions to lagged observed series, then to a latent-state filter. The Markov section needs only probability; the VAR and Kalman sections also use linear models. Each part answers a different question about time evolution.",
+      "parts": [
+        {
+          "id": "markov-chains",
+          "title": "Markov chains"
+        },
+        {
+          "id": "var",
+          "title": "Vector autoregression: from lagged least squares to forecasts"
+        },
+        {
+          "id": "kalman",
+          "title": "Kalman filtering: state timing and missing observations"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's `varx_estimate` for the course's lagged regressions and its shared VARX restriction and row-alignment conventions. Statsmodels verifies the unrestricted overlap and supplies a richer forecast and impulse-response interface when those tools are needed. Do not silently drop missing rows: compressing time changes the lag model. This comparison validates the ordinary fit, not every restricted VARX case.\n\nUse QuantToolBox's small explicit filter to follow prediction, innovation and update timing, including its documented singular-support convention. Statsmodels is the reference for the regular scalar case and adds missing-data workflows, smoothing and estimation. Matching this example does not validate impossible deterministic observations or make every initialization convention equivalent."
+    },
+    {
+      "id": "portfolio_optimization",
+      "order": 9,
+      "title": "Portfolio objectives and repeated optimization",
+      "notebook": "notebooks/hsf/comparisons/portfolio_optimization.ipynb",
+      "group": "Portfolio optimization",
+      "prerequisites": [
+        "optimization",
+        "probability"
+      ],
+      "benefit": "Match objectives, bounds and covariance conventions before comparing portfolio weights. Then measure repeated-solve overhead with the same objective and feasibility checks.",
+      "parts": [
+        {
+          "id": "portfolio-interoperability",
+          "title": "Portfolio libraries: match the optimization problem first"
+        },
+        {
+          "id": "solver-reuse",
+          "title": "Repeated optimization: construction, reuse and direct solves"
+        }
+      ],
+      "conclusion": "Use QuantToolBox's portfolio functions to keep the course's target searches, benchmark-relative objectives and constraints in one interface. Standard libraries provide useful references after matching covariance units and penalty scaling. Unconstrained equal-risk contributions agree. With binding bounds, the toolbox tunes a log penalty with absolute bounds, while skfolio bounds a normalized homogeneous portfolio: both match their own explicit formulation, and neither is a substitute for the other's model. Keep Black–Litterman mean uncertainty distinct from asset covariance.\n\nUse QuantToolBox's `ReusableQP` for repeated scenarios with fixed matrix structure: it retains the package's penalties, feasibility diagnostics and failure handling while avoiding repeated construction. The direct OSQP recipe shows a narrower performance option for simple fixed QPs. Evaluate that option only when a consumer needs it; timings here include batch construction, depend on the workload and are not correctness thresholds."
+    }
+  ]
+}
