@@ -1,0 +1,120 @@
+{
+  "started_at": "2026-12-21T23:03:31.705785+00:00",
+  "controller": {
+    "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+    "executable": "/tmp/hsf-fix-env/bin/python",
+    "packages": {
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0"
+    }
+  },
+  "environment_source": "kernel",
+  "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "executable": "/tmp/hsf-fix-env/bin/python",
+  "quanttoolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.0",
+    "pandas": "3.0.5",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "openpyxl": "3.1.5",
+    "xlrd": "2.0.2",
+    "csaps": "1.3.3",
+    "scikit-learn": "1.9.1",
+    "pyproj": "3.7.2",
+    "basemap": "2.0.0",
+    "cvxpy": "1.9.2",
+    "qpsolvers": "4.13.0",
+    "statsmodels": "0.14.6"
+  },
+  "expected_toolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+  "previous_report": null,
+  "kernel": "hsf-course",
+  "timeout_seconds_per_cell": 600,
+  "results": [
+    {
+      "notebook": "05b_biodiversity_extinction_theory.ipynb",
+      "status": "passed",
+      "error": null,
+      "environment": {
+        "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+        "executable": "/tmp/hsf-fix-env/bin/python",
+        "cwd": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf",
+        "expected_toolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source_sha256": "5f451b1d7351883e7e668fc0cd6666e2dee944dc051c3b4d16ded266b9fbd594",
+        "toolbox_hash_scope": "quanttoolbox/**/*.py",
+        "packages": {
+          "numpy": "2.3.5",
+          "scipy": "1.18.0",
+          "pandas": "3.0.5",
+          "matplotlib": "3.10.9",
+          "nbformat": "5.11.1",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0",
+          "openpyxl": "3.1.5",
+          "xlrd": "2.0.2",
+          "csaps": "1.3.3",
+          "scikit-learn": "1.9.1",
+          "pyproj": "3.7.2",
+          "basemap": "2.0.0",
+          "cvxpy": "1.9.2",
+          "qpsolvers": "4.13.0",
+          "statsmodels": "0.14.6"
+        },
+        "verified": true
+      },
+      "source_sha256_before": "64971aa723a496bfc3f213c84c812014acf6a019c5f3063aeb0656cd30b0435e",
+      "source_sha256_after": "64971aa723a496bfc3f213c84c812014acf6a019c5f3063aeb0656cd30b0435e",
+      "seconds": 5.45,
+      "code_cells": 24,
+      "executed_cells": 24,
+      "stderr": [],
+      "figures": 11
+    },
+    {
+      "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "status": "passed",
+      "error": null,
+      "environment": {
+        "python": "3.12.2 (main, Apr 27 2024, 08:42:29) [Clang 15.0.0 (clang-1500.3.9.4)]",
+        "executable": "/tmp/hsf-fix-env/bin/python",
+        "cwd": "/Users/lucasmorin/Desktop/hsf_project/hsf-notebooks/notebooks/hsf",
+        "expected_toolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source": "/Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py",
+        "quanttoolbox_source_sha256": "5f451b1d7351883e7e668fc0cd6666e2dee944dc051c3b4d16ded266b9fbd594",
+        "toolbox_hash_scope": "quanttoolbox/**/*.py",
+        "packages": {
+          "numpy": "2.3.5",
+          "scipy": "1.18.0",
+          "pandas": "3.0.5",
+          "matplotlib": "3.10.9",
+          "nbformat": "5.11.1",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0",
+          "openpyxl": "3.1.5",
+          "xlrd": "2.0.2",
+          "csaps": "1.3.3",
+          "scikit-learn": "1.9.1",
+          "pyproj": "3.7.2",
+          "basemap": "2.0.0",
+          "cvxpy": "1.9.2",
+          "qpsolvers": "4.13.0",
+          "statsmodels": "0.14.6"
+        },
+        "verified": true
+      },
+      "source_sha256_before": "5fe3ec7dab5f180b74bae1fdf0fa9443f8476f3ebdaabb9eca7c96d97a90c842",
+      "source_sha256_after": "5fe3ec7dab5f180b74bae1fdf0fa9443f8476f3ebdaabb9eca7c96d97a90c842",
+      "seconds": 5.2,
+      "code_cells": 33,
+      "executed_cells": 33,
+      "stderr": [],
+      "figures": 20
+    }
+  ],
+  "finished_at": "2026-12-21T23:03:37.157364+00:00"
+}

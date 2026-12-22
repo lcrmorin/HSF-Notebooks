@@ -1,0 +1,835 @@
+{
+  "references": [
+    {
+      "notebook": "00_tutorial.ipynb",
+      "cells": [
+        56,
+        73
+      ],
+      "destination": "docs/reference/00_tutorial.md"
+    },
+    {
+      "notebook": "05f_biodiversity_bioeconomic_models.ipynb",
+      "cells": [
+        43,
+        54
+      ],
+      "destination": "docs/reference/05f_biodiversity_bioeconomic_models.md"
+    },
+    {
+      "notebook": "08g_palaeoclimate_consensus.ipynb",
+      "cells": [
+        18,
+        25
+      ],
+      "destination": "docs/reference/08g_palaeoclimate_consensus.md"
+    },
+    {
+      "notebook": "05d_biodiversity_land_use_food_systems.ipynb",
+      "cells": [
+        57,
+        60
+      ],
+      "destination": "docs/reference/05d_biodiversity_land_use_food_systems.md"
+    }
+  ],
+  "functions": [
+    {
+      "notebook": "11jk_thematic_instruments_and_core_satellite.ipynb",
+      "function": "plot_taxonomy",
+      "lines": 121,
+      "module": "taxonomy"
+    },
+    {
+      "notebook": "15a_copula_functions_and_diagrams.ipynb",
+      "function": "four_panel_copula_density",
+      "lines": 91,
+      "module": "lesson_15a",
+      "inputs": [
+        "invgamma",
+        "norm",
+        "seqa",
+        "t_dist",
+        "u1_46",
+        "u2_46",
+        "x1_46",
+        "x2_46",
+        "x3_46"
+      ]
+    },
+    {
+      "notebook": "02b_scoring_methodology.ipynb",
+      "function": "plot_three_curve_panel",
+      "lines": 14,
+      "module": "lesson_02b",
+      "inputs": []
+    },
+    {
+      "notebook": "02b_scoring_methodology.ipynb",
+      "function": "load_backtesting",
+      "lines": 6,
+      "module": "lesson_02b",
+      "inputs": []
+    },
+    {
+      "notebook": "02b_scoring_methodology.ipynb",
+      "function": "smoothed_metric_panel",
+      "lines": 27,
+      "module": "lesson_02b",
+      "inputs": [
+        "csaps"
+      ]
+    },
+    {
+      "notebook": "03c_performance_measurement.ipynb",
+      "function": "plot_equity_alpha",
+      "lines": 27,
+      "module": "lesson_03c",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "03c_performance_measurement.ipynb",
+      "function": "plot_lasso_paths",
+      "lines": 32,
+      "module": "lesson_03c",
+      "inputs": []
+    },
+    {
+      "notebook": "03c_performance_measurement.ipynb",
+      "function": "quintile_fit_plot",
+      "lines": 27,
+      "module": "lesson_03c",
+      "inputs": []
+    },
+    {
+      "notebook": "04ab_esg_markets_and_labelled_bonds.ipynb",
+      "function": "stacked_issuance_outstanding",
+      "lines": 30,
+      "module": "lesson_04ab",
+      "inputs": []
+    },
+    {
+      "notebook": "04ab_esg_markets_and_labelled_bonds.ipynb",
+      "function": "load_cbi_sheet",
+      "lines": 6,
+      "module": "lesson_04ab",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "04c_the_greenium.ipynb",
+      "function": "load_bond_sheet",
+      "lines": 16,
+      "module": "lesson_04c",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "04c_the_greenium.ipynb",
+      "function": "load_greenium_series",
+      "lines": 4,
+      "module": "lesson_04c",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "05c_biodiversity_abundance_models.ipynb",
+      "function": "plot_quadrat_grid",
+      "lines": 26,
+      "module": "lesson_05c",
+      "inputs": [
+        "grid_shape",
+        "mpatches"
+      ]
+    },
+    {
+      "notebook": "05d_biodiversity_land_use_food_systems.ipynb",
+      "function": "load_long",
+      "lines": 4,
+      "module": "lesson_05d",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "05d_biodiversity_land_use_food_systems.ipynb",
+      "function": "footprint_panel",
+      "lines": 40,
+      "module": "lesson_05d",
+      "inputs": [
+        "biocapacity",
+        "eco_footprint"
+      ]
+    },
+    {
+      "notebook": "05d_biodiversity_land_use_food_systems.ipynb",
+      "function": "region_and_country_share",
+      "lines": 12,
+      "module": "lesson_05d",
+      "inputs": [
+        "net_change_top20",
+        "region_labels",
+        "sel_iso",
+        "sel_names"
+      ]
+    },
+    {
+      "notebook": "06_engagement.ipynb",
+      "function": "load_resolutions",
+      "lines": 6,
+      "module": "lesson_06",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "06_engagement.ipynb",
+      "function": "load_panel",
+      "lines": 7,
+      "module": "lesson_06",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "06_engagement.ipynb",
+      "function": "say_resolution_chart",
+      "lines": 31,
+      "module": "lesson_06",
+      "inputs": [
+        "color_black",
+        "resolutions"
+      ]
+    },
+    {
+      "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "function": "load_dice_run",
+      "lines": 10,
+      "module": "lesson_08hij",
+      "inputs": [
+        "RESULTS_DIR",
+        "sio"
+      ]
+    },
+    {
+      "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+      "function": "plot_dice_run",
+      "lines": 26,
+      "module": "lesson_08hij",
+      "inputs": [
+        "_packr_pchip",
+        "color_violet",
+        "RESULTS_DIR",
+        "sio"
+      ]
+    },
+    {
+      "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "function": "plot_iamc15_spaghetti",
+      "lines": 17,
+      "module": "lesson_08klmn",
+      "inputs": [
+        "DATA_DIR",
+        "pchip_eval",
+        "sio"
+      ]
+    },
+    {
+      "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "function": "plot_exceedance_band",
+      "lines": 42,
+      "module": "lesson_08klmn",
+      "inputs": [
+        "cdfni",
+        "pchip_eval",
+        "temp_struct"
+      ]
+    },
+    {
+      "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "function": "plot_ssp_panel",
+      "lines": 36,
+      "module": "lesson_08klmn",
+      "inputs": [
+        "PchipInterpolator",
+        "SSP_COLORS",
+        "SSP_LABELS",
+        "SSP_STYLES",
+        "SSP_WIDTHS",
+        "d_ssp",
+        "get_sheet_order"
+      ]
+    },
+    {
+      "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "function": "plot_ngfs_country_panel",
+      "lines": 29,
+      "module": "lesson_08klmn",
+      "inputs": [
+        "COLORS_3",
+        "PANEL_OVERRIDES",
+        "PchipInterpolator",
+        "SCENARIOS_3",
+        "STYLES_3",
+        "TITLES_6",
+        "VARIABLES_6",
+        "WIDTHS_3",
+        "YEAR_COLS_ECON",
+        "econ"
+      ]
+    },
+    {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "function": "tale_chart",
+      "lines": 71,
+      "module": "lesson_09fg",
+      "inputs": [
+        "PchipInterpolator"
+      ]
+    },
+    {
+      "notebook": "10cde_externalities_and_environmental_policy.ipynb",
+      "function": "dwl_shift_diagram",
+      "lines": 96,
+      "module": "lesson_10cde",
+      "inputs": [
+        "intersect",
+        "smb",
+        "smc"
+      ]
+    },
+    {
+      "notebook": "10cde_externalities_and_environmental_policy.ipynb",
+      "function": "display_weitzman_example",
+      "lines": 47,
+      "module": "lesson_10cde",
+      "inputs": [
+        "quad",
+        "weitzman_example"
+      ]
+    },
+    {
+      "notebook": "11de_decarbonization_mechanisms_and_results.ipynb",
+      "function": "plot_four_curves",
+      "lines": 20,
+      "module": "lesson_11de",
+      "inputs": []
+    },
+    {
+      "notebook": "11de_decarbonization_mechanisms_and_results.ipynb",
+      "function": "read_equity_col",
+      "lines": 9,
+      "module": "lesson_11de",
+      "inputs": [
+        "equity_xlsx",
+        "spline_curve",
+        "x_grid90"
+      ]
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "pathway_benchmarks",
+      "lines": 61,
+      "module": "lesson_11fghil",
+      "inputs": [
+        "csaps"
+      ]
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "plot_scope_grid",
+      "lines": 28,
+      "module": "lesson_11fghil",
+      "inputs": [
+        "PATHWAY_COLORS",
+        "PATHWAY_LABELS",
+        "PATHWAY_STYLES",
+        "SCOPE_TITLES"
+      ]
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "plot_barahhou_te",
+      "lines": 24,
+      "module": "lesson_11fghil",
+      "inputs": [
+        "DATA_DIR",
+        "SCOPE_TITLES",
+        "sio",
+        "smoothing_spline_curve"
+      ]
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "plot_barahhou_gap",
+      "lines": 31,
+      "module": "lesson_11fghil",
+      "inputs": [
+        "DATA_DIR",
+        "SCOPE_TITLES",
+        "sio",
+        "smoothing_spline_curve"
+      ]
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "read_barahhou_sector_block",
+      "lines": 8,
+      "module": "lesson_11fghil",
+      "inputs": []
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "spider_plot",
+      "lines": 36,
+      "module": "lesson_11fghil",
+      "inputs": [
+        "LABEL_DELTA"
+      ]
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "function": "plot_barahhou_glide",
+      "lines": 33,
+      "module": "lesson_11fghil",
+      "inputs": [
+        "DATA_DIR",
+        "SCOPE_TITLES",
+        "smoothing_spline_curve"
+      ]
+    },
+    {
+      "notebook": "12bcd_geography_and_climate_model_resolution.ipynb",
+      "function": "analyze_ar_sheet",
+      "lines": 35,
+      "module": "lesson_12bcd",
+      "inputs": [
+        "DATA_DIR",
+        "STATS_COLS",
+        "compute_horizontal_resolution_angle",
+        "compute_stats",
+        "resolution_to_angular"
+      ]
+    },
+    {
+      "notebook": "12efgh_vulnerability_exposure_and_losses.ipynb",
+      "function": "ecb_risk_score_table",
+      "lines": 13,
+      "module": "lesson_12efgh",
+      "inputs": [
+        "RS_COLS",
+        "ecb_rs"
+      ]
+    },
+    {
+      "notebook": "12efgh_vulnerability_exposure_and_losses.ipynb",
+      "function": "ecb_loss_table",
+      "lines": 16,
+      "module": "lesson_12efgh",
+      "inputs": [
+        "LOSS_COLS",
+        "ecb_loss"
+      ]
+    },
+    {
+      "notebook": "12efgh_vulnerability_exposure_and_losses.ipynb",
+      "function": "load_snp_sheet",
+      "lines": 12,
+      "module": "lesson_12efgh",
+      "inputs": [
+        "DATA_DIR"
+      ]
+    },
+    {
+      "notebook": "13ef_rating_transitions_and_climate_stress.ipynb",
+      "function": "panel_plot",
+      "lines": 20,
+      "module": "lesson_13ef",
+      "inputs": [
+        "RATINGS",
+        "colors"
+      ]
+    },
+    {
+      "notebook": "13ef_rating_transitions_and_climate_stress.ipynb",
+      "function": "panel_plot_2x2",
+      "lines": 18,
+      "module": "lesson_13ef",
+      "inputs": [
+        "RATINGS",
+        "colors"
+      ]
+    },
+    {
+      "notebook": "13hi_lgd_models_and_calibration.ipynb",
+      "function": "plot_implied_lgd_panels",
+      "lines": 19,
+      "module": "lesson_13hi",
+      "inputs": []
+    },
+    {
+      "notebook": "16e_chap10_transition_risk_welfare.ipynb",
+      "function": "plot_welfare_diagram",
+      "lines": 54,
+      "module": "lesson_16e",
+      "inputs": []
+    },
+    {
+      "notebook": "13abcd_structural_and_jump_credit_risk.ipynb",
+      "function": "plot_4_implied_drift_adjustment_for_a_pd_preserving_haircut_27",
+      "lines": 30,
+      "module": "charts_13abcd",
+      "inputs": [
+        "Delta_mu_A_10",
+        "Delta_mu_A_5",
+        "approx_10",
+        "color_blue",
+        "color_green",
+        "color_red",
+        "xi_t7"
+      ]
+    },
+    {
+      "notebook": "08efo_observed_warming_emissions_and_tracking.ipynb",
+      "function": "plot_3_1_annual_emissions_flows_24",
+      "lines": 28,
+      "module": "charts_08efo",
+      "inputs": [
+        "color_blue",
+        "color_red",
+        "year",
+        "z"
+      ]
+    },
+    {
+      "notebook": "08efo_observed_warming_emissions_and_tracking.ipynb",
+      "function": "plot_3_2_cumulative_emissions_and_sinks_26",
+      "lines": 40,
+      "module": "charts_08efo",
+      "inputs": [
+        "color_blue",
+        "color_green",
+        "color_red",
+        "color_violet",
+        "cum_fossil",
+        "cum_land",
+        "cum_land_sink",
+        "cum_ocean",
+        "year"
+      ]
+    },
+    {
+      "notebook": "13ef_rating_transitions_and_climate_stress.ipynb",
+      "function": "plot_6_calibrating_the_stress_multiplier_beta_to_a_target_de_26",
+      "lines": 31,
+      "module": "charts_13ef",
+      "inputs": [
+        "beta_grid",
+        "color_black",
+        "color_blue",
+        "default_rate",
+        "implied_beta",
+        "target"
+      ]
+    },
+    {
+      "notebook": "09d_gwp_radiative_forcing.ipynb",
+      "function": "plot_2_atmospheric_decay_remaining_airborne_fraction_7",
+      "lines": 30,
+      "module": "charts_09d",
+      "inputs": [
+        "decay_CH4",
+        "decay_CO2",
+        "t_long",
+        "t_short"
+      ]
+    },
+    {
+      "notebook": "09d_gwp_radiative_forcing.ipynb",
+      "function": "plot_4_absolute_global_warming_potential_agwp_t_11",
+      "lines": 28,
+      "module": "charts_09d",
+      "inputs": [
+        "t",
+        "y1",
+        "y2"
+      ]
+    },
+    {
+      "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "function": "plot_land_use_family_46",
+      "lines": 32,
+      "module": "charts_08klmn",
+      "inputs": [
+        "PchipInterpolator",
+        "SSP_COLORS",
+        "SSP_LABELS",
+        "SSP_STYLES",
+        "SSP_WIDTHS",
+        "d_ssp",
+        "get_sheet_order",
+        "plot_ssp_panel"
+      ]
+    },
+    {
+      "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+      "function": "plot_regional_population_growth_family_48",
+      "lines": 40,
+      "module": "charts_08klmn",
+      "inputs": [
+        "PchipInterpolator",
+        "SSP_COLORS",
+        "SSP_LABELS",
+        "SSP_STYLES",
+        "SSP_WIDTHS",
+        "d_ssp",
+        "get_sheet_order",
+        "plot_ssp_panel"
+      ]
+    },
+    {
+      "notebook": "16f_chap11_carbon_portfolio_optimization.ipynb",
+      "function": "plot_full_sweep_and_diagrams_27",
+      "lines": 25,
+      "module": "charts_16f",
+      "inputs": [
+        "color_blue",
+        "color_red",
+        "stat1",
+        "stat2"
+      ]
+    },
+    {
+      "notebook": "16f_chap11_carbon_portfolio_optimization.ipynb",
+      "function": "plot_full_sweep_and_diagrams_28",
+      "lines": 25,
+      "module": "charts_16f",
+      "inputs": [
+        "color_blue",
+        "color_red",
+        "stat1",
+        "stat2",
+        "x1_path",
+        "x2_path"
+      ]
+    },
+    {
+      "notebook": "16a_chap2_esg_scoring.ipynb",
+      "function": "plot_esg_bucket_transition_and_turnover_matrices_34",
+      "lines": 32,
+      "module": "charts_16a",
+      "inputs": [
+        "color_blue",
+        "color_green",
+        "color_red",
+        "sigma_grid",
+        "to_i"
+      ]
+    },
+    {
+      "notebook": "02b_scoring_methodology.ipynb",
+      "function": "plot_11_the_lorenz_gini_curve_illustrated_30",
+      "lines": 29,
+      "module": "charts_02b",
+      "inputs": [
+        "lorenz",
+        "perfect_concentration",
+        "perfect_equality",
+        "x"
+      ]
+    },
+    {
+      "notebook": "03b_pastor_pedersen_te.ipynb",
+      "function": "plot_3_2_the_maximum_information_ratio_portfolio_36",
+      "lines": 29,
+      "module": "charts_03b",
+      "inputs": [
+        "IR_max",
+        "ar_arr",
+        "target",
+        "te_arr",
+        "x_line",
+        "y_line"
+      ]
+    },
+    {
+      "notebook": "08cd_nonlinear_climate_dynamics.ipynb",
+      "function": "plot_3_cubic_normal_form_fold_diagram_30",
+      "lines": 45,
+      "module": "charts_08cd",
+      "inputs": [
+        "color_black",
+        "color_blue",
+        "color_green",
+        "color_red",
+        "mu",
+        "x_star"
+      ]
+    },
+    {
+      "notebook": "09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "function": "plot_2_fitted_trend_extrapolation_vs_re_anchoring_to_the_las_10",
+      "lines": 32,
+      "module": "charts_09ae",
+      "inputs": [
+        "CE",
+        "beta",
+        "offset",
+        "t",
+        "t0",
+        "x_hat",
+        "x_ols",
+        "y_hat1",
+        "y_hat2",
+        "y_ols"
+      ]
+    },
+    {
+      "notebook": "09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+      "function": "plot_3_linear_vs_log_linear_exponential_trend_forecast_12",
+      "lines": 34,
+      "module": "charts_09ae",
+      "inputs": [
+        "CE",
+        "t",
+        "x_hat",
+        "x_log",
+        "y_hat1",
+        "y_hat2",
+        "y_log_curve"
+      ]
+    },
+    {
+      "notebook": "13gj_conditional_default_and_portfolio_distributions.ipynb",
+      "function": "plot_cross_check_sampling_and_finite_portfolio_effects_at_20_47",
+      "lines": 32,
+      "module": "charts_13gj",
+      "inputs": [
+        "D_bar",
+        "bin_edges",
+        "color_blue",
+        "color_red",
+        "d_grid_b",
+        "d_grid_c",
+        "n",
+        "pdf_c",
+        "pmf"
+      ]
+    },
+    {
+      "notebook": "03a_esg_risk_and_factors.ipynb",
+      "function": "plot_3_1_the_efficient_frontier_and_target_return_target_vol_27",
+      "lines": 35,
+      "module": "charts_03a",
+      "inputs": [
+        "all_mu_x",
+        "all_sigma_x",
+        "mu",
+        "sigma",
+        "target_mu",
+        "target_sigma"
+      ]
+    },
+    {
+      "notebook": "03a_esg_risk_and_factors.ipynb",
+      "function": "plot_3_4_the_tangency_portfolio_and_the_capital_market_line_33",
+      "lines": 48,
+      "module": "charts_03a",
+      "inputs": [
+        "SR_star",
+        "SR_sub",
+        "all_mu_x",
+        "all_sigma_x",
+        "mu_star",
+        "r",
+        "sigma_star",
+        "sub",
+        "x_line"
+      ]
+    },
+    {
+      "notebook": "05e_biodiversity_pollution.ipynb",
+      "function": "plot_freshwater_intensity_index_selected_countries_1961_100_29",
+      "lines": 28,
+      "module": "charts_05e",
+      "inputs": [
+        "color_blue",
+        "color_green",
+        "color_red",
+        "color_teal",
+        "color_violet",
+        "data",
+        "selected_country",
+        "sub",
+        "t"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "variable": "raw",
+      "file": "09fg_transition_pathways_and_commitment_tracking-7-raw.json",
+      "lines": 116
+    },
+    {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "variable": "raw1",
+      "file": "09fg_transition_pathways_and_commitment_tracking-21-raw1.json",
+      "lines": 102
+    },
+    {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "variable": "raw2",
+      "file": "09fg_transition_pathways_and_commitment_tracking-23-raw2.json",
+      "lines": 102
+    },
+    {
+      "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+      "variable": "raw3",
+      "file": "09fg_transition_pathways_and_commitment_tracking-25-raw3.json",
+      "lines": 102
+    },
+    {
+      "notebook": "12bcd_geography_and_climate_model_resolution.ipynb",
+      "variable": "L_RESOLUTION_KM",
+      "file": "12bcd_geography_and_climate_model_resolution-51-L_RESOLUTION_KM.json",
+      "lines": 110
+    },
+    {
+      "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+      "variable": "sector_data",
+      "file": "11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json",
+      "lines": 97
+    },
+    {
+      "notebook": "12bcd_geography_and_climate_model_resolution.ipynb",
+      "variable": "L_LEVELS",
+      "file": "12bcd_geography_and_climate_model_resolution-50-L_LEVELS-table0.json",
+      "lines": 335
+    },
+    {
+      "notebook": "03c_performance_measurement.ipynb",
+      "variable": "bond4",
+      "file": "03c_performance_measurement-15-bond4-table0.json",
+      "lines": 42
+    },
+    {
+      "notebook": "03c_performance_measurement.ipynb",
+      "variable": "bond4",
+      "file": "03c_performance_measurement-15-bond4-table1.json",
+      "lines": 30
+    },
+    {
+      "notebook": "01_introduction.ipynb",
+      "variable": "pri_growth",
+      "file": "01_introduction-7-pri_growth-table0.json",
+      "lines": 58
+    }
+  ]
+}

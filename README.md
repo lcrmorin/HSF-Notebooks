@@ -36,15 +36,18 @@ Model-specific equations and interpretation stay with their applications.
 
 ## Setup
 
+Keep the `notebooks/hsf/course_support` folder alongside the notebooks. It contains the plotting helpers and longer input tables linked from the lessons.
+
+
 Use QuantToolBox
-[`94424d5`](https://github.com/lcrmorin/QuantToolBox/commit/94424d57101dec2f026e2b99b062d8e1cebb1206),
+[`115a341`](https://github.com/lcrmorin/QuantToolBox/commit/115a341c6314172ad1a91d8ef046df25e47816bc),
 including additions not yet available in the published PyPI release. Install this version to run the lessons:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@94424d57101dec2f026e2b99b062d8e1cebb1206"
+python -m pip install "quanttoolbox[sklearn] @ git+https://github.com/lcrmorin/QuantToolBox.git@115a341c6314172ad1a91d8ef046df25e47816bc"
 python -m ipykernel install --sys-prefix --name hsf-notebooks
 jupyter lab
 ```

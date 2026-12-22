@@ -1,0 +1,19 @@
+Running 9 notebooks; local toolbox: /Users/lucasmorin/Desktop/hsf_project/QuantToolBox/src/quanttoolbox/__init__.py
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+1/9 passed 02a_ratings_and_transitions.ipynb (3.63s, 0 stderr outputs)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2/9 failed 05b_biodiversity_extinction_theory.ipynb (4.46s, 0 stderr outputs)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+3/9 passed 01_introduction.ipynb (4.7s, 0 stderr outputs)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+4/9 passed 10ab_project_appraisal_and_transition_investment.ipynb (2.52s, 0 stderr outputs)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+5/9 failed 08hij_dice_calibration_dynamics_and_scenarios.ipynb (4.52s, 0 stderr outputs)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+6/9 passed 11abc_tracking_error_objectives_and_optimization.ipynb (7.1s, 0 stderr outputs)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+7/9 passed 11de_decarbonization_mechanisms_and_results.ipynb (5.15s, 0 stderr outputs)
+8/9 passed 16f_chap11_carbon_portfolio_optimization.ipynb (3.62s, 0 stderr outputs)
+9/9 passed 12bcd_geography_and_climate_model_resolution.ipynb (7.53s, 0 stderr outputs)

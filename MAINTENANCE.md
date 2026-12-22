@@ -4,6 +4,14 @@ The active collection contains seven technical lessons and 52 main-course
 notebooks. The technical route is in [courses/technical.json](courses/technical.json);
 chapter membership and part links are in [courses/main.json](courses/main.json).
 
+## Current course integration
+
+The [shorter-lessons report](reports/shorter-lessons-2026-12-21/summary.md)
+records all 59 notebooks passing against the new EEIO, constrained-L1 and explicit
+DICE course APIs. Plotting helpers and long literal inputs are in
+`notebooks/hsf/course_support`; optional teaching references are in `docs/reference`.
+The report includes the final notebook/package source hashes and helper/data manifest.
+
 ## Validation
 
 ```bash
@@ -15,7 +23,7 @@ python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '00*.ipynb'
 
 The runner records the actual kernel and package source, preserves failed runs
 separately, and refuses to overwrite a notebook edited during execution.
-The [most recent numerical execution record](reports/main-course-editorial-2026-12-21/summary.md)
+The [previous editorial execution record](reports/main-course-editorial-2026-12-21/summary.md)
 contains results and a manifest of retired or simplified material.
 The [migration catalogue](COURSE_MIGRATION.md) maps former file locations;
 [chapter maintenance](CHAPTERS.md) tracks remaining data and provenance work.

@@ -21,8 +21,7 @@ constrained optimization introduce the objectives used by regularization and
 classification.
 
 For physical modeling, take the shorter route from numerical foundations directly
-to numerical methods. The Markov-chain and advanced-array sections are optional
-references you can return to when needed.
+to numerical methods. The Markov-chain extension and [advanced-array reference](docs/reference/00_tutorial.md) are optional reading you can return to when needed.
 
 Run each notebook from top to bottom. Use the plots to interpret the calculation,
 and try the exercises before reading their worked solutions.

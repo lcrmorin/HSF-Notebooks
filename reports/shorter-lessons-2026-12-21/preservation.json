@@ -1,0 +1,16 @@
+{
+  "fixtures_equal_to_original_cells": [
+    "03c_performance_measurement-15-bond4-table0.json",
+    "03c_performance_measurement-15-bond4-table1.json",
+    "11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json",
+    "12bcd_geography_and_climate_model_resolution-50-L_LEVELS-table0.json",
+    "09fg_transition_pathways_and_commitment_tracking-7-raw.json",
+    "01_introduction-7-pri_growth-table0.json",
+    "09fg_transition_pathways_and_commitment_tracking-21-raw1.json",
+    "09fg_transition_pathways_and_commitment_tracking-23-raw2.json",
+    "12bcd_geography_and_climate_model_resolution-51-L_RESOLUTION_KM.json",
+    "09fg_transition_pathways_and_commitment_tracking-25-raw3.json"
+  ],
+  "reference_links_checked": 20,
+  "recovery": "/Users/lucasmorin/Desktop/hsf_project/_to_delete/hsf-shorter-lessons-2026-12-21/hsf-notebooks"
+}

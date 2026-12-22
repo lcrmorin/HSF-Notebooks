@@ -1,0 +1,194 @@
+[
+  {
+    "path": "notebooks/hsf/course_support/README.md",
+    "sha256": "09c03506906a4d99767d1c3ba26c4bc968ad579c319861860f4bfd7e62d456be"
+  },
+  {
+    "path": "notebooks/hsf/course_support/__init__.py",
+    "sha256": "333dddab9469cb14e11fd1bccb0d3cbd5dd447e785c536f0fabbff10cfa49b25"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_02b.py",
+    "sha256": "ad5f5091aec5ba4860d9fe3019c0e5aed612ac8a03233ea778e1237c8555cb6d"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_03a.py",
+    "sha256": "c6458a811f9b220d71bd34daec489135e9af04c645a1c26a5fd201e058ec7e38"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_03b.py",
+    "sha256": "56fdc4809861878d9a171ab09d4d106f34c44e03856c4f57d5308712d4802d00"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_05e.py",
+    "sha256": "43c6a82078f6c21b87d0571adb7b75fce317ad632a81890d7fc409a2311d0be5"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_08cd.py",
+    "sha256": "bc62abdeb6bdd5b1087e8922e4f0db3fd6b18987781a77af95d6bdae9880a291"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_08efo.py",
+    "sha256": "7939d32341dd2e90d2706405c324376515c5081c3cb086d73e9eeedfe0755a08"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_08klmn.py",
+    "sha256": "caf58cd40dc2a030746c0ede920c5ec85e107bc39b149c208ff7c90ac053b836"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_09ae.py",
+    "sha256": "3cd1cdd0819574f80cfe8f05d7bdf39bb5f03f71851b1db6dce2e9a414349e86"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_09d.py",
+    "sha256": "9099a0fd3f2dac77c32c7898403fa3bd1cf26165167ff339f84d59d9e0fc7f07"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_13abcd.py",
+    "sha256": "eb6088ef140f4da2b26b1725f113d641122f41845c4bb86773a9a3efa076963b"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_13ef.py",
+    "sha256": "604d64a8288595dbdcc8472d3da1de404409067e8ee1269f1750bee46c29a42d"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_13gj.py",
+    "sha256": "8800cd59aabfda837750bb09ec3f492b1ab6073fbae6dfba70661f2265393a13"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_16a.py",
+    "sha256": "f14ff8e81ba0ee6a00303a65e762c98ee5f453c37405b9e7a2f76f35b62c69f0"
+  },
+  {
+    "path": "notebooks/hsf/course_support/charts_16f.py",
+    "sha256": "b9fda81a429fb4ee1381c5f2d7c57e9e4396cdd508a3c0ca5b5c87d73d0d2045"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/01_introduction-7-pri_growth-table0.json",
+    "sha256": "b9b71a8ac7ae16a276074f2860cc2ee47877da491f1bb17e372c9d2253451051"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/03c_performance_measurement-15-bond4-table0.json",
+    "sha256": "7dece555122da71209eec30703d36210b0309e8f1da6b88254310d2817cb0cbb"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/03c_performance_measurement-15-bond4-table1.json",
+    "sha256": "4271c85abbce2d90ba5afa1640489df3b25ac297da7840960866b9aebb849f4e"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/09fg_transition_pathways_and_commitment_tracking-21-raw1.json",
+    "sha256": "ee240a7879f43a80264523b64fc70f57f8a1f13500e320698bd3bc6bb78ec721"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/09fg_transition_pathways_and_commitment_tracking-23-raw2.json",
+    "sha256": "c7b834fd0fe8b9279cabd0cb5ff9b9b89a1b0c01708f1621281a25ec94a16b2e"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/09fg_transition_pathways_and_commitment_tracking-25-raw3.json",
+    "sha256": "b5ddf127fe5b13af64a71a499dc62e735bc0c4877fd133f7c0dfd3e91bd4be26"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/09fg_transition_pathways_and_commitment_tracking-7-raw.json",
+    "sha256": "4f854b81bcf8126a8f83df47be2c0e46f7790c306693b075de7b2cbc98bd1475"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json",
+    "sha256": "48c56d8875617559e7884d9254a91c5ad55bd6798bc6a2233ceec00326cbeb7c"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/12bcd_geography_and_climate_model_resolution-50-L_LEVELS-table0.json",
+    "sha256": "1857779dcb103922e671c517ecc8a4a71a50407bc46d7cedb86f811039693c94"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/12bcd_geography_and_climate_model_resolution-51-L_RESOLUTION_KM.json",
+    "sha256": "82035ff8add5c484cbcf9f3dfa003ac89990759b2e07bdf5c768b61ad96e477f"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data/README.md",
+    "sha256": "176f807cf72e20ebbc1e1133d517916523e13a9a103d37ab863d8a7e4e0bd656"
+  },
+  {
+    "path": "notebooks/hsf/course_support/data.py",
+    "sha256": "8f45dd2e325c8dc566c05cf76419db7230f89b2e8363b5be5b8ee9774c5d1894"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_02b.py",
+    "sha256": "86e397b09141dca811815e7538fd755d9d4e0e765ea5c8c17aa5e967f8278577"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_03c.py",
+    "sha256": "09abda3a7480be5c92042da3ee2c5f89765d2eab6c909e8ee6927856514ab9cf"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_04ab.py",
+    "sha256": "922d278ccbe6708ece86bc6346b1073662271b47ab79d66b923d634ddb5285b9"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_04c.py",
+    "sha256": "67dbffcf9c31704b38eb076bf4ba33683ae5f623f950da15c7cbab87ce468308"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_05c.py",
+    "sha256": "520d23f5fe87454a95c6e2b904d0e92496338c84e68f990dc1ce326ab79b17b2"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_05d.py",
+    "sha256": "c78446474416128c083c1c104aae7f7eaea56f18c35c309f100f1d241ebe6935"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_06.py",
+    "sha256": "b117bf242bf25b90eb17761296c795fed9eaba19d74aaa3dc40c49ccf21eed88"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_08hij.py",
+    "sha256": "75c498f03ea1e9f3389865e67b56104a5c1bb67ce5c90494997eafa7717734dd"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_08klmn.py",
+    "sha256": "bfd0ead5c248c69e8646db3ebd117a1f3c0e222e1b6fbbf29569889867521401"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_09fg.py",
+    "sha256": "15d2ce828b266d083d5096a51042c690e5cc63ae3e3953178d3a3b4cede6d394"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_10cde.py",
+    "sha256": "7a638c8146743e09bfe018a124c70099d9bf257a9d7487c08d318e5c2979b225"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_11de.py",
+    "sha256": "87674947380f2dd6d8ea394abb84d90488b697d6c9fbf5767836388280168d51"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_11fghil.py",
+    "sha256": "ccca861e627634bb76a5a886813657b36c1e8d2e440c97c082d885aea851c3a1"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_12bcd.py",
+    "sha256": "3db51b95bb709950098d7314bcc4852c305ec1f589eaf58cf5261bea6fea0d50"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_12efgh.py",
+    "sha256": "5f258f392aa714bccb0dfb9a32979d940685462ecbdcdf65d186c67ffd7fd5a2"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_13ef.py",
+    "sha256": "cd93827844342a144fd20c44192aceb953a677b179c6428ddbdb6272c1967fdd"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_13hi.py",
+    "sha256": "2343b02e506d46fe2bfb622169da757d4a734b142f8f0bce4b053d04335c2dfb"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_15a.py",
+    "sha256": "b3a3e92be7ab64a9a9d91aa9c419188863e298f47c42e56b7bbfd78635e06b59"
+  },
+  {
+    "path": "notebooks/hsf/course_support/lesson_16e.py",
+    "sha256": "d4f412ec6c9b6a46625281de670717c7741732918740dd0926e1496519db3afe"
+  },
+  {
+    "path": "notebooks/hsf/course_support/taxonomy.py",
+    "sha256": "fbaf839233551604e063cbd2e14065743d92f54cd1eedac7c1634d0753b95772"
+  }
+]

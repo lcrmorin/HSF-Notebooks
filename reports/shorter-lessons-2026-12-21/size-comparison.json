@@ -1,0 +1,769 @@
+[
+  {
+    "notebook": "00_tutorial.ipynb",
+    "before": {
+      "cells": 73,
+      "code_lines": 248,
+      "code_cells": 44
+    },
+    "after": {
+      "cells": 57,
+      "code_lines": 180,
+      "code_cells": 30
+    }
+  },
+  {
+    "notebook": "00a_linear_models.ipynb",
+    "before": {
+      "cells": 23,
+      "code_lines": 150,
+      "code_cells": 10
+    },
+    "after": {
+      "cells": 23,
+      "code_lines": 146,
+      "code_cells": 10
+    }
+  },
+  {
+    "notebook": "00b_numerical_methods.ipynb",
+    "before": {
+      "cells": 19,
+      "code_lines": 137,
+      "code_cells": 7
+    },
+    "after": {
+      "cells": 19,
+      "code_lines": 133,
+      "code_cells": 7
+    }
+  },
+  {
+    "notebook": "01_introduction.ipynb",
+    "before": {
+      "cells": 17,
+      "code_lines": 279,
+      "code_cells": 7
+    },
+    "after": {
+      "cells": 16,
+      "code_lines": 226,
+      "code_cells": 6
+    }
+  },
+  {
+    "notebook": "02a_ratings_and_transitions.ipynb",
+    "before": {
+      "cells": 41,
+      "code_lines": 329,
+      "code_cells": 20
+    },
+    "after": {
+      "cells": 41,
+      "code_lines": 327,
+      "code_cells": 20
+    }
+  },
+  {
+    "notebook": "02b_scoring_methodology.ipynb",
+    "before": {
+      "cells": 51,
+      "code_lines": 699,
+      "code_cells": 29
+    },
+    "after": {
+      "cells": 52,
+      "code_lines": 635,
+      "code_cells": 29
+    }
+  },
+  {
+    "notebook": "03a_esg_risk_and_factors.ipynb",
+    "before": {
+      "cells": 43,
+      "code_lines": 524,
+      "code_cells": 21
+    },
+    "after": {
+      "cells": 43,
+      "code_lines": 466,
+      "code_cells": 21
+    }
+  },
+  {
+    "notebook": "03b_pastor_pedersen_te.ipynb",
+    "before": {
+      "cells": 38,
+      "code_lines": 527,
+      "code_cells": 18
+    },
+    "after": {
+      "cells": 38,
+      "code_lines": 509,
+      "code_cells": 18
+    }
+  },
+  {
+    "notebook": "03c_performance_measurement.ipynb",
+    "before": {
+      "cells": 47,
+      "code_lines": 744,
+      "code_cells": 20
+    },
+    "after": {
+      "cells": 49,
+      "code_lines": 593,
+      "code_cells": 20
+    }
+  },
+  {
+    "notebook": "04ab_esg_markets_and_labelled_bonds.ipynb",
+    "before": {
+      "cells": 53,
+      "code_lines": 301,
+      "code_cells": 23
+    },
+    "after": {
+      "cells": 54,
+      "code_lines": 267,
+      "code_cells": 23
+    }
+  },
+  {
+    "notebook": "04c_the_greenium.ipynb",
+    "before": {
+      "cells": 22,
+      "code_lines": 176,
+      "code_cells": 8
+    },
+    "after": {
+      "cells": 23,
+      "code_lines": 158,
+      "code_cells": 8
+    }
+  },
+  {
+    "notebook": "04d_real_assets_impact.ipynb",
+    "before": {
+      "cells": 14,
+      "code_lines": 72,
+      "code_cells": 5
+    },
+    "after": {
+      "cells": 13,
+      "code_lines": 61,
+      "code_cells": 4
+    }
+  },
+  {
+    "notebook": "05a_impact_market_instruments.ipynb",
+    "before": {
+      "cells": 45,
+      "code_lines": 374,
+      "code_cells": 21
+    },
+    "after": {
+      "cells": 45,
+      "code_lines": 374,
+      "code_cells": 21
+    }
+  },
+  {
+    "notebook": "05b_biodiversity_extinction_theory.ipynb",
+    "before": {
+      "cells": 53,
+      "code_lines": 545,
+      "code_cells": 25
+    },
+    "after": {
+      "cells": 51,
+      "code_lines": 547,
+      "code_cells": 24
+    }
+  },
+  {
+    "notebook": "05c_biodiversity_abundance_models.ipynb",
+    "before": {
+      "cells": 46,
+      "code_lines": 577,
+      "code_cells": 22
+    },
+    "after": {
+      "cells": 47,
+      "code_lines": 552,
+      "code_cells": 22
+    }
+  },
+  {
+    "notebook": "05d_biodiversity_land_use_food_systems.ipynb",
+    "before": {
+      "cells": 61,
+      "code_lines": 1032,
+      "code_cells": 37
+    },
+    "after": {
+      "cells": 60,
+      "code_lines": 949,
+      "code_cells": 36
+    }
+  },
+  {
+    "notebook": "05e_biodiversity_pollution.ipynb",
+    "before": {
+      "cells": 32,
+      "code_lines": 483,
+      "code_cells": 15
+    },
+    "after": {
+      "cells": 32,
+      "code_lines": 469,
+      "code_cells": 15
+    }
+  },
+  {
+    "notebook": "05f_biodiversity_bioeconomic_models.ipynb",
+    "before": {
+      "cells": 55,
+      "code_lines": 798,
+      "code_cells": 29
+    },
+    "after": {
+      "cells": 45,
+      "code_lines": 631,
+      "code_cells": 23
+    }
+  },
+  {
+    "notebook": "06_engagement.ipynb",
+    "before": {
+      "cells": 41,
+      "code_lines": 485,
+      "code_cells": 22
+    },
+    "after": {
+      "cells": 42,
+      "code_lines": 444,
+      "code_cells": 22
+    }
+  },
+  {
+    "notebook": "07_accounting.ipynb",
+    "before": {
+      "cells": 15,
+      "code_lines": 99,
+      "code_cells": 6
+    },
+    "after": {
+      "cells": 15,
+      "code_lines": 99,
+      "code_cells": 6
+    }
+  },
+  {
+    "notebook": "08ab_energy_balance_and_climate_sensitivity.ipynb",
+    "before": {
+      "cells": 53,
+      "code_lines": 686,
+      "code_cells": 31
+    },
+    "after": {
+      "cells": 53,
+      "code_lines": 686,
+      "code_cells": 31
+    }
+  },
+  {
+    "notebook": "08cd_nonlinear_climate_dynamics.ipynb",
+    "before": {
+      "cells": 39,
+      "code_lines": 930,
+      "code_cells": 17
+    },
+    "after": {
+      "cells": 39,
+      "code_lines": 896,
+      "code_cells": 17
+    }
+  },
+  {
+    "notebook": "08efo_observed_warming_emissions_and_tracking.ipynb",
+    "before": {
+      "cells": 65,
+      "code_lines": 933,
+      "code_cells": 30
+    },
+    "after": {
+      "cells": 65,
+      "code_lines": 889,
+      "code_cells": 30
+    }
+  },
+  {
+    "notebook": "08g_palaeoclimate_consensus.ipynb",
+    "before": {
+      "cells": 27,
+      "code_lines": 462,
+      "code_cells": 15
+    },
+    "after": {
+      "cells": 21,
+      "code_lines": 396,
+      "code_cells": 10
+    }
+  },
+  {
+    "notebook": "08hij_dice_calibration_dynamics_and_scenarios.ipynb",
+    "before": {
+      "cells": 75,
+      "code_lines": 1035,
+      "code_cells": 33
+    },
+    "after": {
+      "cells": 76,
+      "code_lines": 919,
+      "code_cells": 33
+    }
+  },
+  {
+    "notebook": "08klmn_climate_scenarios_and_transition_risk.ipynb",
+    "before": {
+      "cells": 67,
+      "code_lines": 878,
+      "code_cells": 31
+    },
+    "after": {
+      "cells": 68,
+      "code_lines": 714,
+      "code_cells": 31
+    }
+  },
+  {
+    "notebook": "08pq_eeio_fundamentals_and_carbon_tiers.ipynb",
+    "before": {
+      "cells": 33,
+      "code_lines": 454,
+      "code_cells": 15
+    },
+    "after": {
+      "cells": 33,
+      "code_lines": 409,
+      "code_cells": 15
+    }
+  },
+  {
+    "notebook": "08ru_eeio_multiregion_and_trade_carbon.ipynb",
+    "before": {
+      "cells": 25,
+      "code_lines": 408,
+      "code_cells": 10
+    },
+    "after": {
+      "cells": 25,
+      "code_lines": 373,
+      "code_cells": 10
+    }
+  },
+  {
+    "notebook": "08st_eeio_carbon_tax_and_country_applications.ipynb",
+    "before": {
+      "cells": 29,
+      "code_lines": 381,
+      "code_cells": 12
+    },
+    "after": {
+      "cells": 29,
+      "code_lines": 303,
+      "code_cells": 12
+    }
+  },
+  {
+    "notebook": "09ae_emissions_forecasts_and_carbon_budgets.ipynb",
+    "before": {
+      "cells": 36,
+      "code_lines": 626,
+      "code_cells": 16
+    },
+    "after": {
+      "cells": 36,
+      "code_lines": 587,
+      "code_cells": 16
+    }
+  },
+  {
+    "notebook": "09bc_ghg_accounting_and_portfolio_intensity.ipynb",
+    "before": {
+      "cells": 26,
+      "code_lines": 234,
+      "code_cells": 12
+    },
+    "after": {
+      "cells": 26,
+      "code_lines": 234,
+      "code_cells": 12
+    }
+  },
+  {
+    "notebook": "09d_gwp_radiative_forcing.ipynb",
+    "before": {
+      "cells": 17,
+      "code_lines": 195,
+      "code_cells": 7
+    },
+    "after": {
+      "cells": 17,
+      "code_lines": 154,
+      "code_cells": 7
+    }
+  },
+  {
+    "notebook": "09fg_transition_pathways_and_commitment_tracking.ipynb",
+    "before": {
+      "cells": 35,
+      "code_lines": 842,
+      "code_cells": 13
+    },
+    "after": {
+      "cells": 37,
+      "code_lines": 359,
+      "code_cells": 13
+    }
+  },
+  {
+    "notebook": "10ab_project_appraisal_and_transition_investment.ipynb",
+    "before": {
+      "cells": 23,
+      "code_lines": 241,
+      "code_cells": 10
+    },
+    "after": {
+      "cells": 23,
+      "code_lines": 235,
+      "code_cells": 10
+    }
+  },
+  {
+    "notebook": "10cde_externalities_and_environmental_policy.ipynb",
+    "before": {
+      "cells": 37,
+      "code_lines": 496,
+      "code_cells": 17
+    },
+    "after": {
+      "cells": 38,
+      "code_lines": 354,
+      "code_cells": 17
+    }
+  },
+  {
+    "notebook": "10f_carbon_pricing_landscape.ipynb",
+    "before": {
+      "cells": 15,
+      "code_lines": 82,
+      "code_cells": 6
+    },
+    "after": {
+      "cells": 15,
+      "code_lines": 82,
+      "code_cells": 6
+    }
+  },
+  {
+    "notebook": "10g_stranded_fossil_assets.ipynb",
+    "before": {
+      "cells": 13,
+      "code_lines": 186,
+      "code_cells": 5
+    },
+    "after": {
+      "cells": 13,
+      "code_lines": 186,
+      "code_cells": 5
+    }
+  },
+  {
+    "notebook": "11abc_tracking_error_objectives_and_optimization.ipynb",
+    "before": {
+      "cells": 28,
+      "code_lines": 381,
+      "code_cells": 11
+    },
+    "after": {
+      "cells": 28,
+      "code_lines": 381,
+      "code_cells": 11
+    }
+  },
+  {
+    "notebook": "11de_decarbonization_mechanisms_and_results.ipynb",
+    "before": {
+      "cells": 32,
+      "code_lines": 582,
+      "code_cells": 14
+    },
+    "after": {
+      "cells": 33,
+      "code_lines": 538,
+      "code_cells": 14
+    }
+  },
+  {
+    "notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
+    "before": {
+      "cells": 64,
+      "code_lines": 1339,
+      "code_cells": 29
+    },
+    "after": {
+      "cells": 66,
+      "code_lines": 1016,
+      "code_cells": 29
+    }
+  },
+  {
+    "notebook": "11jk_thematic_instruments_and_core_satellite.ipynb",
+    "before": {
+      "cells": 20,
+      "code_lines": 381,
+      "code_cells": 8
+    },
+    "after": {
+      "cells": 20,
+      "code_lines": 261,
+      "code_cells": 8
+    }
+  },
+  {
+    "notebook": "12a_crop_climate_indices.ipynb",
+    "before": {
+      "cells": 11,
+      "code_lines": 56,
+      "code_cells": 4
+    },
+    "after": {
+      "cells": 11,
+      "code_lines": 56,
+      "code_cells": 4
+    }
+  },
+  {
+    "notebook": "12bcd_geography_and_climate_model_resolution.ipynb",
+    "before": {
+      "cells": 52,
+      "code_lines": 904,
+      "code_cells": 24
+    },
+    "after": {
+      "cells": 54,
+      "code_lines": 409,
+      "code_cells": 24
+    }
+  },
+  {
+    "notebook": "12efgh_vulnerability_exposure_and_losses.ipynb",
+    "before": {
+      "cells": 62,
+      "code_lines": 521,
+      "code_cells": 27
+    },
+    "after": {
+      "cells": 63,
+      "code_lines": 483,
+      "code_cells": 27
+    }
+  },
+  {
+    "notebook": "12ij_physical_hazards_and_damage_curves.ipynb",
+    "before": {
+      "cells": 22,
+      "code_lines": 213,
+      "code_cells": 8
+    },
+    "after": {
+      "cells": 22,
+      "code_lines": 213,
+      "code_cells": 8
+    }
+  },
+  {
+    "notebook": "13abcd_structural_and_jump_credit_risk.ipynb",
+    "before": {
+      "cells": 47,
+      "code_lines": 484,
+      "code_cells": 24
+    },
+    "after": {
+      "cells": 47,
+      "code_lines": 466,
+      "code_cells": 24
+    }
+  },
+  {
+    "notebook": "13ef_rating_transitions_and_climate_stress.ipynb",
+    "before": {
+      "cells": 27,
+      "code_lines": 343,
+      "code_cells": 12
+    },
+    "after": {
+      "cells": 28,
+      "code_lines": 287,
+      "code_cells": 12
+    }
+  },
+  {
+    "notebook": "13gj_conditional_default_and_portfolio_distributions.ipynb",
+    "before": {
+      "cells": 49,
+      "code_lines": 358,
+      "code_cells": 26
+    },
+    "after": {
+      "cells": 49,
+      "code_lines": 329,
+      "code_cells": 26
+    }
+  },
+  {
+    "notebook": "13hi_lgd_models_and_calibration.ipynb",
+    "before": {
+      "cells": 32,
+      "code_lines": 289,
+      "code_cells": 17
+    },
+    "after": {
+      "cells": 33,
+      "code_lines": 271,
+      "code_cells": 17
+    }
+  },
+  {
+    "notebook": "15a_copula_functions_and_diagrams.ipynb",
+    "before": {
+      "cells": 57,
+      "code_lines": 568,
+      "code_cells": 29
+    },
+    "after": {
+      "cells": 58,
+      "code_lines": 451,
+      "code_cells": 29
+    }
+  },
+  {
+    "notebook": "15b_lasso_regularization_path.ipynb",
+    "before": {
+      "cells": 25,
+      "code_lines": 278,
+      "code_cells": 10
+    },
+    "after": {
+      "cells": 25,
+      "code_lines": 274,
+      "code_cells": 10
+    }
+  },
+  {
+    "notebook": "15c_linear_programming_duality.ipynb",
+    "before": {
+      "cells": 29,
+      "code_lines": 178,
+      "code_cells": 11
+    },
+    "after": {
+      "cells": 29,
+      "code_lines": 174,
+      "code_cells": 11
+    }
+  },
+  {
+    "notebook": "15d_svm_margins_and_duality.ipynb",
+    "before": {
+      "cells": 25,
+      "code_lines": 185,
+      "code_cells": 9
+    },
+    "after": {
+      "cells": 25,
+      "code_lines": 179,
+      "code_cells": 9
+    }
+  },
+  {
+    "notebook": "16a_chap2_esg_scoring.ipynb",
+    "before": {
+      "cells": 37,
+      "code_lines": 419,
+      "code_cells": 19
+    },
+    "after": {
+      "cells": 37,
+      "code_lines": 397,
+      "code_cells": 19
+    }
+  },
+  {
+    "notebook": "16b_chap3_esg_investing.ipynb",
+    "before": {
+      "cells": 45,
+      "code_lines": 433,
+      "code_cells": 21
+    },
+    "after": {
+      "cells": 45,
+      "code_lines": 433,
+      "code_cells": 21
+    }
+  },
+  {
+    "notebook": "16c_chap5_biodiversity_dynamics.ipynb",
+    "before": {
+      "cells": 32,
+      "code_lines": 430,
+      "code_cells": 15
+    },
+    "after": {
+      "cells": 32,
+      "code_lines": 430,
+      "code_cells": 15
+    }
+  },
+  {
+    "notebook": "16d_chap5_risk_and_health_economics.ipynb",
+    "before": {
+      "cells": 29,
+      "code_lines": 267,
+      "code_cells": 14
+    },
+    "after": {
+      "cells": 29,
+      "code_lines": 263,
+      "code_cells": 14
+    }
+  },
+  {
+    "notebook": "16e_chap10_transition_risk_welfare.ipynb",
+    "before": {
+      "cells": 11,
+      "code_lines": 184,
+      "code_cells": 4
+    },
+    "after": {
+      "cells": 12,
+      "code_lines": 40,
+      "code_cells": 4
+    }
+  },
+  {
+    "notebook": "16f_chap11_carbon_portfolio_optimization.ipynb",
+    "before": {
+      "cells": 49,
+      "code_lines": 577,
+      "code_cells": 24
+    },
+    "after": {
+      "cells": 49,
+      "code_lines": 548,
+      "code_cells": 24
+    }
+  }
+]
