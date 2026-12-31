@@ -1,10 +1,10 @@
 # Advanced technical lessons
 
-The [reading table](PRECOURSE.md#reading-order) pairs each advanced lesson with the main technique it builds on. Open a notebook for prerequisites, named sections and exercises.
+Choose a question from the [reading table](PRECOURSE.md#reading-order). Each notebook starts with a small implementation, compares it with QuantToolBox and another library, and explains when the choice affects the result.
 
-Each advanced lesson connects a basic implementation, a library comparison and
-a practical conclusion. QuantToolBox is the course interface where its contract
-fits the problem. No lesson needs an earlier notebook's execution state.
+- **Can one observation change the fitted line?** Move a point in the [numerical example](https://lcrmorin.github.io/QuantToolBox/examples/robust_regression/), then use [robust and quantile regression](notebooks/hsf/comparisons/robust_quantile.ipynb) to see how the loss function changes the estimate.
+- **Which prediction errors can we ignore?** Compare the [classification margin](https://lcrmorin.github.io/QuantToolBox/examples/svm/#classification) with the [regression tolerance](https://lcrmorin.github.io/QuantToolBox/examples/svm/#regression). In [support-vector regression](notebooks/hsf/comparisons/svm_regression.ipynb), identify which observations determine the fit.
+- **What changes when the portfolio target moves?** In [portfolio optimization](notebooks/hsf/comparisons/portfolio_optimization.ipynb), trace the effect of constraints and see which calculations can be reused across solves.
 
 ## Run the lessons
 
@@ -17,8 +17,6 @@ jupyter lab
 
 For package development, use the [editable checkout](README.md#developing-the-package-and-notebooks-together).
 
-The extra portfolio and differentiation libraries are needed only for these
-comparisons. Library versions are recorded in the execution results. No lesson
-downloads market data or depends on an earlier notebook's execution state.
+The comparison libraries include portfolio optimization and numerical differentiation tools. Each lesson runs independently with local inputs.
 
 [HSF course](INDEX.md#main-hsf-course)

@@ -2,11 +2,13 @@
 
 Explore the concepts and quantitative models in Thierry Roncalli's *Handbook of Sustainable Finance* through Jupyter lessons, plots and worked examples. The course connects ESG measurement and investment decisions to biodiversity, climate economics and financial risk. Shared calculations use [QuantToolBox](https://github.com/lcrmorin/QuantToolBox).
 
-Start with the [technical pre-course](PRECOURSE.md) if you need the numerical or statistical background, or choose a chapter below. Follow **Main** for the sequence through the portfolio capstone. Choose **Advanced** for deeper applications and the six longer exercises. Use the [quick course table](INDEX.md) to compare both routes, the [reading guide](LESSONS.md) for advice on working through a lesson, and the [setup instructions](#setup) to run the notebooks. Each lesson identifies its data sources and any missing inputs.
+Start with a question below or review the [technical pre-course](PRECOURSE.md). The **Main** lessons lead to a portfolio decision in Chapter 14. **Advanced** lessons explore specialist applications and longer problems.
+
+[Course table](INDEX.md) · [Reading guide](LESSONS.md) · [Setup](#setup)
 
 ## Choose a starting question
 
-- **Can two scores rank the same company differently?** Start with [measurement](#chapter-1), compare [scoring rules](#chapter-2) and try Exercise 2.1.
+- **Can two scores rank the same company differently?** Start with [measurement](#chapter-1), compare [scoring rules](#chapter-2) and try [Exercise 2.1](notebooks/hsf/16a_chap2_esg_scoring.ipynb).
 - **How much can we cut portfolio emissions exposure?** Follow [factor risk](#chapter-3), [carbon accounting](#chapter-9) and [constrained portfolios](#chapter-11). Write an investment memo for the [capstone](#chapter-14).
 - **How does a scenario become a loss?** Connect [climate dynamics](#chapter-8) to [physical damage](#chapter-12) and [credit stress](#chapter-13). At each step, identify the additional assumption that links the two models.
 
@@ -128,14 +130,15 @@ The book's technical appendix is covered by the [technical pre-course](PRECOURSE
 
 ## 16. Applied exercises
 
-Each **Advanced** exercise opens in its own notebook so you can attempt the problem before reading the worked solution. Their numbers identify the chapter being practised: **Exercise 5.2** is the second exercise for Chapter 5. Short review questions inside lessons are separate from this collection.
+Choose an **Advanced** exercise after its corresponding chapter. The first number identifies that chapter. For example, **5.2** is the second exercise for Chapter 5. Each notebook opens with the full problem and follows it with numbered solutions.
 
-Choose [ESG scoring (2.1)](notebooks/hsf/16a_chap2_esg_scoring.ipynb), [ESG-constrained portfolios (3.1)](notebooks/hsf/16b_chap3_esg_investing.ipynb), [species-richness dynamics (5.1)](notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb), [food security and health valuation (5.2)](notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb), [consumer welfare (10.1)](notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb), or [carbon-constrained bond portfolios (11.1)](notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb) after completing the corresponding chapter.
+- **Scores and portfolios.** Compare [ESG scoring rules (2.1)](notebooks/hsf/16a_chap2_esg_scoring.ipynb), then examine how [ESG constraints change holdings (3.1)](notebooks/hsf/16b_chap3_esg_investing.ipynb).
+- **Biodiversity and health.** Explore [species-richness dynamics (5.1)](notebooks/hsf/16c_chap5_biodiversity_dynamics.ipynb) or compare [food security and health valuation measures (5.2)](notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb).
+- **Transition costs.** Study [consumer welfare (10.1)](notebooks/hsf/16e_chap10_transition_risk_welfare.ipynb) or measure the active risk of [carbon-constrained bond portfolios (11.1)](notebooks/hsf/16f_chap11_carbon_portfolio_optimization.ipynb).
 
 ## Numerical examples
 
-To isolate one calculation, open the [QuantToolBox examples](https://lcrmorin.github.io/QuantToolBox/examples/).
-For instance, [one bond](https://lcrmorin.github.io/QuantToolBox/examples/bond/) shows how much the duration approximation misses. [Chapter 4](#chapter-4) asks how to compare two bonds’ yields when their payment schedules differ.
+Use the [QuantToolBox examples](https://lcrmorin.github.io/QuantToolBox/examples/) to isolate a calculation before applying it. Price [one bond](https://lcrmorin.github.io/QuantToolBox/examples/bond/) and measure the error in a duration approximation. Then ask in [Chapter 4](#chapter-4) whether a difference in yields can be attributed to a green label. For portfolios, compare [four assets with and without short sales](https://lcrmorin.github.io/QuantToolBox/examples/mean_variance/) before studying the effect of ESG constraints in [Chapter 3](#chapter-3).
 
 The same six fictional companies appear in [numerical foundations](notebooks/hsf/00_tutorial.ipynb#decision-dates), [carbon accounting](notebooks/hsf/09bc_ghg_accounting_and_portfolio_intensity.ipynb#part-09c) and the [capstone](#chapter-14). Start with a late filing, choose a way to aggregate the observations and then decide which trades the client can make. Each lesson loads its own inputs.
 

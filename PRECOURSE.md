@@ -1,12 +1,8 @@
 # Technical pre-course
 
-The lessons assume you already use Python. Follow the [shared setup](README.md#setup), then start with a portfolio whose labels are out of order. An apparently reasonable number can change when a row moves or a filing arrives late. The [first lesson](notebooks/hsf/00_tutorial.ipynb#portfolio-labels) uses these mistakes to motivate the numerical methods.
+How can changing the order of two rows change a portfolio’s return? In [numerical foundations](notebooks/hsf/00_tutorial.ipynb#portfolio-labels), you’ll match weights to companies by name and decide which reports you could have used on the day of a trade. The lessons assume you already use Python. Follow the [shared setup](README.md#setup) before you start.
 
-Use NumPy, pandas and SciPy for the numerical foundations, and QuantToolBox for
-its statistical and optimization methods. Comparisons explain the toolbox's
-choices, benefits and limits.
-
-For a shorter numerical illustration, use the [QuantToolBox examples](https://lcrmorin.github.io/QuantToolBox/examples/). Each linked example isolates one calculation. The lessons below develop the method and show when it is useful.
+For a quick calculation, try a [50/50 portfolio](https://lcrmorin.github.io/QuantToolBox/examples/basics_portfolio/). To see why the question matters for the choice of model, compare [predicting a delivery time with predicting a delay](https://lcrmorin.github.io/QuantToolBox/examples/basics_regression/) before lessons 5 and 6.
 
 ## Reading order
 
@@ -20,7 +16,7 @@ Follow **Main** to learn the techniques used across the course. Pick an **Advanc
 | 4 | [Constrained optimization](notebooks/hsf/15c_linear_programming_duality.ipynb) | [Portfolio objectives and repeated solves](notebooks/hsf/comparisons/portfolio_optimization.ipynb) |
 | 5 | [Linear models and regularization](notebooks/hsf/00a_linear_models.ipynb) | [Robust and quantile regression](notebooks/hsf/comparisons/robust_quantile.ipynb); [kernel methods](notebooks/hsf/comparisons/kernel_methods.ipynb); [restricted estimation](notebooks/hsf/comparisons/restricted_estimators.ipynb) |
 | 6 | [Logistic regression and SVM](notebooks/hsf/15d_svm_margins_and_duality.ipynb) | [Support-vector regression](notebooks/hsf/comparisons/svm_regression.ipynb) |
-| 7 | [Dates and available information](notebooks/hsf/00_tutorial.ipynb#decision-dates) | [Rolling statistics](notebooks/hsf/comparisons/rolling_statistics.ipynb); [time-series models: Markov chains, VAR and Kalman filtering](notebooks/hsf/comparisons/time_series_models.ipynb) |
+| 7 | [Revisit decision dates from lesson 1](notebooks/hsf/00_tutorial.ipynb#decision-dates) | [Rolling statistics](notebooks/hsf/comparisons/rolling_statistics.ipynb); [Markov chains, VAR and Kalman filtering](notebooks/hsf/comparisons/time_series_models.ipynb) |
 
 For physical modeling, foundations and numerical methods provide a short route.
 For statistical modeling, you can defer numerical methods. Optimization precedes
@@ -30,7 +26,7 @@ familiar when you study coefficient paths.
 Probability models describe distributions and dependence. Time-series models add
 temporal order, transitions and information available at each date. For the
 rating-transition application, you can read the [Markov section](notebooks/hsf/comparisons/time_series_models.ipynb#markov-chains)
-directly after probability; the later VAR and Kalman sections use linear models.
+directly after probability. The VAR and Kalman sections use linear models.
 
 See the [setup for advanced lessons](COMPARISONS.md#run-the-lessons) for additional dependencies.
 [Structured records and multidimensional arrays](docs/reference/00_tutorial.md)

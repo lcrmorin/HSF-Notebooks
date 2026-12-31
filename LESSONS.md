@@ -1,34 +1,16 @@
 # Reading the course
 
-Start with the [technical pre-course](PRECOURSE.md) if you need the numerical or
-statistical background. Each technical lesson combines explanations, algorithms,
-library use and worked examples. You can also open an [HSF chapter](README.md#main-hsf-course)
-directly and follow its prerequisite links when a method is unfamiliar.
+Choose a question in the [chapter guide](README.md#choose-a-starting-question) or use the [quick course table](INDEX.md). **Main** leads to the portfolio capstone. **Advanced** includes specialist applications and six longer exercises. A few Main lessons have Advanced sections you can return to later.
 
-The [quick course table](INDEX.md) separates the two routes. **Main** takes you through the chapter sequence and the portfolio capstone. **Advanced** includes specialist applications and the six longer exercises. A Main lesson can also contain an Advanced section that you can return to later.
+Follow the [shared setup](README.md#setup) once. Each notebook runs on its own. If a method is unfamiliar, follow its prerequisite link to the [technical pre-course](PRECOURSE.md).
 
 ## Working through a lesson
 
-Read the question and identify the inputs, units and assumptions before running
-the calculation. Run the notebook from top to bottom, then use its figures and
-tables to explain what changes across scenarios. Pause at each question to predict the sign, scale or shape of the result. In Chapter 16, attempt the numbered tasks before reading the matching solution parts. They are linked from their related chapters, with numbering
-explained in [Chapter 16](README.md#chapter-16): **Exercise 5.2** is the second applied
-exercise for Chapter 5. These numbers identify the longer applied exercises;
-the short end-of-lesson review questions are separate.
+Before running a calculation, identify the inputs, units and assumptions. Predict the sign of a coefficient or the shape of a curve. Run the cells in order, then use the figure or table to explain any surprise. When a lesson moves to a new case, check which inputs have changed.
 
-Related topics may appear as named parts of one notebook. Each part states its own
-inputs. A fitted value in one part is not automatically an input to the next.
-Application-specific equations stay beside the financial or environmental model
-that uses them. When a method benefits from being built step by step, the teaching
-section defines a small implementation and compares it with QuantToolBox. Later
-applications use the package function. Longer applied exercises stay in their own
-notebooks.
+In the technical lessons, compare a small implementation with QuantToolBox on the same inputs. In the applications, use the package function and focus on the decision. A check on a probability sum, a portfolio limit or an accounting balance tells you which assumption to revisit if a result looks wrong.
 
-Short checks guard quantities with a clear meaning, such as a probability sum,
-a portfolio constraint or an accounting balance. Data sources and missing inputs
-are described where they affect the interpretation.
-
-Use the [shared setup](README.md#setup) to run the notebooks.
+Try the short review questions at the end of each lesson. For a longer problem, follow the chapter’s link to [Chapter 16](README.md#chapter-16). For example, [Exercise 5.2](notebooks/hsf/16d_chap5_risk_and_health_economics.ipynb) is the second exercise for Chapter 5. Attempt each numbered part before reading its matching solution.
 
 ## Reading a comparison
 

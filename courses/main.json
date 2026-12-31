@@ -659,6 +659,7 @@
           "reading_label": "Sustainable portfolio capstone",
           "track": "Main",
           "examples": [
+            "sessions",
             "constraints",
             "trading_costs"
           ]
@@ -694,7 +695,11 @@
             "anchor": "exercise-3-1"
           },
           "reading_label": "Exercise 3.1: ESG-constrained portfolios",
-          "track": "Advanced"
+          "track": "Advanced",
+          "examples": [
+            "mean_variance",
+            "constraints"
+          ]
         },
         {
           "title": "Species-richness dynamics",
@@ -720,7 +725,10 @@
             "anchor": "exercise-5-2"
           },
           "reading_label": "Exercise 5.2: Food security and health valuation",
-          "track": "Advanced"
+          "track": "Advanced",
+          "examples": [
+            "credit_counts"
+          ]
         },
         {
           "title": "Consumer welfare after a price change",
@@ -746,7 +754,10 @@
             "anchor": "exercise-11-1"
           },
           "reading_label": "Exercise 11.1: Carbon-constrained bond portfolios",
-          "track": "Advanced"
+          "track": "Advanced",
+          "examples": [
+            "constraints"
+          ]
         }
       ],
       "introduction": "These longer exercises apply ideas from earlier chapters. The first number identifies the chapter being practised: Exercise 5.2 is the second applied exercise for Chapter 5. Start with the linked chapter, then work through the problem inputs, calculations and interpretation."

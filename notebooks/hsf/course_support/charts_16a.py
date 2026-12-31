@@ -1,7 +1,5 @@
 """Chart layouts for 16a_chap2_esg_scoring."""
 
-import numpy as np
-import pandas as pd
 import matplotlib.pyplot as plt
 
 
@@ -16,7 +14,7 @@ def plot_esg_bucket_transition_and_turnover_matrices_34(
         "-",
         color=color_blue,
         linewidth=2.0,
-        label="Question 3.a ($s_1$)",
+        label="Fixed cutoffs",
     )
     ax.plot(
         100 * sigma_grid,
@@ -24,7 +22,7 @@ def plot_esg_bucket_transition_and_turnover_matrices_34(
         "--",
         color=color_red,
         linewidth=2.0,
-        label="Question 3.b ($s_2$)",
+        label="Quartiles",
     )
     ax.plot(
         100 * sigma_grid,
@@ -32,12 +30,12 @@ def plot_esg_bucket_transition_and_turnover_matrices_34(
         ":",
         color=color_green,
         linewidth=2.0,
-        label="Question 3.c ($s_3$)",
+        label="10th, 50th and 90th percentiles",
     )
-    ax.set_xlabel("$\\sigma$ (in %)")
-    ax.set_ylabel("Turnover (in %)")
+    ax.set_xlabel("Noise standard deviation (% of score scale)")
+    ax.set_ylabel("Companies changing bucket (%)")
     ax.set_xlim(0, 25)
-    ax.set_ylim(0, 20)
+    ax.set_ylim(bottom=0)
     ax.legend()
     ax.grid(True, alpha=0.3)
     plt.show()

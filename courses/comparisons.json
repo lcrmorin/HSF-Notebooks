@@ -52,7 +52,8 @@
       ],
       "conclusion": "Start with QuantToolBox's `gaussian_mixture_fit` for ordinary two-component fitting: it exposes the sklearn fit through the package's mixture representation and connects to its risk calculations. Use `estimate_em_mixture` to inspect EM or hold mixing weights fixed. The direct sklearn calculation is a reference for the shared fitting problem. Neither agreement nor a fitted component identifies an economic stress regime without further evidence.\n\nUse QuantToolBox’s copula density and simulation functions to keep marginal choices and dependence explicit. The analytic lognormal identity verifies this NORTA calibration; arbitrary marginals need their own calibration. Matching a correlation does not identify a unique dependence model.",
       "examples": [
-        "library_fits"
+        "library_fits",
+        "copulas"
       ]
     },
     {
@@ -78,7 +79,7 @@
       ],
       "conclusion": "QuantToolBox fits the fixed-scale Huber objective and reports sandwich covariance. The hand iteration shows which residuals lose influence. The public statsmodels fit agrees at the same fixed scale. Estimating the scale changes where downweighting begins, so its coefficients can differ even when both optimizers converge.\n\nUse QuantToolBox's `quantile_regression` for the course's multi-quantile fits and residual-slack outputs. It already delegates the numerical solve to SciPy HiGHS, so the wrapper adds a consistent interface without another LP implementation. Use sklearn's estimator when pipeline integration is needed. Under nonuniqueness, compare pinball objectives and feasibility rather than demanding identical coefficients.",
       "examples": [
-        "regression"
+        "robust_regression"
       ]
     },
     {
@@ -138,7 +139,7 @@
       ],
       "conclusion": "Start with QuantToolBox's `svm_regression` for ordinary linear epsilon-insensitive fitting. It uses sklearn while preserving the package's coefficient, slack and original-row dual outputs. Use the explicit QP functions to teach constraints or fit the separate least-squares SVM model. The adapter does not hide standardization or change the penalty convention; the CVXPY objective is the independent reference for this example.",
       "examples": [
-        "svr"
+        "svm"
       ]
     },
     {
@@ -157,7 +158,10 @@
           "title": "Rolling statistics: stable centering and causal initialization"
         }
       ],
-      "conclusion": "Use the toolbox rolling correlation for its paired-return definition. Centring helps avoid cancellation when comparing large offsets in pandas. For a trading signal, pass an annualized `initial_volatility` known before the first observation. Check that revising tomorrow’s data leaves today’s signal unchanged. Use the full-sample initialization only for retrospective analysis."
+      "conclusion": "Use the toolbox rolling correlation for its paired-return definition. Centring helps avoid cancellation when comparing large offsets in pandas. For a trading signal, pass an annualized `initial_volatility` known before the first observation. Check that revising tomorrow’s data leaves today’s signal unchanged. Use the full-sample initialization only for retrospective analysis.",
+      "examples": [
+        "basics_rolling"
+      ]
     },
     {
       "id": "time_series_models",

@@ -15,6 +15,7 @@
       "order": 1,
       "notebook": "notebooks/hsf/00_tutorial.ipynb",
       "examples": [
+        "basics_portfolio",
         "sessions",
         "trading_costs"
       ]
@@ -34,7 +35,8 @@
       "order": 2,
       "notebook": "notebooks/hsf/00b_numerical_methods.ipynb",
       "examples": [
-        "bond"
+        "bond",
+        "interpolation"
       ]
     },
     {
@@ -69,6 +71,7 @@
       "order": 4,
       "notebook": "notebooks/hsf/15c_linear_programming_duality.ipynb",
       "examples": [
+        "projections",
         "constraints"
       ]
     },
@@ -91,6 +94,7 @@
       "order": 5,
       "notebook": "notebooks/hsf/00a_linear_models.ipynb",
       "examples": [
+        "basics_regression",
         "regression"
       ]
     },
@@ -111,6 +115,7 @@
       "order": 6,
       "notebook": "notebooks/hsf/15d_svm_margins_and_duality.ipynb",
       "examples": [
+        "basics_regression",
         "svm"
       ]
     }

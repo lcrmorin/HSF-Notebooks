@@ -56,17 +56,36 @@ def test_example_links_work_in_both_directions(guides):
         for m in _modules()
     }
     linked = {slug for links in routes.values() for slug in links}
-    for slug in linked:
-        assert "```python" in guides[slug], slug
-        assert f"({slug}.md)" in guides["index"], slug
+    gallery = {
+        slug for slug in re.findall(r"\]\(([a-z_]+)\.md\)", guides["index"])
+        if "```python" in guides[slug]
+    }
+    assert linked == gallery
+
+    # These three numerical guides are self-contained. Lessons use them for
+    # a calculation, while the guides have no course prerequisites.
+    standalone = {"copulas", "interpolation", "projections"}
+    for slug in sorted(gallery):
         targets = re.findall(re.escape(LESSONS) + r"([^\s)]+)", guides[slug])
-        assert targets, slug
+        assert targets or slug in standalone, slug
         for target in targets:
             path, _, anchor = target.partition("#")
             assert slug in routes[path], (slug, target)
             if anchor:
                 cells = json.loads((lesson_dir / path).read_text())["cells"]
                 assert any(f'id="{anchor}"' in "".join(c["source"]) for c in cells), target
+
+
+def test_example_section_links_reach_the_named_heading(guides):
+    for module in _modules():
+        lesson = json.loads((ROOT / module["notebook"]).read_text())
+        prose = "\n".join(
+            "".join(c["source"]) for c in lesson["cells"] if c["cell_type"] == "markdown"
+        )
+        for slug, anchor in re.findall(re.escape(EXAMPLES) + r"([a-z_]+)/#([\w-]+)", prose):
+            headings = re.findall(r"^#{1,6} +(.+)$", guides[slug], re.MULTILINE)
+            slugs = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings}
+            assert anchor in slugs or f'id="{anchor}"' in guides[slug], (slug, anchor)
 
 
 def _first_block(page, monkeypatch):
