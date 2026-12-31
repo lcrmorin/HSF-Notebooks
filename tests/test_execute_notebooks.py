@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
 import sys
 import uuid
 from pathlib import Path
@@ -145,7 +146,7 @@ print(json.dumps(dict(toolbox=str(Path(quanttoolbox.__file__).resolve()),
     )
     assert environment["verified"] is True
     assert environment["quanttoolbox_source"] == payload["toolbox"] == expected
-    assert environment["executable"] == payload["executable"] == sys.executable
+    assert os.path.abspath(environment["executable"]) == os.path.abspath(payload["executable"]) == os.path.abspath(sys.executable)
     assert environment["cwd"] == payload["cwd"] == str(lesson.parent.resolve())
     assert environment["packages"]["numpy"] == payload["numpy"]
     assert len(environment["quanttoolbox_source_sha256"]) == 64
@@ -180,7 +181,7 @@ def test_failed_bootstrap_preserves_original_and_does_not_run_lesson(
     assert result["error_stage"] == "bootstrap"
     assert "broken local checkout" in result["error"]
     assert result["environment"]["verified"] is False
-    assert result["environment"]["executable"] == sys.executable
+    assert os.path.abspath(result["environment"]["executable"]) == os.path.abspath(sys.executable)
     assert lesson.read_bytes() == original
     assert not marker.exists()
     assert result["executed_cells"] == 0
@@ -333,3 +334,22 @@ def test_pair_discovery_preserves_kind_and_unique_report_labels(tmp_path, monkey
     assert runner._discover_notebooks(["01*"], "implementation") == [
         root / "implementations/01_example.ipynb"
     ]
+
+def test_output_directory_keeps_source_unchanged(tmp_path, kernel_factory):
+    path = tmp_path / "lesson.ipynb"
+    original = _notebook(path, "print('new copy')")
+    dest = tmp_path / "executed"
+    result = runner.run_notebook(path, kernel_factory(), 120, tmp_path, output_dir=dest)
+    assert result["status"] == "passed", result["error"]
+    assert path.read_bytes() == original
+    assert nbformat.read(dest / path.name, as_version=4).cells[1].outputs[0].text == "new copy\n"
+
+
+def test_runner_rejects_source_output_directory():
+    with pytest.raises(SystemExit):
+        runner.main(["--output-dir", str(runner.ROOT / "notebooks" / "hsf")])
+
+
+def test_runner_selects_one_import_mode(tmp_path):
+    with pytest.raises(SystemExit):
+        runner.main(["--installed", "--toolbox-source", str(tmp_path)])

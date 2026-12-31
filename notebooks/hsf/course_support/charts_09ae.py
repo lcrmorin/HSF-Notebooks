@@ -11,7 +11,7 @@ def plot_2_fitted_trend_extrapolation_vs_re_anchoring_to_the_las_10(
     "Draw 2. Fitted-trend extrapolation vs. re-anchoring to the last observation."
     fig, ax = plt.subplots(figsize=(9, 5.5))
     ax.plot(
-        t, CE, "-o", color="tab:blue", markersize=6, linewidth=1.5, label="Observed"
+        t, CE, "-o", color="#2466a0", markersize=6, linewidth=1.5, label="Observed"
     )
     ax.plot(x_ols, y_ols, "--", color="black", linewidth=1.75, label="Fitted")
     ax.axvline(2020, linestyle=":", color="black", linewidth=1.5)
@@ -19,7 +19,7 @@ def plot_2_fitted_trend_extrapolation_vs_re_anchoring_to_the_las_10(
         x_hat,
         y_hat1,
         "o-",
-        color="tab:red",
+        color="#b33746",
         markersize=5,
         linewidth=1.5,
         markevery=2,
@@ -29,7 +29,7 @@ def plot_2_fitted_trend_extrapolation_vs_re_anchoring_to_the_las_10(
         x_hat,
         y_hat2,
         "-o",
-        color="tab:green",
+        color="#007569",
         markersize=5,
         linewidth=1.5,
         markevery=(1, 2),
@@ -49,9 +49,9 @@ def plot_2_fitted_trend_extrapolation_vs_re_anchoring_to_the_las_10(
         f"Constant gap: {offset:.2f}",
         va="center",
     )
-    ax.text(2008, 67.5, "In-sample", fontsize=10, color="tab:blue", fontweight="bold")
+    ax.text(2008, 67.5, "In-sample", fontsize=10, color="#2466a0", fontweight="bold")
     ax.text(
-        2031.5, 67.5, "Extrapolation", fontsize=10, color="tab:red", fontweight="bold"
+        2031.5, 67.5, "Extrapolation", fontsize=10, color="#b33746", fontweight="bold"
     )
     ax.set_xticks(range(2000, 2051, 10))
     ax.set_xlim(2006, 2050)
@@ -69,7 +69,7 @@ def plot_3_linear_vs_log_linear_exponential_trend_forecast_12(
     "Draw 3. Linear vs. log-linear (exponential) trend forecast."
     fig, ax = plt.subplots(figsize=(9, 5.5))
     ax.plot(
-        t, CE, "-o", color="tab:blue", markersize=6, linewidth=1.5, label="Observed"
+        t, CE, "-o", color="#2466a0", markersize=6, linewidth=1.5, label="Observed"
     )
     ax.axvline(2020, linestyle=":", color="black", linewidth=1.5)
     ax.plot(x_log, y_log_curve, "--", color="black", linewidth=1.75, label="Fitted")
@@ -77,7 +77,7 @@ def plot_3_linear_vs_log_linear_exponential_trend_forecast_12(
         x_hat,
         y_hat1,
         "-o",
-        color="tab:red",
+        color="#b33746",
         markersize=5,
         linewidth=1.5,
         markevery=2,
@@ -87,15 +87,15 @@ def plot_3_linear_vs_log_linear_exponential_trend_forecast_12(
         x_hat,
         y_hat2,
         "--s",
-        color="tab:green",
+        color="#007569",
         markersize=7,
         linewidth=1.5,
         markevery=(1, 2),
         label="Log-linear trend",
     )
-    ax.text(2008, 67.5, "In-sample", fontsize=10, color="tab:blue", fontweight="bold")
+    ax.text(2008, 67.5, "In-sample", fontsize=10, color="#2466a0", fontweight="bold")
     ax.text(
-        2031.5, 67.5, "Out-of-sample", fontsize=10, color="tab:red", fontweight="bold"
+        2031.5, 67.5, "Out-of-sample", fontsize=10, color="#b33746", fontweight="bold"
     )
     ax.set_xticks(range(2000, 2051, 10))
     ax.set_xlim(2006, 2050)

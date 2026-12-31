@@ -25,7 +25,10 @@
           "title": "Numerical differentiation: error versus function evaluations"
         }
       ],
-      "conclusion": "Use QuantToolBox's `bisection` for its compact batch interface and explicit NaN failure convention; use `bisection2` when the calculation must thread state between evaluations. SciPy's elementwise solver is a useful alternative for pure, broadcastable functions when its measured performance matters. This workload can favor SciPy on time; it does not establish equivalence for state-dependent callbacks. Match failure handling as well as root accuracy.\n\nUse QuantToolBox's spline functions when you need its coefficient representation, smoothing-parameter convention, linear extrapolation and integral interface together. Standard fitting uses SciPy internally; the direct SciPy calculation explains the boundary and parameter mapping. The wrapper also handles the linear endpoint and small knot sets explicitly. Inversion is a separate API, not evaluated in this lesson.\n\nUse QuantToolBox's lightweight fixed-step gradient and Hessian routines when their documented step convention and evaluation cost fit the calculation. Check them against analytic derivatives when available; numdifftools adds an adaptive diagnostic. The error plot explains why a smaller step is not always more accurate. Good derivatives alone do not establish that an estimator's covariance assumptions are appropriate."
+      "conclusion": "Use QuantToolBox’s bisection for uniform batches or its stateful variant when one calculation passes information to the next. SciPy’s elementwise solver can reduce evaluations on independent tasks. Compare residuals and the failure mask before exchanging solvers. These residuals measure the root of the discretized integral. The integration grid introduces a second source of error.\n\nUse QuantToolBox's spline functions when you need its coefficient representation, smoothing-parameter convention, linear extrapolation and integral interface together. Standard fitting uses SciPy internally; the direct SciPy calculation explains the boundary and parameter mapping. The wrapper also handles the linear endpoint and small knot sets explicitly. Inversion is a separate API, not evaluated in this lesson.\n\nOn the right, coarse steps average over too much curvature. On the left, subtracting nearly equal floating-point numbers loses precision. The lowest point on the curve depends on the function, its scale and the machine precision. A fixed-step toolbox calculation is useful when that region is known. An adaptive estimate provides an additional diagnostic when it is uncertain.",
+      "examples": [
+        "building_blocks"
+      ]
     },
     {
       "id": "probability_models",
@@ -47,7 +50,10 @@
           "title": "Copulas and transformed sampling"
         }
       ],
-      "conclusion": "Start with QuantToolBox's `gaussian_mixture_fit` for ordinary two-component fitting: it exposes the sklearn fit through the package's mixture representation and connects to its risk calculations. Use `estimate_em_mixture` to inspect EM or hold mixing weights fixed. The direct sklearn calculation is a reference for the shared fitting problem. Neither agreement nor a fitted component identifies an economic stress regime without further evidence."
+      "conclusion": "Start with QuantToolBox's `gaussian_mixture_fit` for ordinary two-component fitting: it exposes the sklearn fit through the package's mixture representation and connects to its risk calculations. Use `estimate_em_mixture` to inspect EM or hold mixing weights fixed. The direct sklearn calculation is a reference for the shared fitting problem. Neither agreement nor a fitted component identifies an economic stress regime without further evidence.\n\nUse QuantToolBox’s copula density and simulation functions to keep marginal choices and dependence explicit. The analytic lognormal identity verifies this NORTA calibration; arbitrary marginals need their own calibration. Matching a correlation does not identify a unique dependence model.",
+      "examples": [
+        "library_fits"
+      ]
     },
     {
       "id": "robust_quantile",
@@ -70,7 +76,10 @@
           "title": "Quantile regression: pinball loss and linear programming"
         }
       ],
-      "conclusion": "Use QuantToolBox's `huber_regression` when you want the fixed-unit loss illustrated here, its sandwich covariance and the package's custom-score interface. The basic IRLS calculation explains those choices. Statsmodels RLM is useful when you specifically want an estimated residual scale and its inference conventions; that is a different estimator, not a numerically interchangeable default. The private-hook subclass is only a matched-scale reference.\n\nUse QuantToolBox's `quantile_regression` for the course's multi-quantile fits and residual-slack outputs. It already delegates the numerical solve to SciPy HiGHS, so the wrapper adds a consistent interface without another LP implementation. Use sklearn's estimator when pipeline integration is needed. Under nonuniqueness, compare pinball objectives and feasibility rather than demanding identical coefficients."
+      "conclusion": "QuantToolBox fits the fixed-scale Huber objective and reports sandwich covariance. The hand iteration shows which residuals lose influence. The public statsmodels fit agrees at the same fixed scale. Estimating the scale changes where downweighting begins, so its coefficients can differ even when both optimizers converge.\n\nUse QuantToolBox's `quantile_regression` for the course's multi-quantile fits and residual-slack outputs. It already delegates the numerical solve to SciPy HiGHS, so the wrapper adds a consistent interface without another LP implementation. Use sklearn's estimator when pipeline integration is needed. Under nonuniqueness, compare pinball objectives and feasibility rather than demanding identical coefficients.",
+      "examples": [
+        "regression"
+      ]
     },
     {
       "id": "kernel_methods",
@@ -127,7 +136,10 @@
           "title": "Support-vector regression: the epsilon tube"
         }
       ],
-      "conclusion": "Start with QuantToolBox's `svm_regression` for ordinary linear epsilon-insensitive fitting. It uses sklearn while preserving the package's coefficient, slack and original-row dual outputs. Use the explicit QP functions to teach constraints or fit the separate least-squares SVM model. The adapter does not hide standardization or change the penalty convention; the CVXPY objective is the independent reference for this example."
+      "conclusion": "Start with QuantToolBox's `svm_regression` for ordinary linear epsilon-insensitive fitting. It uses sklearn while preserving the package's coefficient, slack and original-row dual outputs. Use the explicit QP functions to teach constraints or fit the separate least-squares SVM model. The adapter does not hide standardization or change the penalty convention; the CVXPY objective is the independent reference for this example.",
+      "examples": [
+        "svr"
+      ]
     },
     {
       "id": "rolling_statistics",
@@ -145,7 +157,7 @@
           "title": "Rolling statistics: stable centering and causal initialization"
         }
       ],
-      "conclusion": "Use QuantToolBox's rolling implementation when its paired-return definition is the intended statistic. The centered pandas recipe verifies the demonstrated ordinary-correlation overlap. Keep the legacy toolbox EWMA initialization for reproducing historical calculations; use the explicit causal recipe for forecasting, where future observations must not change earlier estimates. These are different definitions, so the choice must remain visible."
+      "conclusion": "Use the toolbox rolling correlation for its paired-return definition. Centring helps avoid cancellation when comparing large offsets in pandas. For a trading signal, pass an annualized `initial_volatility` known before the first observation. Check that revising tomorrow’s data leaves today’s signal unchanged. Use the full-sample initialization only for retrospective analysis."
     },
     {
       "id": "time_series_models",
@@ -173,7 +185,11 @@
           "title": "Kalman filtering: state timing and missing observations"
         }
       ],
-      "conclusion": "Use QuantToolBox's `varx_estimate` for the course's lagged regressions and its shared VARX restriction and row-alignment conventions. Statsmodels verifies the unrestricted overlap and supplies a richer forecast and impulse-response interface when those tools are needed. Do not silently drop missing rows: compressing time changes the lag model. This comparison validates the ordinary fit, not every restricted VARX case.\n\nUse QuantToolBox's small explicit filter to follow prediction, innovation and update timing, including its documented singular-support convention. Statsmodels is the reference for the regular scalar case and adds missing-data workflows, smoothing and estimation. Matching this example does not validate impossible deterministic observations or make every initialization convention equivalent."
+      "conclusion": "A transition matrix models probabilities over discrete states. A stationary distribution describes long-run occupancy only under appropriate chain conditions; an absorbing state represents an irreversible transition in this model. QuantToolBox supplies the course’s transition and credit-risk applications; these small matrix calculations explain the underlying probabilities.\n\nCompare the forecasts with a simple baseline on withheld dates. For equally spaced monthly data, use `missing=\"preserve\"` to exclude an affected response and the rows whose lags use it. Dropping rows before constructing lags treats the next available observation as one month later, even after a gap. Use the toolbox when coefficient restrictions or explicit row conventions matter. Statsmodels also provides impulse responses and forecasts.\n\nUse QuantToolBox's small explicit filter to follow prediction, innovation and update timing, including its documented singular-support convention. Statsmodels is the reference for the regular scalar case and adds missing-data workflows, smoothing and estimation. Matching this example does not validate impossible deterministic observations or make every initialization convention equivalent.",
+      "examples": [
+        "time_series",
+        "whittle"
+      ]
     },
     {
       "id": "portfolio_optimization",
@@ -196,7 +212,11 @@
           "title": "Repeated optimization: construction, reuse and direct solves"
         }
       ],
-      "conclusion": "Use QuantToolBox's portfolio functions to keep the course's target searches, benchmark-relative objectives and constraints in one interface. Standard libraries provide useful references after matching covariance units and penalty scaling. Unconstrained equal-risk contributions agree. With binding bounds, the toolbox tunes a log penalty with absolute bounds, while skfolio bounds a normalized homogeneous portfolio: both match their own explicit formulation, and neither is a substitute for the other's model. Keep Black–Litterman mean uncertainty distinct from asset covariance.\n\nUse QuantToolBox's `ReusableQP` for repeated scenarios with fixed matrix structure: it retains the package's penalties, feasibility diagnostics and failure handling while avoiding repeated construction. The direct OSQP recipe shows a narrower performance option for simple fixed QPs. Evaluate that option only when a consumer needs it; timings here include batch construction, depend on the workload and are not correctness thresholds."
+      "conclusion": "Use QuantToolBox's portfolio functions to keep the course's target searches, benchmark-relative objectives and constraints in one interface. Standard libraries provide useful references after matching covariance units and penalty scaling. Unconstrained equal-risk contributions agree. With binding bounds, the toolbox tunes a log penalty with absolute bounds, while skfolio bounds a normalized homogeneous portfolio: both match their own explicit formulation, and neither is a substitute for the other's model. Keep Black–Litterman mean uncertainty distinct from asset covariance.\n\nUse QuantToolBox's `ReusableQP` for repeated scenarios with fixed matrix structure: it retains the package's penalties, feasibility diagnostics and failure handling while avoiding repeated construction. The direct OSQP recipe shows a narrower performance option for simple fixed QPs. Evaluate that option only when a consumer needs it; timings here include batch construction, depend on the workload and are not correctness thresholds.",
+      "examples": [
+        "constraints"
+      ]
     }
-  ]
+  ],
+  "track": "Advanced"
 }

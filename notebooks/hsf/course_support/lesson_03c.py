@@ -37,11 +37,11 @@ def plot_equity_alpha(xlsx_name, xlim, title, *, DATA_DIR):
 def plot_lasso_paths(tau, betas, title):
     fig, ax = plt.subplots(figsize=(7, 5.5))
     colors = {
-        "Value": "tab:blue",
-        "Momentum": "tab:red",
+        "Value": "#2466a0",
+        "Momentum": "#b33746",
         "Low Vol": "tab:purple",
-        "Quality": "tab:orange",
-        "ESG": "tab:green",
+        "Quality": "#be5328",
+        "ESG": "#007569",
     }
     styles = {
         "Value": "-",
@@ -83,7 +83,7 @@ def quintile_fit_plot(
     data,
     labels,
     degree=(2, 2),
-    colors=("tab:red", "tab:blue"),
+    colors=("#b33746", "#2466a0"),
     period_labels=("2010-2013", "2014-2017"),
 ):
     q = np.arange(1, 6)

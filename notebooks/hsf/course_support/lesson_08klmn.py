@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 color_black = "#000000"
-color_blue = "#1f77b4"
+color_blue = "#2466a0"
 
 
 def plot_iamc15_spaghetti(name, ylim, *, DATA_DIR, pchip_eval, sio):
@@ -26,59 +26,23 @@ def plot_iamc15_spaghetti(name, ylim, *, DATA_DIR, pchip_eval, sio):
     return dates, emissions
 
 
-def plot_exceedance_band(
-    struct_idx,
-    colour,
-    ylim,
-    zero_mean_before=None,
-    zero_std_before=None,
-    floor_lower=False,
-    *,
-    cdfni,
-    pchip_eval,
-    temp_struct,
-):
-    dates = temp_struct["dates"][0, struct_idx].ravel().astype(float)
-    data = 100 * temp_struct["data"][0, struct_idx]
-    x_grid = np.arange(2015, 2101)
-
-    data_p = np.column_stack(
-        [pchip_eval(dates, data[:, i], x_grid) for i in range(data.shape[1])]
+def plot_scenario_ranges(band, title, unit):
+    fig, (ax, counts) = plt.subplots(
+        2, 1, sharex=True, figsize=(9, 5), height_ratios=[4, 1], constrained_layout=True
     )
-    mean_p = data_p.mean(axis=1)
-    std_p = data_p.std(axis=1, ddof=0)
-    if zero_mean_before is not None:
-        mean_p[x_grid < zero_mean_before] = 0
-    if zero_std_before is not None:
-        std_p[x_grid < zero_std_before] = 0
-
-    fig, ax = plt.subplots(figsize=(9, 5.5))
-    for p, ls, lw, alpha_fill in [(0.50, ":", 1.75, 0.7), (0.90, "--", 1.50, 0.3)]:
-        z = cdfni((1 + p) / 2)
-        lo, hi = mean_p - z * std_p, mean_p + z * std_p
-        if floor_lower and p == 0.90:
-            lo = np.maximum(lo, 0)
-        ax.plot(x_grid, lo, ls, color=colour, lw=lw)
-        ax.plot(x_grid, hi, ls, color=colour, lw=lw)
-        ax.fill_between(
-            x_grid,
-            lo,
-            hi,
-            color=colour,
-            alpha=alpha_fill,
-            edgecolor="none",
-            label=f"{int(p * 100)}% CI",
-        )
-    ax.plot([2050, 2050], [0, 100], "--", color=color_black, lw=2.0)
-    ax.plot(x_grid, mean_p, "-", color=color_blue, lw=1.75)
-    ax.set_ylabel("Exceedance probability (in \\%)")
-    ax.set_xlim(2020, 2100)
-    ax.set_ylim(*ylim)
-    ax.legend(fontsize=11)
-    ax.grid(True, alpha=0.3)
-    plt.tight_layout()
+    x = band.index
+    for low, high, shade, label in [
+        (0.05, 0.95, "#c8e8e4", "Central 90%"),
+        (0.25, 0.75, "#64b9ad", "Central 50%"),
+    ]:
+        ax.fill_between(x, band[low], band[high], color=shade, label=label)
+    ax.plot(x, band[0.5], color="#143e5d", lw=2, label="Median")
+    ax.set(title=title, ylabel=unit)
+    ax.grid(axis="y", alpha=0.2)
+    ax.legend(ncols=3, frameon=False, loc="best")
+    counts.step(x, band["count"], where="mid", color="#143e5d")
+    counts.set(xlabel="Scenario year", ylabel="Paths", ylim=(0, 1.1 * band["count"].max()))
     plt.show()
-    return mean_p, std_p
 
 
 def plot_ssp_panel(

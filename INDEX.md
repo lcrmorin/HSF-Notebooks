@@ -1,12 +1,12 @@
 # Quick course table
 
-The [main course page](README.md#main-hsf-course) introduces each chapter and explains the reading sequence. Use this table when you want to open a lesson directly. Read the main column in chapter order; the optional column contains extensions and separate applied exercises. Longer chapters occupy several rows.
+Follow **Main** in chapter order through the portfolio capstone. Choose **Advanced** for a deeper application or a numbered exercise. The [course guide](README.md#main-hsf-course) introduces each chapter.
 
 For the numerical and statistical methods, use the [technical pre-course table](PRECOURSE.md#reading-order). The [shared setup](README.md#setup) explains how to run the notebooks.
 
 <a id="main-hsf-course"></a>
 
-| Number | Main | Optional |
+| Number | Main | Advanced |
 |---|---|---|
 | <a id="chapter-1"></a>[1](README.md#chapter-1) | [Introduction to sustainable finance](notebooks/hsf/01_introduction.ipynb) | — |
 | <a id="chapter-2"></a>[2](README.md#chapter-2) | [Ratings and transitions](notebooks/hsf/02a_ratings_and_transitions.ipynb)<br>[Scoring methodology](notebooks/hsf/02b_scoring_methodology.ipynb) | [Exercise 2.1: ESG scoring](notebooks/hsf/16a_chap2_esg_scoring.ipynb) |
@@ -25,6 +25,7 @@ For the numerical and statistical methods, use the [technical pre-course table](
 | [11](README.md#chapter-11) | [Net-zero pathways, portfolios and risk](notebooks/hsf/11fghil_net_zero_pathways_portfolios_and_risk.ipynb) | [Thematic and core-satellite portfolios](notebooks/hsf/11jk_thematic_instruments_and_core_satellite.ipynb) |
 | <a id="chapter-12"></a>[12](README.md#chapter-12) | [Vulnerability, exposure and losses](notebooks/hsf/12efgh_vulnerability_exposure_and_losses.ipynb)<br>[Hazards and damage curves](notebooks/hsf/12ij_physical_hazards_and_damage_curves.ipynb) | [Geography and model resolution](notebooks/hsf/12bcd_geography_and_climate_model_resolution.ipynb)<br>[Crop and climate indices](notebooks/hsf/12a_crop_climate_indices.ipynb) |
 | <a id="chapter-13"></a>[13](README.md#chapter-13) | [Structural and jump credit risk](notebooks/hsf/13abcd_structural_and_jump_credit_risk.ipynb)<br>[Rating transitions and climate stress](notebooks/hsf/13ef_rating_transitions_and_climate_stress.ipynb) | [Portfolio default distributions](notebooks/hsf/13gj_conditional_default_and_portfolio_distributions.ipynb)<br>[Loss given default and calibration](notebooks/hsf/13hi_lgd_models_and_calibration.ipynb) |
+| <a id="chapter-14"></a>[14](README.md#chapter-14) | [Sustainable portfolio capstone](notebooks/hsf/14_sustainable_portfolio_capstone.ipynb) | — |
 
 <a id="chapter-16"></a>
 

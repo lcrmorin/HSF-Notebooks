@@ -1,7 +1,9 @@
-quanttoolbox[sklearn]
+# Install the companion QuantToolBox checkout with these dependencies (see README).
 pandas>=2.2.2
 numpy>=1.26
 scipy>=1.15
+# The logistic regression lesson uses the inverse penalty parameter C.
+scikit-learn==1.9.1
 matplotlib>=3.8
 openpyxl>=3.1
 xlrd>=2.0.1
@@ -10,6 +12,3 @@ jupyterlab>=4.0
 nbclient>=0.10
 nbformat>=5.10
 ipykernel>=6.29
-pyproj>=3.6
-basemap>=2.0
-basemap-data>=2.0

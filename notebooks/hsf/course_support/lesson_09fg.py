@@ -26,10 +26,10 @@ def tale_chart(ax, raw, ylim, yticks, *, PchipInterpolator):
         "NZE scenario": nze,
     }
     colours = {
-        "Track record": "tab:blue",
-        "2020 trend": "tab:red",
+        "Track record": "#2466a0",
+        "2020 trend": "#b33746",
         "Targets": "tab:purple",
-        "NZE scenario": "tab:green",
+        "NZE scenario": "#007569",
     }
     styles = {
         "Track record": "-",

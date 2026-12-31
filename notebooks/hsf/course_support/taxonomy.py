@@ -59,7 +59,7 @@ def plot_taxonomy(gics_code, satellite):
             str(gics_code1[j]),
             ha="center",
             va="center",
-            color="tab:blue",
+            color="#2466a0",
             fontsize=9,
             fontweight="bold",
         )
@@ -98,8 +98,8 @@ def plot_taxonomy(gics_code, satellite):
             ax.fill(
                 [5, 6, 6, 5],
                 [y1_, y1_, y2_, y2_],
-                color="tab:green",
-                edgecolor="tab:green",
+                color="#007569",
+                edgecolor="#007569",
             )
 
     for x, label in zip(
@@ -111,7 +111,7 @@ def plot_taxonomy(gics_code, satellite):
             label,
             ha="center",
             va="center",
-            color="tab:red",
+            color="#b33746",
             fontsize=10,
             fontweight="bold",
         )
@@ -121,7 +121,7 @@ def plot_taxonomy(gics_code, satellite):
         "Satellite",
         ha="center",
         va="center",
-        color="tab:green",
+        color="#007569",
         fontsize=10,
         fontweight="bold",
     )

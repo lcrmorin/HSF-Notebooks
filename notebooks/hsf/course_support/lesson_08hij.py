@@ -3,9 +3,9 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-color_blue = "#1f77b4"
-color_green = "#2ca02c"
-color_red = "#d62728"
+color_blue = "#2466a0"
+color_green = "#007569"
+color_red = "#b33746"
 
 
 def load_dice_run(name, *, RESULTS_DIR, sio):

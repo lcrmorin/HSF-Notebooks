@@ -1,14 +1,39 @@
 # Repository maintenance
 
-The active collection contains six core technical lessons, nine optional technical
-lessons and 50 main-course notebooks (65 in total). The core route is in
-[courses/technical.json](courses/technical.json), the optional route in
+Use the three manifests to count lessons. The Main technical route is in
+[courses/technical.json](courses/technical.json), the advanced route in
 [courses/comparisons.json](courses/comparisons.json), and chapter membership in
 [courses/main.json](courses/main.json).
 
-## Current validation
+The [source comparison](COURSE_MIGRATION.md#matlab-source-corrections) records the chapter scripts and the corresponding Python calculations. The reading tables use **Main** and **Advanced**. The `optional` field in existing reading rows retains its original key for compatibility. The `track_labels` mapping, the route metadata and the first Markdown cell give the displayed track.
 
-The setup pins QuantToolBox
+## Checking a paired checkout
+
+Install the comparison and map dependencies for the full run. Use the same QuantToolBox source for both the environment and the runner. The [student setup](README.md#setup) installs a regular build. To check a wheel in its selected kernel, use the installed option below. The output directory keeps the original course files unchanged.
+
+```bash
+python -m pip install -r requirements-comparisons.txt -r requirements-maps.txt pytest
+python -m pytest tests
+python scripts/execute_notebooks.py --installed --output-dir .runs/notebooks --report .runs/run.json --kernel hsf-notebooks
+```
+
+The [course workflow](.github/workflows/course.yml) runs the tests for every change. It executes just the edited lessons for notebook-only pull requests and the full collection for other changes, pushes to main and manual runs. The repository variable QUANTTOOLBOX_REF can select a matching package commit. The default is the companion repository’s main branch. For a release, pin the tested revision before publishing the course.
+
+## Paired numerical examples and release checks
+
+A lesson’s ``examples`` field lists the QuantToolBox page slugs in reading order. With the two source trees side by side, ``python -m pytest tests/test_package_examples.py`` checks the links and executes the shared portfolio, count and accumulation calculations. Standalone course installations can read the lessons independently.
+
+Ordinary development can follow the companion branch. For a release, select a tested package revision with ``QUANTTOOLBOX_REF`` and enable ``verify_release`` when starting the course workflow. The [selected source digest](courses/quanttoolbox.sha256) covers the Python files actually loaded in each kernel. This also distinguishes local builds that share a version number. After the full run, verify the pairing locally with one report or several disjoint reports.
+
+```bash
+python scripts/check_release_pair.py .runs/run.json
+```
+
+When advancing the package revision, compare the kernel’s ``quanttoolbox_source_sha256`` with the candidate wheel and review the numerical tests before recording its digest. The check rejects missing or repeated notebooks, stale lesson sources and a different package build.
+
+## Previous validation of the 65-notebook edition
+
+That edition pinned QuantToolBox
 [`0b44478`](https://github.com/lcrmorin/QuantToolBox/commit/0b44478ef71ec342f95918574c67659ce866fc9f).
 All 65 notebooks, 27 notebook tests, 1,589 package tests on each dependency
 profile and 99 examples passed. The package documentation and installed
@@ -36,9 +61,9 @@ The report includes the final notebook/package source hashes and helper/data man
 ```bash
 python -m pytest tests
 python scripts/execute_notebooks.py --kernel hsf-notebooks
-# Introductory technical lessons only.
+# Main technical lessons only.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern '00*.ipynb' '15*.ipynb'
-# Optional comparisons only.
+# Advanced technical comparisons only.
 python scripts/execute_notebooks.py --kernel hsf-notebooks --pattern 'comparisons/*.ipynb'
 ```
 

@@ -7,7 +7,8 @@ Example (with notebook dependencies and a Python kernel installed)::
 The default toolbox source is the absolute sibling QuantToolBox/src checkout.
 Successful runs replace notebook outputs; failed runs preserve the original
 notebook and save a partial copy alongside the JSON report. Use --pattern to
-rerun a subset. Back up notebooks before a full output refresh.
+rerun a subset. Use --installed to test the package installed in the kernel,
+and --output-dir for an execution that leaves the source notebooks untouched.
 """
 
 from __future__ import annotations
@@ -32,6 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_TOOLBOX_SOURCE = (ROOT.parent / "QuantToolBox" / "src").resolve()
 ENVIRONMENT_MIME = "application/vnd.hsf.execution-environment+json"
 PACKAGES = (
+    "quanttoolbox",
     "numpy",
     "scipy",
     "pandas",
@@ -128,11 +130,11 @@ def _bootstrap_cell(toolbox_source):
         from pathlib import Path
         from IPython.display import display
 
-        source = Path({str(toolbox_source)!r}).resolve()
-        expected = (source / "quanttoolbox" / "__init__.py").resolve()
+        source = {str(toolbox_source) if toolbox_source is not None else None!r}
+        expected = (Path(source) / "quanttoolbox" / "__init__.py").resolve() if source else None
         environment = dict(
             python=sys.version, executable=sys.executable,
-            cwd=str(Path.cwd()), expected_toolbox_source=str(expected),
+            cwd=str(Path.cwd()), expected_toolbox_source=str(expected) if source else None,
             quanttoolbox_source=None, quanttoolbox_source_sha256=None,
             toolbox_hash_scope="quanttoolbox/**/*.py", packages={{}},
             verified=False,
@@ -143,12 +145,17 @@ def _bootstrap_cell(toolbox_source):
             except PackageNotFoundError:
                 environment["packages"][name] = None
         try:
-            if not expected.is_file():
+            if expected is not None and not expected.is_file():
                 raise RuntimeError(f"Local toolbox checkout is missing: {{expected}}")
-            sys.path.insert(0, str(source))
+            if source:
+                sys.path.insert(0, source)
             import quanttoolbox
             imported = Path(quanttoolbox.__file__).resolve()
             environment["quanttoolbox_source"] = str(imported)
+            if source is None:
+                from importlib.metadata import distribution
+                expected = Path(distribution("quanttoolbox").locate_file("quanttoolbox/__init__.py")).resolve()
+                environment["expected_toolbox_source"] = str(expected)
             if imported != expected:
                 raise RuntimeError(
                     f"Expected local toolbox {{expected}}, imported {{imported}}"
@@ -204,11 +211,12 @@ def _kernel_environment(bootstrap):
 
 
 def run_notebook(
-    path, kernel, timeout, report_dir, toolbox_source=DEFAULT_TOOLBOX_SOURCE
+    path, kernel, timeout, report_dir, toolbox_source=DEFAULT_TOOLBOX_SOURCE, output_dir=None
 ):
     start = time.monotonic()
     path, report_dir = Path(path).resolve(), Path(report_dir).resolve()
-    toolbox_source = Path(toolbox_source).resolve()
+    if toolbox_source is not None:
+        toolbox_source = Path(toolbox_source).resolve()
     notebook, bootstrap, original = None, None, None
     result = {
         "notebook": _notebook_label(path),
@@ -251,7 +259,11 @@ def run_notebook(
             raise RuntimeError(
                 "Notebook changed during execution; original left untouched"
             )
-        _atomic_write(path, nbformat.writes(notebook))
+        destination = path if output_dir is None else Path(output_dir) / _notebook_label(path)
+        if output_dir is not None and destination.resolve() == path:
+            raise ValueError("Choose a separate output directory")
+        _atomic_write(destination, nbformat.writes(notebook))
+        result["output"] = str(destination)
     except Exception as exc:  # noqa: BLE001 - record failures and continue the batch
         result["status"] = "failed"
         result["error"] = f"{type(exc).__name__}: {exc}"
@@ -328,7 +340,10 @@ def main(argv=None):
         "--timeout", type=_positive_integer, default=600, help="Seconds per cell"
     )
     parser.add_argument("--kernel", default="python3")
-    parser.add_argument(
+    parser.add_argument("--output-dir", type=Path, help="Write executed copies outside the lesson tree")
+    backend = parser.add_mutually_exclusive_group()
+    backend.add_argument("--installed", action="store_true", help="Verify a regular kernel installation instead of a checkout")
+    backend.add_argument(
         "--toolbox-source",
         type=Path,
         default=DEFAULT_TOOLBOX_SOURCE,
@@ -338,9 +353,13 @@ def main(argv=None):
         "--report", type=Path, default=ROOT / "reports" / "notebook-execution.json"
     )
     args = parser.parse_args(argv)
-    args.toolbox_source = args.toolbox_source.resolve()
-    expected = args.toolbox_source / "quanttoolbox" / "__init__.py"
-    if not expected.is_file():
+    if args.output_dir is not None:
+        args.output_dir = args.output_dir.resolve()
+        if args.output_dir.is_relative_to((ROOT / "notebooks").resolve()):
+            parser.error("--output-dir must be outside the source notebook tree")
+    args.toolbox_source = None if args.installed else args.toolbox_source.resolve()
+    expected = None if args.installed else args.toolbox_source / "quanttoolbox" / "__init__.py"
+    if expected is not None and not expected.is_file():
         parser.error(f"Local toolbox checkout is missing: {expected}")
     paths = _discover_notebooks(args.pattern, args.kind)
     if not paths:
@@ -363,14 +382,15 @@ def main(argv=None):
         "executable": None,
         "quanttoolbox_source": None,
         "packages": None,
-        "expected_toolbox_source": str(expected),
+        "expected_toolbox_source": str(expected) if expected else None,
+        "toolbox_mode": "installed" if args.installed else "checkout",
         "previous_report": str(previous_report) if previous_report else None,
         "kernel": args.kernel,
         "timeout_seconds_per_cell": args.timeout,
         "results": [],
     }
     _atomic_write(args.report, json.dumps(report, indent=2) + "\n")
-    print(f"Running {len(paths)} notebooks; local toolbox: {expected}", flush=True)
+    print(f"Running {len(paths)} notebooks; toolbox: {expected or 'kernel installation'}", flush=True)
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         futures = {
             pool.submit(
@@ -380,6 +400,7 @@ def main(argv=None):
                 args.timeout,
                 args.report.parent,
                 args.toolbox_source,
+                args.output_dir,
             ): path
             for path in paths
         }

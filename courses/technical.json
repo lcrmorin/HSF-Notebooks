@@ -7,12 +7,17 @@
       "stem": "00_tutorial",
       "prerequisites": [],
       "outcomes": [
-        "Read array shapes and use matrix products.",
-        "Solve a linear system and interpret conditioning.",
-        "Build and check a small data-analysis workflow."
+        "Align issuer labels and restrict data to reports available on the decision date.",
+        "Compare a mean of ratios with a ratio of sums.",
+        "Compound returns and distinguish a fee from tracking error.",
+        "Read array shapes, solve linear systems and interpret conditioning."
       ],
       "order": 1,
-      "notebook": "notebooks/hsf/00_tutorial.ipynb"
+      "notebook": "notebooks/hsf/00_tutorial.ipynb",
+      "examples": [
+        "sessions",
+        "trading_costs"
+      ]
     },
     {
       "id": "numerical-methods",
@@ -27,7 +32,10 @@
         "Check ODE solver status, convergence and physical bounds."
       ],
       "order": 2,
-      "notebook": "notebooks/hsf/00b_numerical_methods.ipynb"
+      "notebook": "notebooks/hsf/00b_numerical_methods.ipynb",
+      "examples": [
+        "bond"
+      ]
     },
     {
       "id": "probability",
@@ -41,7 +49,10 @@
         "Compare exact event-count calculations with simulation."
       ],
       "order": 3,
-      "notebook": "notebooks/hsf/15a_copula_functions_and_diagrams.ipynb"
+      "notebook": "notebooks/hsf/15a_copula_functions_and_diagrams.ipynb",
+      "examples": [
+        "credit_counts"
+      ]
     },
     {
       "id": "optimization",
@@ -56,7 +67,10 @@
         "Interpret LP duality and solve repeated convex QPs."
       ],
       "order": 4,
-      "notebook": "notebooks/hsf/15c_linear_programming_duality.ipynb"
+      "notebook": "notebooks/hsf/15c_linear_programming_duality.ipynb",
+      "examples": [
+        "constraints"
+      ]
     },
     {
       "id": "linear-models",
@@ -75,7 +89,10 @@
         "Tune a pipeline using training-only preprocessing."
       ],
       "order": 5,
-      "notebook": "notebooks/hsf/00a_linear_models.ipynb"
+      "notebook": "notebooks/hsf/00a_linear_models.ipynb",
+      "examples": [
+        "regression"
+      ]
     },
     {
       "id": "classification",
@@ -92,8 +109,12 @@
         "Use a separate test split and explain threshold trade-offs."
       ],
       "order": 6,
-      "notebook": "notebooks/hsf/15d_svm_margins_and_duality.ipynb"
+      "notebook": "notebooks/hsf/15d_svm_margins_and_duality.ipynb",
+      "examples": [
+        "svm"
+      ]
     }
   ],
-  "main_course": "INDEX.md#main-hsf-course"
+  "main_course": "INDEX.md#main-hsf-course",
+  "track": "Main"
 }

@@ -16,7 +16,7 @@ def plot_2_atmospheric_decay_remaining_airborne_fraction_7(
         t_short,
         decay_CO2(t_short),
         "-",
-        color="tab:blue",
+        color="#2466a0",
         linewidth=1.5,
         label="Carbon dioxide",
     )
@@ -24,7 +24,7 @@ def plot_2_atmospheric_decay_remaining_airborne_fraction_7(
         t_short,
         decay_CH4(t_short),
         "--",
-        color="tab:red",
+        color="#b33746",
         linewidth=1.5,
         label="Methane",
     )
@@ -43,12 +43,12 @@ def plot_2_atmospheric_decay_remaining_airborne_fraction_7(
         t_long,
         decay_CO2(t_long),
         "-",
-        color="tab:blue",
+        color="#2466a0",
         linewidth=1.5,
         label="Carbon dioxide",
     )
     ax.plot(
-        t_long, decay_CH4(t_long), "--", color="tab:red", linewidth=1.5, label="Methane"
+        t_long, decay_CH4(t_long), "--", color="#b33746", linewidth=1.5, label="Methane"
     )
     ax.set_xlim(0, 5000)
     ax.set_xticks(range(0, 5001, 1000))
@@ -69,7 +69,7 @@ def plot_4_absolute_global_warming_potential_agwp_t_11(*, t, y1, y2):
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
 
     ax = axes[0]
-    ax.plot(t, y1, "-", color="tab:blue", linewidth=1.5)
+    ax.plot(t, y1, "-", color="#2466a0", linewidth=1.5)
     ax.set_title("Carbon dioxide")
     ax.set_xlabel("t (years)")
     ax.set_ylabel(r"$\times 10^{-18}$")
@@ -81,7 +81,7 @@ def plot_4_absolute_global_warming_potential_agwp_t_11(*, t, y1, y2):
     ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1]
-    ax.plot(t, y2, "--", color="tab:red", linewidth=1.5)
+    ax.plot(t, y2, "--", color="#b33746", linewidth=1.5)
     ax.set_title("Methane")
     ax.set_xlabel("t (years)")
     ax.set_ylabel(r"$\times 10^{-16}$")

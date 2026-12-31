@@ -10,30 +10,30 @@ def plot_3_1_the_efficient_frontier_and_target_return_target_vol_27(
 ):
     "Draw 3.1 The efficient frontier, and target-return / target-volatility portfolios."
     fig, ax = plt.subplots(figsize=(7, 5.5))
-    ax.plot(100 * all_sigma_x, 100 * all_mu_x, "-", color="tab:blue", lw=1.5)
+    ax.plot(100 * all_sigma_x, 100 * all_mu_x, "-", color="#2466a0", lw=1.5)
     ax.plot(
         [100 * target_sigma.volatility] * 2,
         [0, 100 * target_sigma.expected_return],
         ":",
-        color="tab:red",
+        color="#b33746",
     )
     ax.plot(
         [0, 100 * target_sigma.volatility],
         [100 * target_sigma.expected_return] * 2,
         ":",
-        color="tab:red",
+        color="#b33746",
     )
     ax.plot(
         [100 * target_mu.volatility] * 2,
         [0, 100 * target_mu.expected_return],
         ":",
-        color="tab:green",
+        color="#007569",
     )
     ax.plot(
         [0, 100 * target_mu.volatility],
         [100 * target_mu.expected_return] * 2,
         ":",
-        color="tab:green",
+        color="#007569",
     )
     ax.plot(
         100 * sigma,
@@ -69,7 +69,7 @@ def plot_3_4_the_tangency_portfolio_and_the_capital_market_line_33(
         100 * all_sigma_x,
         100 * all_mu_x,
         "-",
-        color="tab:blue",
+        color="#2466a0",
         lw=1.75,
         label="Efficient frontier",
     )
@@ -77,7 +77,7 @@ def plot_3_4_the_tangency_portfolio_and_the_capital_market_line_33(
         100 * x_line,
         100 * (r + SR_sub * x_line),
         "-.",
-        color="tab:red",
+        color="#b33746",
         lw=1.75,
         label="Sub-optimal market line",
     )
@@ -85,7 +85,7 @@ def plot_3_4_the_tangency_portfolio_and_the_capital_market_line_33(
         100 * x_line,
         100 * (r + SR_star * x_line),
         "--",
-        color="tab:green",
+        color="#007569",
         lw=1.75,
         label="Capital market line",
     )
@@ -93,7 +93,7 @@ def plot_3_4_the_tangency_portfolio_and_the_capital_market_line_33(
         100 * sigma_star,
         100 * mu_star,
         "*",
-        color="tab:green",
+        color="#007569",
         markersize=14,
         label="Tangency portfolio $w^*$",
     )
@@ -101,7 +101,7 @@ def plot_3_4_the_tangency_portfolio_and_the_capital_market_line_33(
         100 * sub.volatility,
         100 * sub.expected_return,
         "*",
-        color="tab:red",
+        color="#b33746",
         markersize=14,
         label=r"$w^\star$ (sub-optimal)",
     )

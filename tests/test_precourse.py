@@ -56,7 +56,12 @@ def test_local_course_links_resolve():
             target, _, anchor = unquote(link).partition("#")
             destination = path.parent / target if target else path
             assert destination.exists(), f"{path.relative_to(ROOT)}: {link}"
-            if anchor.startswith(("part-", "model-", "technique-", "exercise-solution", "probability-transforms", "quadratic-identities", "norm-geometry", "methods", "application", "optional-reference")) and destination.suffix == ".ipynb":
+            if anchor and destination.suffix == ".md":
+                page = destination.read_text()
+                headings = re.findall(r"^#{1,6} +(.+)$", page, flags=re.MULTILINE)
+                slugs = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings}
+                assert anchor in slugs or f'id="{anchor}"' in page, link
+            if anchor and destination.suffix == ".ipynb":
                 notebook = nbformat.read(destination, as_version=4)
                 assert any(f'id="{anchor}"' in c.source for c in notebook.cells), link
 
@@ -73,7 +78,7 @@ def test_no_retired_implementation_notebooks_remain_active():
     assert not list((ROOT / "notebooks/hsf/implementations").glob("*.ipynb"))
 
 
-def test_optional_comparisons_have_a_complete_independent_route():
+def test_advanced_comparisons_have_a_complete_independent_route():
     route = json.loads((ROOT / "courses/comparisons.json").read_text())
     guide = (ROOT / "PRECOURSE.md").read_text()
     paths = [ROOT / module["notebook"] for module in route["modules"]]
@@ -165,7 +170,7 @@ def test_main_course_route_covers_each_application_once():
         for track in ("main", "optional"):
             for destination in row[track]:
                 path, _, anchor = destination.partition("#")
-                # Optional sections can share a notebook with a core lesson.
+                # An Advanced section can share a notebook with a Main lesson.
                 if path in seen_bases:
                     assert track == "optional" and anchor
                 seen_bases.add(path)
@@ -204,7 +209,53 @@ def test_grouped_parts_begin_with_an_independent_setup():
             for part in lesson["parts"]:
                 heading = next(i for i, cell in enumerate(notebook.cells)
                                if f'id="{part["anchor"]}"' in cell.source)
-                reset = notebook.cells[heading + 1]
-                assert reset.cell_type == "code"
-                assert reset.metadata.get("hsf_part_reset") == part["anchor"][5:]
-                assert 'run_line_magic("reset", "-f")' in reset.source
+                setup = notebook.cells[heading + 1]
+                assert setup.cell_type == "code"
+                assert setup.metadata.get("hsf_part_setup") == part["anchor"][5:]
+                assert setup.source.strip() and 'run_line_magic("reset"' not in setup.source
+
+
+def test_track_labels_match_tables_and_notebooks():
+    main = json.loads((ROOT / "courses/main.json").read_text())
+    assert main["track_labels"] == {"main": "Main", "optional": "Advanced"}
+    assignments = {}
+    for route, label in (("technical", "Main"), ("comparisons", "Advanced")):
+        data = json.loads((ROOT / f"courses/{route}.json").read_text())
+        assert data["track"] == label
+        assignments.update({m["notebook"]: label for m in data["modules"]})
+
+    for chapter in main["chapters"]:
+        for lesson in chapter["lessons"]:
+            assignments[lesson["notebook"]] = lesson["track"]
+    for row in main["reading_rows"]:
+        for key, label in main["track_labels"].items():
+            for destination in row[key]:
+                if "#" not in destination:
+                    assert assignments[destination] == label, destination
+
+    lessons = {p.relative_to(ROOT).as_posix() for p in (ROOT / "notebooks/hsf").rglob("*.ipynb")}
+    assert assignments.keys() == lessons
+    displayed = set()
+    for name in ("INDEX.md", "PRECOURSE.md"):
+        table = (ROOT / name).read_text()
+        assert "| Number | Main | Advanced |" in table
+        for line in table.splitlines():
+            if not line.startswith("| ") or ".ipynb" not in line:
+                continue
+            _, left, right = line.strip("|").split("|")
+            for column, label in ((left, "Main"), (right, "Advanced")):
+                for target in re.findall(r"\]\(([^)]+\.ipynb(?:#[^)]+)?)\)", column):
+                    path, _, anchor = target.partition("#")
+                    if anchor and assignments[path] != label:
+                        # Two regional sections extend the main input-output lesson.
+                        parts = json.loads((ROOT / path).read_text())["metadata"]["hsf_parts"]
+                        assert any(p["anchor"] == anchor and p["track"] == label for p in parts)
+                    else:
+                        assert assignments[path] == label, target
+                    displayed.add(path)
+    assert displayed == lessons
+    for path, label in assignments.items():
+        doc = json.loads((ROOT / path).read_text())
+        assert doc["metadata"]["hsf_lesson"]["track"] == label, path
+        heading = "".join(doc["cells"][0]["source"]).splitlines()
+        assert heading[2].startswith(f"**{label}** · "), path

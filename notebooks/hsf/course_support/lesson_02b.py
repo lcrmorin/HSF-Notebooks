@@ -9,7 +9,7 @@ def plot_three_curve_panel(ax, curve, title, ylabel, legend=False):
     x, y = curve[:, 0], curve[:, 1:4]
     labels = ["User score", "Optimal score", "Random score"]
     styles = ["-", "--", ":"]
-    colours = ["tab:blue", "tab:green", "tab:red"]
+    colours = ["#2466a0", "#007569", "#b33746"]
     for i in range(3):
         ax.plot(
             x,
@@ -43,7 +43,7 @@ def smoothed_metric_panel(sheets, pair, legend_labels, title, *, csaps):
         for k, (name, colour, ls) in enumerate(
             zip(
                 [a, a, b, b],
-                ["tab:blue", "tab:red", "tab:green", "tab:purple"],
+                ["#2466a0", "#b33746", "#007569", "tab:purple"],
                 ["-", "--", "-", "--"],
             )
         ):

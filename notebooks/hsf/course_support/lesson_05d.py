@@ -3,8 +3,8 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-color_green = "#2ca02c"
-color_red = "#d62728"
+color_green = "#007569"
+color_red = "#b33746"
 
 
 def load_long(name, *, DATA_DIR):

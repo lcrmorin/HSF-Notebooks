@@ -5,49 +5,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-def pathway_benchmarks(*, csaps):
-    year_global = np.array(
-        [
-            2010,
-            2011,
-            2012,
-            2013,
-            2014,
-            2015,
-            2016,
-            2017,
-            2018,
-            2019,
-            2020,
-            2025,
-            2030,
-            2035,
-            2040,
-            2045,
-            2050,
-        ]
-    )
-    gross = np.array(
-        [
-            32.20,
-            33.30,
-            33.70,
-            34.40,
-            34.50,
-            34.50,
-            34.50,
-            35.00,
-            35.90,
-            35.90,
-            33.90,
-            30.30,
-            21.50,
-            13.70,
-            7.77,
-            4.30,
-            1.94,
-        ]
-    )
+def pathway_benchmarks(scenario, *, csaps):
+    year_global = scenario.index.to_numpy()
+    gross = scenario["Gross"].to_numpy()
     idx2020 = np.where(year_global == 2020)[0][0]
     data_norm = 100 * gross / gross[idx2020]
 
@@ -127,8 +87,8 @@ def plot_barahhou_te(
         data = sigma_w[:, 2 * scope : 2 * scope + 2]
         y_ctb = smoothing_spline_curve(t_data, data[:, 0], x_grid, p=0.9, scale=1e4)
         y_pab = smoothing_spline_curve(t_data, data[:, 1], x_grid, p=0.9, scale=1e4)
-        ax.plot(x_grid, y_ctb, "-", color="tab:blue", lw=2, label="CTB")
-        ax.plot(x_grid, y_pab, "--", color="tab:red", lw=2, label="PAB")
+        ax.plot(x_grid, y_ctb, "-", color="#2466a0", lw=2, label="CTB")
+        ax.plot(x_grid, y_pab, "--", color="#b33746", lw=2, label="PAB")
         ax.set_xlim(2020, 2050)
         ax.set_ylim(*ylims[scope])
         ax.set_yticks(np.arange(0, ylims[scope][1] + 1e-9, yticks_step[scope]))
@@ -164,11 +124,11 @@ def plot_barahhou_gap(
         data = sigma_w[:, 2 * scope : 2 * scope + 2]
         y1 = smoothing_spline_curve(t_data, data[:, 0], x_grid, p=0.9, scale=1e4)
         y2 = smoothing_spline_curve(t_data, data[:, 1], x_grid, p=0.9, scale=1e4)
-        ax.plot(x_grid, y1, "-", color="tab:blue", lw=2, label="Decarbonization")
-        ax.plot(x_grid, y2, "--", color="tab:green", lw=2, label="Transition")
+        ax.plot(x_grid, y1, "-", color="#2466a0", lw=2, label="Decarbonization")
+        ax.plot(x_grid, y2, "--", color="#007569", lw=2, label="Transition")
         valid = ~np.isnan(y1) & ~np.isnan(y2)
         ax.fill_between(
-            x_grid[valid], y1[valid], y2[valid], color="tab:green", alpha=0.2
+            x_grid[valid], y1[valid], y2[valid], color="#007569", alpha=0.2
         )
         ax.set_xlim(2020, 2050)
         ax.set_ylim(*ylims[scope])
@@ -293,8 +253,8 @@ def plot_barahhou_glide(
             x_fit, y_fit = x_fit[m], y_fit[m]
         y_ctb = smoothing_spline_curve(x_fit, y_fit, R_CTB, p=1 - tol, scale=scale)
         y_pab = smoothing_spline_curve(x_fit, y_fit, R_PAB, p=1 - tol, scale=scale)
-        ax.plot(t, y_ctb, "-", color="tab:blue", lw=2, label="CTB")
-        ax.plot(t, y_pab, "--", color="tab:red", lw=2, label="PAB")
+        ax.plot(t, y_ctb, "-", color="#2466a0", lw=2, label="CTB")
+        ax.plot(t, y_pab, "--", color="#b33746", lw=2, label="PAB")
         ax.set_xlim(2020, 2050)
         if ylims[scope] is not None:
             ax.set_ylim(*ylims[scope])

@@ -2,7 +2,7 @@
   "source_notebook": "11fghil_net_zero_pathways_portfolios_and_risk.ipynb",
   "source_cell_id": "11f-decb89d8",
   "variable": "sector_data",
-  "description": "Values supplied by the lesson. Consult the adjacent lesson text for source, units and whether observed or illustrative.",
+  "description": "Illustrative scenario in GtCO2 per year, shared between Chapters 9 and 11. Net and gross series were supplied at separate rounding precision.",
   "data": {
     "__mapping__": [
       [
@@ -113,6 +113,94 @@
           -0.46,
           -0.82,
           -0.96
+        ]
+      ],
+      [
+        "Year",
+        [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2025,
+          2030,
+          2035,
+          2040,
+          2045,
+          2050
+        ]
+      ],
+      [
+        "Gross",
+        [
+          32.2,
+          33.3,
+          33.7,
+          34.4,
+          34.5,
+          34.5,
+          34.5,
+          35.0,
+          35.9,
+          35.9,
+          33.9,
+          30.3,
+          21.5,
+          13.7,
+          7.77,
+          4.3,
+          1.94
+        ]
+      ],
+      [
+        "Removals",
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.06,
+          -0.32,
+          -0.96,
+          -1.46,
+          -1.8,
+          -1.94
+        ]
+      ],
+      [
+        "Net",
+        [
+          32.2,
+          33.3,
+          33.7,
+          34.4,
+          34.5,
+          34.5,
+          34.5,
+          35.0,
+          35.9,
+          35.9,
+          33.9,
+          30.2,
+          21.1,
+          12.8,
+          6.32,
+          2.5,
+          0.0
         ]
       ]
     ]

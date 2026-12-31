@@ -1,40 +1,22 @@
-"""Data preparation and presentation for 05c_biodiversity_abundance_models."""
+"""Plot measured values in census quadrat order."""
 
-import numpy as np
 import matplotlib.pyplot as plt
+import numpy as np
+from matplotlib.colors import LinearSegmentedColormap
 
 
-def plot_quadrat_grid(values, title, *, grid_shape, mpatches):
-    grid = values.reshape(grid_shape)
-    vmin, vmax = grid.min(), grid.max()
-    fig, ax = plt.subplots(figsize=(11, 6))
-    rng = np.random.default_rng(1)
-    colors = rng.random((grid.size, 3))
-    for yi in range(grid_shape[0]):
-        for xi in range(grid_shape[1]):
-            idx = yi * grid_shape[1] + xi
-            v = grid[yi, xi]
-            ax.add_patch(
-                mpatches.Rectangle((xi, yi), 1, 1, color=colors[idx], alpha=0.5)
-            )
-            ax.text(
-                xi + 0.5, yi + 0.5, f"{v:.0f}", ha="center", va="center", fontsize=9
-            )
-            if v in (vmin, vmax):
-                ax.add_patch(
-                    mpatches.Circle(
-                        (xi + 0.5, yi + 0.5),
-                        0.4,
-                        fill=False,
-                        edgecolor="red",
-                        linewidth=2,
-                    )
-                )
-    ax.set_xlim(0, grid_shape[1])
-    ax.set_ylim(0, grid_shape[0])
-    ax.set_xlabel("$x$ (in 100m units)")
-    ax.set_ylabel("$y$ (in 100m units)")
-    ax.set_aspect("equal")
-    ax.invert_yaxis()
-    ax.set_title(title)
-    plt.tight_layout()
+def plot_quadrat_grid(values, title, *, grid_shape):
+    grid = np.asarray(values).reshape(grid_shape)
+    fig, ax = plt.subplots(figsize=(10, 5), layout="constrained")
+    colors = LinearSegmentedColormap.from_list("forest", ["#f2f7e9", "#79c1ac", "#005453"])
+    image = ax.imshow(grid, cmap=colors)
+    for (row, column), value in np.ndenumerate(grid):
+        color = "white" if image.norm(value) > .67 else "#102f3a"
+        ax.text(column, row, f"{value:.0f}", ha="center", va="center", color=color)
+        if value in (grid.min(), grid.max()):
+            ax.add_patch(plt.Circle((column, row), .44, fill=False, color=color, lw=2))
+    ax.set_xticks(range(grid_shape[1]), np.arange(1, grid_shape[1]+1))
+    ax.set_yticks(range(grid_shape[0]), np.arange(1, grid_shape[0]+1))
+    ax.set(xlabel="Quadrat column", ylabel="Quadrat row", title=title)
+    fig.colorbar(image, ax=ax, shrink=.82, label="Count per hectare")
+    plt.show()

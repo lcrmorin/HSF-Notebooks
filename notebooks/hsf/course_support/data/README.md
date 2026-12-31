@@ -7,7 +7,7 @@ These files contain values supplied by the lessons. Each file names its source l
 - [09fg_transition_pathways_and_commitment_tracking-23-raw2.json](09fg_transition_pathways_and_commitment_tracking-23-raw2.json) — `raw2` in 09fg_transition_pathways_and_commitment_tracking.ipynb.
 - [09fg_transition_pathways_and_commitment_tracking-25-raw3.json](09fg_transition_pathways_and_commitment_tracking-25-raw3.json) — `raw3` in 09fg_transition_pathways_and_commitment_tracking.ipynb.
 - [12bcd_geography_and_climate_model_resolution-51-L_RESOLUTION_KM.json](12bcd_geography_and_climate_model_resolution-51-L_RESOLUTION_KM.json) — `L_RESOLUTION_KM` in 12bcd_geography_and_climate_model_resolution.ipynb.
-- [11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json](11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json) — `sector_data` in 11fghil_net_zero_pathways_portfolios_and_risk.ipynb.
+- [11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json](11fghil_net_zero_pathways_portfolios_and_risk-11-sector_data.json) — illustrative annual emissions (GtCO₂/year) for five sectors, gross emissions, removals and net emissions in Chapters 9 and 11.
 - [12bcd_geography_and_climate_model_resolution-50-L_LEVELS-table0.json](12bcd_geography_and_climate_model_resolution-50-L_LEVELS-table0.json) — `L_LEVELS` in 12bcd_geography_and_climate_model_resolution.ipynb.
 - [03c_performance_measurement-15-bond4-table0.json](03c_performance_measurement-15-bond4-table0.json) — `bond4` in 03c_performance_measurement.ipynb.
 - [03c_performance_measurement-15-bond4-table1.json](03c_performance_measurement-15-bond4-table1.json) — `bond4` in 03c_performance_measurement.ipynb.

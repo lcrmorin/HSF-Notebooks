@@ -1,0 +1,76 @@
+name: Check course
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      verify_release:
+        description: Require the package source selected for this course edition
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  lessons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: hsf-notebooks
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: hsf-notebooks
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: lcrmorin/QuantToolBox
+          ref: ${{ vars.QUANTTOOLBOX_REF || 'main' }}
+          fetch-depth: 0
+          path: QuantToolBox
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install course and build companion package
+        run: |
+          git -C ../QuantToolBox rev-parse HEAD
+          python -m pip install -r requirements-comparisons.txt -r requirements-maps.txt "../QuantToolBox[sklearn]" pytest
+          python -m pip check
+          python -m ipykernel install --sys-prefix --name hsf-notebooks
+      - name: Check links, route membership, calculations and runner
+        run: python -m pytest -q tests
+      - name: Execute changed lessons or the full course
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python - <<'PY'
+          import os, subprocess, sys
+          from pathlib import Path
+          command = [sys.executable, "scripts/execute_notebooks.py", "--installed",
+                     "--kernel", "hsf-notebooks", "--jobs", "2", "--timeout", "1200",
+                     "--report", ".runs/course.json", "--output-dir", ".runs/lessons"]
+          base = os.environ.get("BASE_SHA")
+          if base:
+              raw = subprocess.check_output(["git", "diff", "--name-only", "-z", base, "HEAD"])
+              files = [Path(os.fsdecode(f)) for f in raw.split(b"\0") if f]
+              root = Path("notebooks/hsf")
+              if files and all(f.is_relative_to(root) and f.suffix == ".ipynb" and f.is_file() for f in files):
+                  command += ["--pattern", *[str(f.relative_to(root)) for f in files]]
+          subprocess.run(command, check=True)
+          PY
+      - name: Verify the full release pair
+        if: github.event_name == 'workflow_dispatch' && inputs.verify_release
+        run: python scripts/check_release_pair.py .runs/course.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: course-execution
+          path: hsf-notebooks/.runs/course.json
+          if-no-files-found: ignore

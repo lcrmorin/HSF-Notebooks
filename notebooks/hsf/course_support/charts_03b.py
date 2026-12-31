@@ -11,13 +11,13 @@ def plot_3_2_the_maximum_information_ratio_portfolio_36(
     "Draw 3.2 The maximum-information-ratio portfolio."
     fig, ax = plt.subplots(figsize=(7.5, 5.5))
     ax.plot(
-        1e4 * te_arr, 1e4 * ar_arr, "-", color="tab:blue", lw=1.5, label="TE frontier"
+        1e4 * te_arr, 1e4 * ar_arr, "-", color="#2466a0", lw=1.5, label="TE frontier"
     )
     ax.plot(
         1e4 * x_line,
         1e4 * y_line,
         "--",
-        color="tab:red",
+        color="#b33746",
         lw=1.5,
         label="Active market line",
     )
@@ -32,7 +32,7 @@ def plot_3_2_the_maximum_information_ratio_portfolio_36(
         1e4 * target.tracking_error,
         1e4 * target.active_return,
         "+",
-        color="tab:red",
+        color="#b33746",
         markersize=13,
         mew=2.5,
         label=r"$w^\ast$ (300bps TE target)",

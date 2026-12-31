@@ -49,3 +49,26 @@ def analyze_ar_sheet(
         print(f"=== {sheet}: ocean grid resolution (km) ===")
         display(resolution_stats_block(T["O_angle_phi"], T["O_angle_lambda"]).round(0))
     print()
+
+
+def show_local_resolution(coarse, fine, asset):
+    """Compare depth assigned to one asset at two spatial resolutions."""
+    import matplotlib.pyplot as plt
+    import numpy as np
+
+    fig, axes = plt.subplots(1, 2, figsize=(9, 4), layout="constrained")
+    for ax, cells in zip(axes, (coarse, fine)):
+        edges = np.linspace(0, 8, len(cells) + 1)
+        mesh = ax.pcolormesh(
+            edges, edges, cells, cmap="Blues", vmin=0, vmax=2,
+            edgecolors="0.65", linewidth=0.5,
+        )
+        ax.scatter(*asset, marker="*", s=170, color="#ef8c31", edgecolor="black")
+        step = 8 / len(cells)
+        row, column = int(asset[1] // step), int(asset[0] // step)
+        ax.set(
+            aspect="equal", xlabel="East (km)", ylabel="North (km)",
+            title=f"{step:g} km grid · asset cell {cells[row, column]:.2f} m",
+        )
+    fig.colorbar(mesh, ax=axes, label="Mean flood depth (m)")
+    plt.show()

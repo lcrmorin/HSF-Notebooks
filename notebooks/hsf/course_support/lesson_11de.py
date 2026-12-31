@@ -8,9 +8,9 @@ def plot_four_curves(
     ax, x, y, ylabel, ylim, yticks, xlim=(0, 90), xticks=None, title=None
 ):
     styles = [
-        ("-", "tab:blue"),
-        ("--", "tab:red"),
-        (":", "tab:green"),
+        ("-", "#2466a0"),
+        ("--", "#b33746"),
+        (":", "#007569"),
         ("-.", "tab:purple"),
     ]
     labels = [
@@ -29,8 +29,7 @@ def plot_four_curves(
     ax.set_ylim(*ylim)
     ax.set_yticks(yticks)
     ax.grid(True, alpha=0.3)
-    if title:
-        ax.set_title(title, fontsize=12)
+    ax.set_title(f"Imported frontier • {title}" if title else "Imported frontier", fontsize=12)
 
 
 def read_equity_col(sheets, col_idx, *, equity_xlsx, spline_curve, x_grid90):
