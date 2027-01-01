@@ -1,4 +1,4 @@
-# Install the companion QuantToolBox checkout with these dependencies (see README).
+# Install QuantToolBox alongside these dependencies as shown in README.md.
 pandas>=2.2.2
 numpy>=1.26
 scipy>=1.15
