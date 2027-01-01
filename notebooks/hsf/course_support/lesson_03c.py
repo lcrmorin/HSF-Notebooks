@@ -53,25 +53,17 @@ def plot_lasso_paths(tau, betas, title):
     for name, y in betas.items():
         ax.plot(
             100 * tau,
-            100 * np.clip(y, 0, None),
+            100 * y,
             styles[name],
+            label=name,
             color=colors[name],
             linewidth=1.75,
         )
-        ax.annotate(
-            name,
-            (100 * tau[-1], 100 * y[-1]),
-            color=colors[name],
-            fontsize=11,
-            fontweight="bold",
-            xytext=(5, 0),
-            textcoords="offset points",
-        )
-
-    ax.axhline(0, color="black", linewidth=1)
-    ax.set_xlabel("Factor intensity (%)")
+    ax.axhline(0, color="black", linewidth=1, zorder=0)
+    ax.set_xlabel("L1 budget relative to the reference fit (%)")
     ax.set_ylabel(r"$\hat{\beta}$ (%)")
-    ax.set_xlim(0, 120)
+    ax.set_xlim(100 * tau[0], 100 * tau[-1])
+    ax.legend(loc="upper left", bbox_to_anchor=(1, 1), frameon=False)
     ax.set_title(title)
     ax.grid(axis="y")
     plt.tight_layout()

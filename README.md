@@ -144,13 +144,16 @@ The same six fictional companies appear in [numerical foundations](notebooks/hsf
 
 ## Setup
 
-Use Python 3.12. From the course directory, create a virtual environment and
-install the version of QuantToolBox used in the lessons.
+Use Python 3.12 and keep the [QuantToolBox checkout](https://github.com/lcrmorin/QuantToolBox)
+beside `hsf-notebooks`. The advanced lessons use the corrected spline integrals,
+mixture probabilities, copula boundaries and active-share solver from the
+companion source. The published 0.4.0 package predates those changes.
+Run these commands from `hsf-notebooks`.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt "quanttoolbox[sklearn]==0.4.0"
+python -m pip install -r requirements.txt "../QuantToolBox[sklearn]"
 python -m pip check
 python -m ipykernel install --sys-prefix --name hsf-notebooks
 jupyter lab
@@ -160,6 +163,6 @@ For the [geography lesson](notebooks/hsf/12bcd_geography_and_climate_model_resol
 
 ### Developing the package and notebooks together
 
-Keep the `hsf-notebooks` and `QuantToolBox` checkouts side by side. Use `python -m pip install -e "../QuantToolBox[sklearn]"` in the same environment to pick up source edits. Restart the kernel after changing package code. Keep the course and package revisions together when sharing a working environment.
+Use `python -m pip install -e "../QuantToolBox[sklearn]"` in the same environment to pick up source edits. Restart the kernel after changing package code. Keep the course and package revisions together when sharing a working environment.
 
 [Repository maintenance and execution records](MAINTENANCE.md)
